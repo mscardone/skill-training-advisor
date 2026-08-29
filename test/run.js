@@ -139,6 +139,16 @@ if (shot) {
     var line = Object.keys(g.levels).map(function (k) { return k + "=" + g.levels[k].base; }).join(" ");
     console.log("       " + line);
   }
+
+  /* the full live pipeline, exactly as Alt1 drives it: an ImgRef handle whose
+     pixels must be materialised with .read() before OCR (the launch-day bug) */
+  if (typeof global.ImageData === "undefined") {
+    global.ImageData = function (w, h) { this.width = w; this.height = h; this.data = new Uint8ClampedArray(w * h * 4); };
+  }
+  app.Reader._setAnchor(anchor);
+  var ref = new app.A1lib.ImgRefData(img, 0, 0);
+  var r = app.Reader._readRef(ref);
+  ok("ImgRef pipeline reads the panel", !r.error && r.ok >= 25, r.error || ("ok=" + r.ok));
 } else {
   console.log("screen reading  (skipped - drop a skills-panel screenshot in test/ or pass one as an argument)");
 }

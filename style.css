@@ -79,6 +79,13 @@ footer .btns button{flex:1;font-size:11px}
 #status.warn{color:var(--warn)}
 #datanote{font-size:9px}
 #datanote a{color:var(--dim)}
+.dbgrow{margin-top:4px;font-size:9px}
+.dbgrow a{color:var(--dim);text-decoration:none;border-bottom:1px dotted var(--line)}
+.dbgrow a:hover{color:var(--gold)}
+#wikicontent .dbg td{border:0;padding:2px 8px 2px 0;font-size:11px}
+#wikicontent .dbg .k{color:var(--dim)}
+#wikicontent .dlbtn{display:inline-block;margin:8px 0;padding:5px 10px;border:1px solid var(--gold);
+  border-radius:4px;color:var(--gold);text-decoration:none}
 
 /* full-guide overlay */
 #wikipanel{position:fixed;inset:0;background:var(--bg);display:none;flex-direction:column;z-index:10}

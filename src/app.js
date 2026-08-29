@@ -165,11 +165,52 @@
     });
   }
 
+  /* ---------- debug panel ---------- */
+  function openDebug() {
+    var panel = $("wikipanel");
+    panel.classList.add("open");
+    wikiLoadedPage = null;
+    $("wikititle").textContent = "Reader debug";
+    $("wikiopenext").style.display = "none";
+    var d = Reader.debug();
+    var target = $("wikicontent");
+    var rows = [
+      ["running in Alt1", String(d.alt1)],
+      ["screen-capture permission", String(d.permissionPixel)],
+      ["RS window linked", String(d.rsLinked)],
+      ["capture size", d.capture || "—"],
+      ["anchor (Attack icon) hits", d.hits.length ? d.hits.join("  ") : "none"],
+      ["tiles read", d.tiles || "—"],
+      ["error", d.error || "—"]
+    ];
+    var h = '<table class="dbg">';
+    rows.forEach(function (r) { h += '<tr><td class="k">' + r[0] + "</td><td>" + esc(r[1]) + "</td></tr>"; });
+    h += "</table>";
+    if (d.levels) h += '<p style="font-size:10px;color:var(--dim)">' + esc(d.levels) + "</p>";
+    if (d.hits.length === 0 && d.alt1 && d.permissionPixel) {
+      h += '<p>No anchor hit means the skills panel isn’t on screen, or it’s drawn at a different pixel size than the calibration (interface scale, transparency). Download the capture and recalibrate.</p>';
+    }
+    target.innerHTML = h;
+    if (d.captureUrl) {
+      var a = document.createElement("a");
+      a.className = "dlbtn";
+      a.textContent = "Download this capture (PNG)";
+      a.href = d.captureUrl;
+      a.download = "alt1-capture.png";
+      target.appendChild(a);
+      var p = document.createElement("p");
+      p.style.cssText = "font-size:10px;color:var(--dim)";
+      p.textContent = "Attach that file in the Claude chat and the reader gets recalibrated against the real capture (node tools/calibrate.js alt1-capture.png --write does it locally too).";
+      target.appendChild(p);
+    }
+  }
+
   /* ---------- wiki panel ---------- */
   var wikiLoadedPage = null;
   function openWikiPanel(page, section) {
     var panel = $("wikipanel");
     panel.classList.add("open");
+    $("wikiopenext").style.display = "";
     $("wikititle").textContent = page;
     $("wikiopenext").onclick = function () { window.open(Wiki.guideUrl(page, section), "_blank"); };
     var target = $("wikicontent");
@@ -262,6 +303,7 @@
     window.open("https://runeapps.org/apps/map/", "_blank");
   });
   $("wikiclose").addEventListener("click", function () { $("wikipanel").classList.remove("open"); });
+  $("dbg").addEventListener("click", function (ev) { ev.preventDefault(); openDebug(); });
 
   /* ---------- boot ---------- */
   Promise.all([

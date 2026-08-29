@@ -19,8 +19,25 @@
   #planes button.on{background:#e0b25e;color:#231f16;border-color:#e0b25e;font-weight:bold}
   #map{position:absolute;inset:0;top:33px;background:#0d0c0a}
   #err{position:absolute;top:40%;left:0;right:0;text-align:center;color:#d2603c;display:none;z-index:1001}
+  #tpbar{position:absolute;top:33px;left:0;right:0;z-index:1000;display:flex;align-items:center;gap:5px;
+    background:rgba(27,26,23,.85);padding:4px 10px;font-size:10px;flex-wrap:wrap}
+  #tpbar .tgl{background:#232220;color:#9d968a;border:1px solid #3a3833;border-radius:8px;
+    padding:1px 8px;cursor:pointer;font:inherit;display:flex;align-items:center;gap:4px}
+  #tpbar .tgl.on{color:#e8e2d4;border-color:#6a6558}
+  #tpbar .dot{width:8px;height:8px;border-radius:50%;display:inline-block}
+  #tpbar .near{color:#8fb7ff;cursor:pointer;border-bottom:1px dotted #3a3833;margin:0 8px 0 2px}
+  #tpbar .near:hover{color:#e0b25e}
+  #tpbar .lbl{color:#9d968a}
   .sta-pin{width:18px;height:18px;border:3px solid #e0b25e;border-radius:50%;
     background:rgba(224,178,94,.25);box-shadow:0 0 0 2px #1b1a17, 0 0 12px 2px rgba(224,178,94,.8)}
+  .tp-lode{width:12px;height:12px;background:#e0b25e;border:2px solid #1b1a17;transform:rotate(45deg);
+    box-shadow:0 0 0 1px #e0b25e, 0 0 6px 1px rgba(224,178,94,.7)}
+  .tp-fairy{width:11px;height:11px;background:#b085f5;border:2px solid #1b1a17;border-radius:50%;
+    box-shadow:0 0 0 1px #b085f5}
+  .tp-spirit{width:11px;height:11px;background:#7fb069;border:2px solid #1b1a17;border-radius:3px;
+    box-shadow:0 0 0 1px #7fb069}
+  .leaflet-tooltip.tp-tip{background:#232220;color:#e8e2d4;border:1px solid #3a3833;font-size:10px;padding:2px 6px}
+  .leaflet-tooltip.tp-tip:before{display:none}
   .leaflet-container{background:#0d0c0a}
   .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:#232220;color:#e8e2d4}
 </style>
@@ -29,6 +46,12 @@
 <div id="map"></div>
 <div id="bar"><b id="label">Location</b><span class="c" id="coords"></span>
   <div id="planes"></div>
+</div>
+<div id="tpbar" style="display:none">
+  <button class="tgl on" data-set="lodestones"><span class="dot" style="background:#e0b25e"></span>Lodestones</button>
+  <button class="tgl on" data-set="fairyRings"><span class="dot" style="background:#b085f5"></span>Fairy rings</button>
+  <button class="tgl on" data-set="spiritTrees"><span class="dot" style="background:#7fb069"></span>Spirit trees</button>
+  <span class="lbl" id="nearlbl"></span><span id="nearest"></span>
 </div>
 <div id="err">Couldn't load map tiles - the tile version may have changed.<br>
   Check for an app update, or use the wiki link instead.</div>
@@ -106,6 +129,59 @@
     L.marker([Y, X], {
       icon: L.divIcon({ className: "", html: '<div class="sta-pin"></div>', iconSize: [24, 24], iconAnchor: [12, 12] })
     }).addTo(map).bindPopup("<b>" + LABEL.replace(/[<>&]/g, "") + "</b><br>(" + X + ", " + Y + ")").openPopup();
+
+    /* teleport overlay + nearest-teleport chips (surface map only) */
+    fetch("./data/teleports.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      .then(function (tp) {
+        if (!tp || MAPID !== 28) return;
+        document.getElementById("tpbar").style.display = "flex";
+        var STYLE = { lodestones: { cls: "tp-lode", size: 16 }, fairyRings: { cls: "tp-fairy", size: 15 }, spiritTrees: { cls: "tp-spirit", size: 15 } };
+        var NAME = {
+          lodestones: function (k) { return k + " lodestone"; },
+          fairyRings: function (k) { return "Fairy ring " + k; },
+          spiritTrees: function (k) { return "Spirit tree — " + k; }
+        };
+        var layers = {};
+        Object.keys(STYLE).forEach(function (set) {
+          var g = L.layerGroup();
+          Object.keys(tp[set] || {}).forEach(function (k) {
+            var c = tp[set][k];
+            L.marker([c[1], c[0]], {
+              icon: L.divIcon({ className: "", html: '<div class="' + STYLE[set].cls + '"></div>', iconSize: [STYLE[set].size, STYLE[set].size], iconAnchor: [STYLE[set].size / 2, STYLE[set].size / 2] })
+            }).bindTooltip(NAME[set](k), { className: "tp-tip", direction: "top" }).addTo(g);
+          });
+          layers[set] = g; g.addTo(map);
+        });
+        Array.prototype.forEach.call(document.querySelectorAll("#tpbar .tgl"), function (b) {
+          b.addEventListener("click", function () {
+            var s = b.dataset.set, on = !b.classList.contains("on");
+            b.classList.toggle("on", on);
+            if (on) layers[s].addTo(map); else map.removeLayer(layers[s]);
+          });
+        });
+        var all = [];
+        Object.keys(STYLE).forEach(function (set) {
+          Object.keys(tp[set] || {}).forEach(function (k) {
+            var c = tp[set][k];
+            all.push({ name: NAME[set](k), x: c[0], y: c[1], d: Math.round(Math.sqrt((c[0] - X) * (c[0] - X) + (c[1] - Y) * (c[1] - Y))) });
+          });
+        });
+        all.sort(function (a, b) { return a.d - b.d; });
+        function dir(dx, dy) {
+          var a = Math.atan2(dy, dx) * 180 / Math.PI;
+          return ["E", "NE", "N", "NW", "W", "SW", "S", "SE"][Math.round(((a + 360) % 360) / 45) % 8];
+        }
+        var near = all.slice(0, 3), box = document.getElementById("nearest");
+        document.getElementById("nearlbl").textContent = near.length ? "nearest:" : "";
+        near.forEach(function (t) {
+          var s = document.createElement("span");
+          s.className = "near";
+          s.textContent = t.name + " · " + t.d + " " + dir(t.x - X, t.y - Y);
+          s.title = "Pan the map to it";
+          s.addEventListener("click", function () { map.panTo([t.y, t.x]); });
+          box.appendChild(s);
+        });
+      });
   }
 
   fetch("./data/index.json").then(function (r) { return r.json(); }).then(function (j) {

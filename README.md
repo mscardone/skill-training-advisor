@@ -72,17 +72,24 @@ gitignored so it never gets uploaded.
   previews what's coming with the level it needs. Method titles open that section of the
   wiki guide; equipment chips open the item's wiki page.
 - Locations list access requirements and the handiest teleport; **Map** opens the spot in
-  a popup window.
+  a popup window. The map overlays the teleport network — lodestones (gold diamonds),
+  fairy rings (violet dots) and spirit trees (green squares), each toggleable — and the
+  top bar names the three nearest teleports with distance and direction (click one to pan
+  to it).
 
 ## If reading doesn't work
 
+Click **reader debug** at the bottom of the app first: it shows whether Alt1 is linked,
+whether the anchor was found, how many tiles read, and gives you a **Download this
+capture** button — a PNG of exactly what the reader saw.
+
 The pixel template and grid geometry were calibrated from a 100% interface-scale
 screenshot. If you play at a different scale (or a game update moves the skills panel),
-recalibrate:
+recalibrate against that debug capture (or any lossless screenshot with the skills panel
+open):
 
-1. Screenshot the game with the skills panel open (PNG, native resolution — no resizing).
-2. `npm install` once, then `node tools/calibrate.js path\to\shot.png`
-3. If the dry run reads your levels correctly, run it again with `--write`.
+1. `npm install` once, then `node tools/calibrate.js path\to\alt1-capture.png`
+2. If the dry run reads your levels correctly, run it again with `--write`.
 
 `npm test` runs the data validation and logic tests; drop a skills-panel screenshot in
 `test/` and it exercises the whole reading pipeline too (test PNGs are gitignored).
