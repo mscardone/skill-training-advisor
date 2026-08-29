@@ -48,9 +48,7 @@
   <div id="planes"></div>
 </div>
 <div id="tpbar" style="display:none">
-  <button class="tgl on" data-set="lodestones"><span class="dot" style="background:#e0b25e"></span>Lodestones</button>
-  <button class="tgl on" data-set="fairyRings"><span class="dot" style="background:#b085f5"></span>Fairy rings</button>
-  <button class="tgl on" data-set="spiritTrees"><span class="dot" style="background:#7fb069"></span>Spirit trees</button>
+  <span id="tpgroups" style="display:flex;gap:4px;flex-wrap:wrap"></span>
   <span class="lbl" id="nearlbl"></span><span id="nearest"></span>
 </div>
 <div id="err">Couldn't load map tiles - the tile version may have changed.<br>
@@ -102,10 +100,11 @@
 
   function boot(version) {
     var map = L.map("map", {
-      crs: RSCRS, minZoom: 0, maxZoom: 4, zoomControl: true,
+      crs: RSCRS, minZoom: 0, maxZoom: 4, zoomControl: false,
       attributionControl: true
     }).setView([Y, X], Math.min(4, Math.max(0, ZOOM)));
     map.attributionControl.setPrefix(false);
+    L.control.zoom({ position: "bottomright" }).addTo(map);
 
     var layer = null;
     function setPlane(p) {
@@ -130,48 +129,63 @@
       icon: L.divIcon({ className: "", html: '<div class="sta-pin"></div>', iconSize: [24, 24], iconAnchor: [12, 12] })
     }).addTo(map).bindPopup("<b>" + LABEL.replace(/[<>&]/g, "") + "</b><br>(" + X + ", " + Y + ")").openPopup();
 
-    /* teleport overlay + nearest-teleport chips (surface map only) */
+    /* teleport overlay + nearest-teleport chips (surface map only).
+       data/teleports.json: {groups:[{id,label,color,shape,on,items:{name:[x,y]}}]} */
     fetch("./data/teleports.json").then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
       .then(function (tp) {
-        if (!tp || MAPID !== 28) return;
-        document.getElementById("tpbar").style.display = "flex";
-        var STYLE = { lodestones: { cls: "tp-lode", size: 16 }, fairyRings: { cls: "tp-fairy", size: 15 }, spiritTrees: { cls: "tp-spirit", size: 15 } };
-        var NAME = {
-          lodestones: function (k) { return k + " lodestone"; },
-          fairyRings: function (k) { return "Fairy ring " + k; },
-          spiritTrees: function (k) { return "Spirit tree — " + k; }
-        };
-        var layers = {};
-        Object.keys(STYLE).forEach(function (set) {
-          var g = L.layerGroup();
-          Object.keys(tp[set] || {}).forEach(function (k) {
-            var c = tp[set][k];
+        if (!tp || !tp.groups || MAPID !== 28) return;
+        var bar = document.getElementById("tpbar");
+        bar.style.display = "flex";
+        var RADIUS = { diamond: "2px", circle: "50%", square: "3px" };
+        function markerHtml(g) {
+          var rot = g.shape === "diamond" ? "transform:rotate(45deg);" : "";
+          return '<div style="width:11px;height:11px;background:' + g.color + ";border:2px solid #1b1a17;" +
+            "border-radius:" + (RADIUS[g.shape] || "50%") + ";" + rot +
+            "box-shadow:0 0 0 1px " + g.color + '"></div>';
+        }
+        var chipBox = document.getElementById("tpgroups");
+        tp.groups.forEach(function (g) {
+          var layer = L.layerGroup();
+          Object.keys(g.items || {}).forEach(function (k) {
+            var c = g.items[k];
             L.marker([c[1], c[0]], {
-              icon: L.divIcon({ className: "", html: '<div class="' + STYLE[set].cls + '"></div>', iconSize: [STYLE[set].size, STYLE[set].size], iconAnchor: [STYLE[set].size / 2, STYLE[set].size / 2] })
-            }).bindTooltip(NAME[set](k), { className: "tp-tip", direction: "top" }).addTo(g);
+              icon: L.divIcon({ className: "", html: markerHtml(g), iconSize: [15, 15], iconAnchor: [8, 8] })
+            }).bindTooltip(k + (g.suffix ? " " + g.suffix : ""), { className: "tp-tip", direction: "top" }).addTo(layer);
           });
-          layers[set] = g; g.addTo(map);
-        });
-        Array.prototype.forEach.call(document.querySelectorAll("#tpbar .tgl"), function (b) {
+          var b = document.createElement("button");
+          b.className = "tgl" + (g.on ? " on" : "");
+          b.innerHTML = '<span class="dot" style="background:' + g.color + '"></span>' + g.label;
+          b.title = Object.keys(g.items || {}).length + " markers";
           b.addEventListener("click", function () {
-            var s = b.dataset.set, on = !b.classList.contains("on");
+            var on = !b.classList.contains("on");
             b.classList.toggle("on", on);
-            if (on) layers[s].addTo(map); else map.removeLayer(layers[s]);
+            if (on) layer.addTo(map); else map.removeLayer(layer);
           });
+          chipBox.appendChild(b);
+          if (g.on) layer.addTo(map);
         });
+
+        /* nearest chips: closest three teleports, at least 15 tiles apart */
         var all = [];
-        Object.keys(STYLE).forEach(function (set) {
-          Object.keys(tp[set] || {}).forEach(function (k) {
-            var c = tp[set][k];
-            all.push({ name: NAME[set](k), x: c[0], y: c[1], d: Math.round(Math.sqrt((c[0] - X) * (c[0] - X) + (c[1] - Y) * (c[1] - Y))) });
+        tp.groups.forEach(function (g) {
+          Object.keys(g.items || {}).forEach(function (k) {
+            var c = g.items[k];
+            all.push({ name: k + (g.suffix ? " " + g.suffix : ""), x: c[0], y: c[1], d: Math.round(Math.sqrt((c[0] - X) * (c[0] - X) + (c[1] - Y) * (c[1] - Y))) });
           });
         });
         all.sort(function (a, b) { return a.d - b.d; });
+        var near = [];
+        for (var i = 0; i < all.length && near.length < 3; i++) {
+          var t = all[i], dup = near.some(function (n) {
+            return Math.abs(n.x - t.x) + Math.abs(n.y - t.y) < 15;
+          });
+          if (!dup) near.push(t);
+        }
         function dir(dx, dy) {
           var a = Math.atan2(dy, dx) * 180 / Math.PI;
           return ["E", "NE", "N", "NW", "W", "SW", "S", "SE"][Math.round(((a + 360) % 360) / 45) % 8];
         }
-        var near = all.slice(0, 3), box = document.getElementById("nearest");
+        var box = document.getElementById("nearest");
         document.getElementById("nearlbl").textContent = near.length ? "nearest:" : "";
         near.forEach(function (t) {
           var s = document.createElement("span");

@@ -149,6 +149,33 @@ if (shot) {
   var ref = new app.A1lib.ImgRefData(img, 0, 0);
   var r = app.Reader._readRef(ref);
   ok("ImgRef pipeline reads the panel", !r.error && r.ok >= 25, r.error || ("ok=" + r.ok));
+
+  /* dynamic grid detection: rebuild the same tiles as a 2-column panel and
+     check the reader copes with the reflowed layout */
+  if (hits.length && !r.error) {
+    var ax = hits[0].x, ay = hits[0].y;
+    var W2 = 220, H2 = 15 * A.ROW_PITCH + 60;
+    var buf2 = { width: W2, height: H2, data: new Uint8ClampedArray(W2 * H2 * 4) };
+    for (var i = 0; i < 29; i++) {
+      var sc = i % 3, sr = Math.floor(i / 3), dc = i % 2, dr = Math.floor(i / 2);
+      var sx = ax + A.COL_RIGHT[sc] - 28, sy = ay + A.ROW0_Y + sr * A.ROW_PITCH - 3;
+      var dx = (30 + dc * 80) - 28, dy = (12 + dr * A.ROW_PITCH) - 3;
+      for (var yy = 0; yy < 26; yy++) for (var xx = 0; xx < 50; xx++) {
+        var si = ((sy + yy) * img.width + (sx + xx)) * 4, di = ((dy + yy) * W2 + (dx + xx)) * 4;
+        buf2.data[di] = img.data[si]; buf2.data[di + 1] = img.data[si + 1];
+        buf2.data[di + 2] = img.data[si + 2]; buf2.data[di + 3] = 255;
+      }
+    }
+    var geo2 = app.Reader._detectGeometry(buf2);
+    ok("2-column layout detected", !!geo2 && geo2.cols.length === 2, geo2 && JSON.stringify(geo2));
+    if (geo2) {
+      var g2 = app.Reader._readGridGeo(buf2, geo2);
+      var match = g2.ok >= 27 && Object.keys(g2.levels).every(function (k) {
+        return !r.levels[k] || g2.levels[k].base === r.levels[k].base;
+      });
+      ok("2-column grid reads the same levels", match, "ok=" + g2.ok);
+    }
+  }
 } else {
   console.log("screen reading  (skipped - drop a skills-panel screenshot in test/ or pass one as an argument)");
 }

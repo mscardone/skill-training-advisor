@@ -180,6 +180,7 @@
       ["RS window linked", String(d.rsLinked)],
       ["capture size", d.capture || "—"],
       ["anchor (Attack icon) hits", d.hits.length ? d.hits.join("  ") : "none"],
+      ["grid", d.grid || "—"],
       ["tiles read", d.tiles || "—"],
       ["error", d.error || "—"]
     ];

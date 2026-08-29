@@ -64,18 +64,26 @@ gitignored so it never gets uploaded.
 
 - **Skill + goal**: pick from the dropdown, then choose Efficient / AFK / Profit. Skills
   with no methods for a goal (nothing AFK about Herblore) fall back to Efficient and say so.
-- **Read levels** wants the standard 3-column skills grid on screen at 100% interface
-  scale. It reads both numbers on each tile and keeps the lower one, so temporary boosts
-  don't inflate your level (if you use level *targets*, the target line is ignored the
-  same way).
+- **Read levels** wants the skills grid on screen at 100% interface scale. The panel can
+  be docked or floating anywhere, and both the standard 3-column layout and a narrower
+  2-column reflow are read (the grid is re-detected on every read, so small game-update
+  shifts self-heal too). It reads both numbers on each tile and keeps the lower one, so
+  temporary boosts don't inflate your level (if you use level *targets*, the target line
+  is ignored the same way). Interface scale other than 100% defeats pixel-font OCR —
+  that's a hard limit of the Alt1 approach (most OCR apps share it); at other scales, use
+  manual entry, or send a debug capture so a calibration profile for that scale can be
+  built.
 - **Do now** cards are the methods for your level bracket, best first; **Next unlocks**
   previews what's coming with the level it needs. Method titles open that section of the
   wiki guide; equipment chips open the item's wiki page.
 - Locations list access requirements and the handiest teleport; **Map** opens the spot in
-  a popup window. The map overlays the teleport network — lodestones (gold diamonds),
-  fairy rings (violet dots) and spirit trees (green squares), each toggleable — and the
-  top bar names the three nearest teleports with distance and direction (click one to pan
-  to it).
+  a popup window. The map overlays the whole teleport network in toggleable groups —
+  lodestones, teleport spells (standard, Ancient, Lunar, Livid Farm), enchanted jewellery
+  (glory, duelling, games, skills, combat, traveller's, wealth, digsite), item teleports
+  (ectophial, TokKul-Zo, Drakan's medallion, achievement rewards…), wicked hood altars,
+  gnome gliders, fairy rings, spirit trees and charter ports (~180 markers) — and the top
+  bar names the three nearest teleports with distance and direction (click one to pan to
+  it). The catalogue lives in `data/teleports.json`; adding one is a single line.
 
 ## If reading doesn't work
 

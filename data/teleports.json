@@ -1,304 +1,808 @@
 {
- "lodestones": {
-  "Lumbridge": [
-   3232,
-   3221
-  ],
-  "Al Kharid": [
-   3296,
-   3184
-  ],
-  "Draynor": [
-   3104,
-   3298
-  ],
-  "Ashdale": [
-   2473,
-   2708
-  ],
-  "Edgeville": [
-   3066,
-   3505
-  ],
-  "Falador": [
-   2966,
-   3403
-  ],
-  "Port Sarim": [
-   3010,
-   3215
-  ],
-  "Varrock": [
-   3213,
-   3376
-  ],
-  "Burthorpe": [
-   2898,
-   3544
-  ],
-  "Wilderness Crater": [
-   3142,
-   3635
-  ],
-  "Taverley": [
-   2877,
-   3442
-  ],
-  "Lunar Isle": [
-   2084,
-   3914
-  ],
-  "Bandit Camp": [
-   3213,
-   2954
-  ],
-  "Fort Forinthry": [
-   3298,
-   3528
-  ],
-  "Ardougne": [
-   2633,
-   3348
-  ],
-  "Catherby": [
-   2810,
-   3449
-  ],
-  "Yanille": [
-   2528,
-   3094
-  ],
-  "Seers Village": [
-   2688,
-   3482
-  ],
-  "Eagles Peak": [
-   2365,
-   3479
-  ],
-  "Tirannwn": [
-   2253,
-   3149
-  ],
-  "Ooglog": [
-   2531,
-   2871
-  ],
-  "Karamja": [
-   2760,
-   3147
-  ],
-  "Canifis": [
-   3516,
-   3515
-  ],
-  "Fremennik Province": [
-   2711,
-   3677
-  ],
-  "Prifddinas": [
-   2207,
-   3360
-  ],
-  "Menaphos": [
-   3215,
-   2716
-  ],
-  "Anachronia": [
-   3894,
-   4258
-  ],
-  "Wendlewick": [
-   4164,
-   3311
-  ]
- },
- "fairyRings": {
-  "AKS": [
-   2541,
-   2905
-  ],
-  "ALP": [
-   2527,
-   3037
-  ],
-  "BIP": [
-   3409,
-   3330
-  ],
-  "BIQ": [
-   3226,
-   3109
-  ],
-  "BJP": [
-   3305,
-   3553
-  ],
-  "BJQ": [
-   2512,
-   3512
-  ],
-  "BJS": [
-   1952,
-   3168
-  ],
-  "BKP": [
-   2407,
-   3103
-  ],
-  "CIP": [
-   2532,
-   3868
-  ],
-  "CJS": [
-   2870,
-   2913
-  ],
-  "CKR": [
-   2794,
-   3094
-  ],
-  "CLR": [
-   2753,
-   2749
-  ],
-  "CLS": [
-   2577,
-   3091
-  ],
-  "DIP": [
-   3748,
-   2994
-  ],
-  "DKP": [
-   2889,
-   3178
-  ],
-  "DKQ": [
-   2909,
-   3839
-  ],
-  "DLP": [
-   4250,
-   3345
-  ],
-  "DLQ": [
-   3425,
-   2913
-  ],
-  "AIR": [
-   2721,
-   3293
-  ],
-  "AJS": [
-   2532,
-   3868
-  ],
-  "CLP": [
-   3103,
-   3259
-  ],
-  "DLR": [
-   2245,
-   3097
-  ],
-  "AIQ": [
-   2994,
-   3116
-  ],
-  "ALS": [
-   2654,
-   3489
-  ],
-  "CJR": [
-   2741,
-   3568
-  ],
-  "DJR": [
-   2741,
-   3568
-  ],
-  "DKS": [
-   2723,
-   3815
-  ],
-  "ALR": [
-   3106,
-   3558
-  ],
-  "AKQ": [
-   2360,
-   3586
-  ],
-  "BLR": [
-   2727,
-   3362
-  ],
-  "ALQ": [
-   3597,
-   3495
-  ],
-  "BKR": [
-   3469,
-   3431
-  ],
-  "CKS": [
-   3447,
-   3470
-  ],
-  "BIS": [
-   2635,
-   3313
-  ],
-  "DIS": [
-   3108,
-   3149
-  ],
-  "DKR": [
-   3304,
-   3316
-  ]
- },
- "spiritTrees": {
-  "Tree Gnome Stronghold": [
-   2465,
-   3491
-  ],
-  "Tree Gnome Village": [
-   2528,
-   3168
-  ],
-  "Battlefield of Khazard": [
-   2528,
-   3234
-  ],
-  "Grand Exchange": [
-   3183,
-   3508
-  ],
-  "Feldip Hills": [
-   2519,
-   2919
-  ],
-  "Port Sarim": [
-   3033,
-   3220
-  ],
-  "Etceteria": [
-   2602,
-   3874
-  ],
-  "Brimhaven": [
-   2761,
-   3183
-  ],
-  "Poison Waste": [
-   2245,
-   3097
-  ],
-  "Prifddinas (Tower of Voices)": [
-   2208,
-   3361
-  ]
- }
+ "groups": [
+  {
+   "id": "lodestones",
+   "label": "Lodestones",
+   "color": "#e0b25e",
+   "shape": "diamond",
+   "on": true,
+   "suffix": "lodestone",
+   "items": {
+    "Lumbridge": [
+     3232,
+     3221
+    ],
+    "Al Kharid": [
+     3296,
+     3184
+    ],
+    "Draynor": [
+     3104,
+     3298
+    ],
+    "Ashdale": [
+     2473,
+     2708
+    ],
+    "Edgeville": [
+     3066,
+     3505
+    ],
+    "Falador": [
+     2966,
+     3403
+    ],
+    "Port Sarim": [
+     3010,
+     3215
+    ],
+    "Varrock": [
+     3213,
+     3376
+    ],
+    "Burthorpe": [
+     2898,
+     3544
+    ],
+    "Wilderness Crater": [
+     3142,
+     3635
+    ],
+    "Taverley": [
+     2877,
+     3442
+    ],
+    "Lunar Isle": [
+     2084,
+     3914
+    ],
+    "Bandit Camp": [
+     3213,
+     2954
+    ],
+    "Fort Forinthry": [
+     3298,
+     3528
+    ],
+    "Ardougne": [
+     2633,
+     3348
+    ],
+    "Catherby": [
+     2810,
+     3449
+    ],
+    "Yanille": [
+     2528,
+     3094
+    ],
+    "Seers Village": [
+     2688,
+     3482
+    ],
+    "Eagles Peak": [
+     2365,
+     3479
+    ],
+    "Tirannwn": [
+     2253,
+     3149
+    ],
+    "Ooglog": [
+     2531,
+     2871
+    ],
+    "Karamja": [
+     2760,
+     3147
+    ],
+    "Canifis": [
+     3516,
+     3515
+    ],
+    "Fremennik Province": [
+     2711,
+     3677
+    ],
+    "Prifddinas": [
+     2207,
+     3360
+    ],
+    "Menaphos": [
+     3215,
+     2716
+    ],
+    "Anachronia": [
+     3894,
+     4258
+    ],
+    "Wendlewick": [
+     4164,
+     3311
+    ]
+   }
+  },
+  {
+   "id": "spells",
+   "label": "Spells",
+   "color": "#8fb7ff",
+   "shape": "circle",
+   "on": true,
+   "items": {
+    "Lumbridge Teleport": [
+     3222,
+     3218
+    ],
+    "Varrock Teleport": [
+     3212,
+     3424
+    ],
+    "Falador Teleport": [
+     2965,
+     3379
+    ],
+    "Camelot Teleport": [
+     2758,
+     3478
+    ],
+    "Ardougne Teleport": [
+     2661,
+     3306
+    ],
+    "Watchtower Teleport (Yanille)": [
+     2546,
+     3113
+    ],
+    "Trollheim Teleport": [
+     2891,
+     3679
+    ],
+    "Ape Atoll Teleport": [
+     2754,
+     2771
+    ],
+    "God Wars Dungeon Teleport": [
+     2908,
+     3724
+    ],
+    "South Falador Teleport (Livid Farm)": [
+     2977,
+     3311
+    ],
+    "North Ardougne Teleport (Livid Farm)": [
+     2622,
+     3362
+    ],
+    "South Feldip Hills Teleport (Livid Farm)": [
+     2413,
+     2848
+    ],
+    "Senntisten Teleport (Ancient)": [
+     3374,
+     3402
+    ],
+    "Kharyrll Teleport (Ancient, Canifis)": [
+     3496,
+     3489
+    ],
+    "Lassar Teleport (Ancient, Ice Mountain)": [
+     3006,
+     3471
+    ],
+    "Dareeyak Teleport (Ancient, Wilderness)": [
+     2966,
+     3695
+    ],
+    "Carrallanger Teleport (Ancient, Wilderness)": [
+     3156,
+     3666
+    ],
+    "Annakarl Teleport (Ancient, Wilderness)": [
+     3288,
+     3886
+    ],
+    "Ghorrock Teleport (Ancient, Wilderness)": [
+     2977,
+     3873
+    ],
+    "Moonclan Teleport (Lunar)": [
+     2113,
+     3915
+    ],
+    "Ourania Teleport (Lunar)": [
+     2461,
+     3247
+    ],
+    "Waterbirth Teleport (Lunar)": [
+     2546,
+     3760
+    ],
+    "Barbarian Teleport (Lunar)": [
+     2544,
+     3572
+    ],
+    "Khazard Teleport (Lunar)": [
+     2656,
+     3157
+    ],
+    "Fishing Guild Teleport (Lunar)": [
+     2614,
+     3384
+    ],
+    "Catherby Teleport (Lunar)": [
+     2804,
+     3434
+    ],
+    "Ice Plateau Teleport (Lunar, Wilderness)": [
+     2951,
+     3901
+    ]
+   }
+  },
+  {
+   "id": "jewellery",
+   "label": "Jewellery",
+   "color": "#e08bb0",
+   "shape": "circle",
+   "on": true,
+   "items": {
+    "Amulet of glory — Edgeville": [
+     3087,
+     3496
+    ],
+    "Amulet of glory — Karamja": [
+     2918,
+     3176
+    ],
+    "Amulet of glory — Draynor": [
+     3105,
+     3251
+    ],
+    "Amulet of glory — Al Kharid": [
+     3293,
+     3163
+    ],
+    "Ring of duelling — Het's Oasis": [
+     3364,
+     3245
+    ],
+    "Ring of duelling — Castle Wars": [
+     2441,
+     3090
+    ],
+    "Ring of duelling — Warforge Dig Site": [
+     2425,
+     2838
+    ],
+    "Ring of duelling — Fist of Guthix": [
+     2971,
+     3404
+    ],
+    "Games necklace — Troll Invasion (Burthorpe)": [
+     2878,
+     3543
+    ],
+    "Games necklace — Barbarian Outpost": [
+     2520,
+     3571
+    ],
+    "Games necklace — Gamers' Grotto": [
+     2971,
+     3404
+    ],
+    "Skills necklace — Fishing Guild": [
+     2611,
+     3390
+    ],
+    "Skills necklace — Mining Guild": [
+     3016,
+     3338
+    ],
+    "Skills necklace — Crafting Guild": [
+     2933,
+     3290
+    ],
+    "Skills necklace — Cooking Guild": [
+     3143,
+     3442
+    ],
+    "Skills necklace — Invention Guild": [
+     2994,
+     3435
+    ],
+    "Skills necklace — Runecrafting Guild": [
+     3106,
+     3161
+    ],
+    "Combat bracelet — Warriors' Guild": [
+     2879,
+     3548
+    ],
+    "Combat bracelet — Champions' Guild": [
+     3191,
+     3363
+    ],
+    "Combat bracelet — Edgeville Monastery": [
+     3052,
+     3488
+    ],
+    "Combat bracelet — Ranging Guild": [
+     2657,
+     3439
+    ],
+    "Traveller's necklace — Wizards' Tower": [
+     3113,
+     3179
+    ],
+    "Traveller's necklace — The Outpost": [
+     2444,
+     3347
+    ],
+    "Traveller's necklace — Deep Wilderness Dungeon": [
+     3045,
+     3925
+    ],
+    "Ring of wealth — Grand Exchange": [
+     3163,
+     3467
+    ],
+    "Ring of wealth — Miscellania": [
+     2535,
+     3862
+    ],
+    "Digsite pendant — Dig Site": [
+     3346,
+     3378
+    ],
+    "Digsite pendant — Senntisten temple": [
+     3374,
+     3402
+    ]
+   }
+  },
+  {
+   "id": "items",
+   "label": "Items & misc",
+   "color": "#d2603c",
+   "shape": "circle",
+   "on": true,
+   "items": {
+    "Ectophial (Ectofuntus)": [
+     3659,
+     3524
+    ],
+    "TokKul-Zo (TzHaar City, Karamja volcano)": [
+     2857,
+     3169
+    ],
+    "Drakan's medallion — Barrows": [
+     3565,
+     3316
+    ],
+    "Drakan's medallion — Burgh de Rott": [
+     3495,
+     3211
+    ],
+    "Drakan's medallion — Meiyerditch": [
+     3583,
+     3331
+    ],
+    "Drakan's medallion — Darkmeyer": [
+     3624,
+     3367
+    ],
+    "Karamja gloves — gem mine": [
+     2825,
+     2997
+    ],
+    "Karamja gloves — Shilo Village": [
+     2885,
+     2954
+    ],
+    "Explorer's ring (cabbage patch)": [
+     3053,
+     3291
+    ],
+    "Ardougne cloak (monastery)": [
+     2606,
+     3222
+    ],
+    "Desert amulet (Nardah)": [
+     3427,
+     2915
+    ],
+    "Fremennik sea boots (Rellekka)": [
+     2644,
+     3677
+    ],
+    "Skull sceptre (Barbarian Village)": [
+     3081,
+     3421
+    ],
+    "Memory strand / Sixth-Age circuit (Memorial to Guthix)": [
+     2276,
+     3556
+    ],
+    "Archaeology journal (Archaeology Guild)": [
+     3352,
+     3378
+    ],
+    "Luck of the Dwarves — Grand Exchange": [
+     3163,
+     3467
+    ],
+    "Luck of the Dwarves — Miscellania": [
+     2535,
+     3862
+    ],
+    "Luck of the Dwarves — Keldagrim entrance": [
+     2724,
+     3692
+    ]
+   }
+  },
+  {
+   "id": "altars",
+   "label": "Wicked hood altars",
+   "color": "#6ec4c4",
+   "shape": "circle",
+   "on": true,
+   "items": {
+    "Air altar": [
+     2985,
+     3294
+    ],
+    "Mind altar": [
+     2980,
+     3514
+    ],
+    "Water altar": [
+     3184,
+     3163
+    ],
+    "Earth altar": [
+     3304,
+     3472
+    ],
+    "Fire altar": [
+     3311,
+     3253
+    ],
+    "Body altar": [
+     3053,
+     3443
+    ],
+    "Nature altar": [
+     2865,
+     3021
+    ],
+    "Chaos altar (Wilderness)": [
+     3059,
+     3590
+    ],
+    "Law altar (Entrana)": [
+     2857,
+     3380
+    ],
+    "Astral altar (Lunar Isle)": [
+     2158,
+     3864
+    ],
+    "Soul altar (Menaphos)": [
+     3160,
+     2748
+    ],
+    "Runecrafting Guild (Wizards' Tower)": [
+     3106,
+     3161
+    ]
+   }
+  },
+  {
+   "id": "gliders",
+   "label": "Gnome gliders",
+   "color": "#b5c95e",
+   "shape": "circle",
+   "on": true,
+   "items": {
+    "Ta Quir Priw (Grand Tree)": [
+     2465,
+     3501
+    ],
+    "Sindarpos (White Wolf Mountain)": [
+     2850,
+     3494
+    ],
+    "Lemanto Andra (Dig Site)": [
+     3319,
+     3438
+    ],
+    "Kar-Hewo (Al Kharid)": [
+     3284,
+     3211
+    ],
+    "Gandius (Karamja shipyard)": [
+     2971,
+     2969
+    ],
+    "Lemantolly Undri (Feldip Hills)": [
+     2549,
+     2971
+    ],
+    "Tree Gnome Village glider": [
+     2496,
+     3191
+    ],
+    "Prifddinas glider": [
+     2208,
+     3445
+    ],
+    "Sophanem glider": [
+     3756,
+     2256
+    ],
+    "Ookookolly Undri (Ape Atoll)": [
+     2712,
+     2803
+    ]
+   }
+  },
+  {
+   "id": "fairyRings",
+   "label": "Fairy rings",
+   "color": "#b085f5",
+   "shape": "circle",
+   "on": true,
+   "suffix": "(fairy ring)",
+   "items": {
+    "AKS": [
+     2541,
+     2905
+    ],
+    "ALP": [
+     2527,
+     3037
+    ],
+    "BIP": [
+     3409,
+     3330
+    ],
+    "BIQ": [
+     3226,
+     3109
+    ],
+    "BJP": [
+     3305,
+     3553
+    ],
+    "BJQ": [
+     2512,
+     3512
+    ],
+    "BJS": [
+     1952,
+     3168
+    ],
+    "BKP": [
+     2407,
+     3103
+    ],
+    "CIP": [
+     2532,
+     3868
+    ],
+    "CJS": [
+     2870,
+     2913
+    ],
+    "CKR": [
+     2794,
+     3094
+    ],
+    "CLR": [
+     2753,
+     2749
+    ],
+    "CLS": [
+     2577,
+     3091
+    ],
+    "DIP": [
+     3748,
+     2994
+    ],
+    "DKP": [
+     2889,
+     3178
+    ],
+    "DKQ": [
+     2909,
+     3839
+    ],
+    "DLP": [
+     4250,
+     3345
+    ],
+    "DLQ": [
+     3425,
+     2913
+    ],
+    "AIR": [
+     2721,
+     3293
+    ],
+    "AJS": [
+     2532,
+     3868
+    ],
+    "CLP": [
+     3103,
+     3259
+    ],
+    "DLR": [
+     2245,
+     3097
+    ],
+    "AIQ": [
+     2994,
+     3116
+    ],
+    "ALS": [
+     2654,
+     3489
+    ],
+    "CJR": [
+     2741,
+     3568
+    ],
+    "DJR": [
+     2741,
+     3568
+    ],
+    "DKS": [
+     2723,
+     3815
+    ],
+    "ALR": [
+     3106,
+     3558
+    ],
+    "AKQ": [
+     2360,
+     3586
+    ],
+    "BLR": [
+     2727,
+     3362
+    ],
+    "ALQ": [
+     3597,
+     3495
+    ],
+    "BKR": [
+     3469,
+     3431
+    ],
+    "CKS": [
+     3447,
+     3470
+    ],
+    "BIS": [
+     2635,
+     3313
+    ],
+    "DIS": [
+     3108,
+     3149
+    ],
+    "DKR": [
+     3304,
+     3316
+    ]
+   }
+  },
+  {
+   "id": "spiritTrees",
+   "label": "Spirit trees",
+   "color": "#7fb069",
+   "shape": "square",
+   "on": true,
+   "suffix": "(spirit tree)",
+   "items": {
+    "Tree Gnome Stronghold": [
+     2465,
+     3491
+    ],
+    "Tree Gnome Village": [
+     2528,
+     3168
+    ],
+    "Battlefield of Khazard": [
+     2528,
+     3234
+    ],
+    "Grand Exchange": [
+     3183,
+     3508
+    ],
+    "Feldip Hills": [
+     2519,
+     2919
+    ],
+    "Port Sarim": [
+     3033,
+     3220
+    ],
+    "Etceteria": [
+     2602,
+     3874
+    ],
+    "Brimhaven": [
+     2761,
+     3183
+    ],
+    "Poison Waste": [
+     2245,
+     3097
+    ],
+    "Prifddinas (Tower of Voices)": [
+     2208,
+     3361
+    ]
+   }
+  },
+  {
+   "id": "charters",
+   "label": "Charter ships",
+   "color": "#8f9bb3",
+   "shape": "circle",
+   "on": true,
+   "items": {
+    "Charter — Port Sarim": [
+     3038,
+     3192
+    ],
+    "Charter — Catherby": [
+     2792,
+     3417
+    ],
+    "Charter — Brimhaven": [
+     2760,
+     3238
+    ],
+    "Charter — Musa Point": [
+     2954,
+     3158
+    ],
+    "Charter — Port Khazard": [
+     2674,
+     3149
+    ],
+    "Charter — Port Phasmatys": [
+     3702,
+     3503
+    ],
+    "Charter — Mos Le'Harmless": [
+     3671,
+     2931
+    ],
+    "Charter — Port Tyras": [
+     2142,
+     3122
+    ],
+    "Charter — Oo'glog": [
+     2623,
+     2857
+    ],
+    "Charter — Shipyard (Karamja)": [
+     3001,
+     3032
+    ],
+    "Charter — Menaphos": [
+     3140,
+     2662
+    ]
+   }
+  }
+ ]
 }
