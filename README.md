@@ -56,7 +56,7 @@ untick "Keep this code private", since Pages needs a public repo on a free accou
 Then on github.com: **Settings > Pages > Source: Deploy from a branch > main > / (root) >
 Save**.
 
-Install from `alt1://addapp/https://mscardone.github.io/skill-training-advisor/appconfig.json`.
+Install from `alt1://addapp/https://projects.scottcardone.com/skill-training-advisor/appconfig.json`.
 `.nojekyll` is already in place so Pages serves the folder as-is, and `node_modules` is
 gitignored so it never gets uploaded.
 
