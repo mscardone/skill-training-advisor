@@ -1,0 +1,288 @@
+{
+  "id": "agility",
+  "name": "Agility",
+  "cap": 99,
+  "wikiPage": "Pay-to-play Agility training",
+  "notes": "Lap-based courses; silverhawk boots give passive Agility xp while running/skilling, and the nimble outfit adds up to 6% xp.",
+  "methods": [
+    {
+      "name": "Gnome Stronghold course",
+      "goals": [
+        "efficient"
+      ],
+      "level": 1,
+      "endLevel": 25,
+      "xpRate": "~13,371 xp/h",
+      "effort": "medium",
+      "how": "Run laps of the basic gnome course obstacles. The Burthorpe course is a near-identical alternative (~13,363 xp/h).",
+      "equipment": [
+        {
+          "name": "Weight-reducing clothing",
+          "note": "slows run energy depletion"
+        },
+        {
+          "name": "Nimble outfit pieces",
+          "note": "+1-6% xp (from The Pit)"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Tree Gnome Stronghold",
+          "access": "No requirements",
+          "teleport": "Spirit tree to Tree Gnome Stronghold",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 1-25: Gnome Stronghold course"
+    },
+    {
+      "name": "Werewolf Skullball (fast)",
+      "goals": [
+        "efficient"
+      ],
+      "level": 25,
+      "endLevel": 30,
+      "xpRate": "~28,800 xp/h",
+      "effort": "high",
+      "how": "Play fast-paced skullball, kicking the skull through the course east of Canifis as quickly as possible.",
+      "equipment": [
+        {
+          "name": "Weight-reducing clothing",
+          "note": "keeps run energy up"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Skullball arena, east of Canifis",
+          "access": "Morytania",
+          "teleport": "Canifis lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 25-30: Werewolf Skullball (fast)"
+    },
+    {
+      "name": "Clockwork suits",
+      "goals": [
+        "efficient"
+      ],
+      "level": 30,
+      "endLevel": 52,
+      "xpRate": "~40,000 xp/h",
+      "effort": "high",
+      "how": "Wind and release clockwork suits, then click to pick them up, repeatedly. From 50 the Anachronia course's beginner/novice sections (~28-47k xp/h) are a lower-intensity alternative.",
+      "equipment": [
+        {
+          "name": "Clockwork suit",
+          "note": "made during/after partial Cold War"
+        },
+        {
+          "name": "Nimble outfit pieces",
+          "note": "+1-6% xp"
+        }
+      ],
+      "unlocks": [
+        "Partial completion of Cold War (learn to make a clockwork suit)"
+      ],
+      "locations": [],
+      "wikiSection": "Levels 30-50: Clockwork suits"
+    },
+    {
+      "name": "Wilderness Agility Course",
+      "goals": [
+        "efficient"
+      ],
+      "level": 52,
+      "endLevel": 65,
+      "xpRate": "~51,390 xp/h",
+      "effort": "medium",
+      "how": "Run laps of the deep-Wilderness course. Failure is common at these levels, so bring food or another way to regain life points; usable to 80 if you skip alternatives.",
+      "equipment": [
+        {
+          "name": "Wilderness sword 2 or better",
+          "note": "+5% course xp when equipped"
+        },
+        {
+          "name": "Food",
+          "note": "failures deal damage"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Wilderness Agility Course",
+          "access": "Deep Wilderness; failure common, bring food",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 52-80: Wilderness Agility Course"
+    },
+    {
+      "name": "Het's Oasis Agility Course",
+      "goals": [
+        "efficient"
+      ],
+      "level": 65,
+      "endLevel": 77,
+      "xpRate": "~70,114 xp/h",
+      "effort": "medium",
+      "how": "Run laps of the oasis course (~1:45 per lap); each failure reduces the final obstacle's bonus reward by 1%.",
+      "equipment": [
+        {
+          "name": "Weight-reducing clothing",
+          "note": "faster laps"
+        },
+        {
+          "name": "Nimble outfit pieces",
+          "note": "+1-6% xp"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Het's Oasis (south of Al Kharid)",
+          "access": "No requirements",
+          "teleport": "Ring of duelling to Het's Oasis",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Alternative Levels 65-77: Het's Oasis Agility Course"
+    },
+    {
+      "name": "Serenity posts",
+      "goals": [
+        "afk"
+      ],
+      "level": 75,
+      "endLevel": null,
+      "xpRate": "~30-58 xp per pose action; fully AFK, well below course rates",
+      "effort": "low",
+      "how": "Mimic Lady Hefin's pose on the serenity posts in the Hefin district; fully AFK. The Empty Throne Room (65+) is another fully-AFK option capped at 800k total xp.",
+      "equipment": [
+        {
+          "name": "Nimble outfit pieces",
+          "note": "+1-6% xp"
+        },
+        {
+          "name": "Silverhawk boots",
+          "note": "passive xp stacks with any training"
+        }
+      ],
+      "unlocks": [
+        "Completion of Plague's End"
+      ],
+      "locations": [
+        {
+          "name": "Serenity posts, Hefin district, Prifddinas",
+          "access": "75 Agility and Plague's End",
+          "teleport": "Prifddinas lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Serenity posts (75+)"
+    },
+    {
+      "name": "Hefin Agility Course",
+      "goals": [
+        "efficient"
+      ],
+      "level": 77,
+      "endLevel": 80,
+      "xpRate": "~57k xp/h at 77, scaling to ~107.5k xp/h at 97+",
+      "effort": "medium",
+      "how": "Run laps of the Hefin course in Prifddinas; obstacles can never fail and lap xp increases at 82/87/92/97. Voice of Seren in the Hefin district boosts xp and adds Prayer xp.",
+      "equipment": [
+        {
+          "name": "Nimble outfit pieces",
+          "note": "+1-6% xp"
+        },
+        {
+          "name": "Weight-reducing clothing",
+          "note": "faster laps (~42s perfect lap)"
+        }
+      ],
+      "unlocks": [
+        "Plague's End (Prifddinas access)",
+        "Level 77 is not boostable"
+      ],
+      "locations": [
+        {
+          "name": "Hefin district, Prifddinas",
+          "access": "Completion of Plague's End",
+          "teleport": "Prifddinas lodestone or crystal teleport seed (Hefin)",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 77-80: Hefin Agility Course"
+    },
+    {
+      "name": "Dorgesh-Kaan Agility Course",
+      "goals": [
+        "efficient"
+      ],
+      "level": 80,
+      "endLevel": 85,
+      "xpRate": "~123,750 xp/h",
+      "effort": "medium",
+      "how": "Run laps of the two-storey cave-goblin city course; continue Hefin (~102,857 xp/h) if you prefer no-fail laps.",
+      "equipment": [
+        {
+          "name": "Weight-reducing clothing",
+          "note": "faster laps"
+        },
+        {
+          "name": "Nimble outfit pieces",
+          "note": "+1-6% xp"
+        }
+      ],
+      "unlocks": [
+        "Death to the Dorgeshuun (Dorgesh-Kaan access)"
+      ],
+      "locations": [
+        {
+          "name": "Dorgesh-Kaan",
+          "access": "Completion of Death to the Dorgeshuun",
+          "teleport": "Dorgesh-kaan sphere",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 80-85: Dorgesh-Kaan Agility Course"
+    },
+    {
+      "name": "Island-wide Anachronia course",
+      "goals": [
+        "efficient"
+      ],
+      "level": 85,
+      "endLevel": null,
+      "xpRate": "Up to ~210,000 xp/h",
+      "effort": "medium",
+      "how": "Run the full circuit of all seven course sections around Anachronia; completing the entire circuit adds 15,500 bonus xp for 20,040 per lap.",
+      "equipment": [
+        {
+          "name": "Summer pie",
+          "note": "boosts 80 Agility to start at 85 requirement"
+        },
+        {
+          "name": "Nimble outfit pieces",
+          "note": "+1-6% xp"
+        }
+      ],
+      "unlocks": [
+        "Visit Anachronia and complete the base camp tutorial",
+        "85 Agility (boostable from 80 with summer pie)"
+      ],
+      "locations": [
+        {
+          "name": "Anachronia (island-wide)",
+          "access": "Base camp tutorial completed",
+          "teleport": "Spirit tree to Anachronia base camp (once built)",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 80/85-99+: Island-wide Anachronia Agility Course"
+    }
+  ]
+}

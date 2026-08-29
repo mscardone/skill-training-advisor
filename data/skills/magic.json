@@ -1,0 +1,170 @@
+{
+  "id": "magic",
+  "name": "Magic",
+  "cap": 120,
+  "wikiPage": "Pay-to-play Magic training",
+  "notes": "Cap 120 since 2 Mar 2026 (Combat Style Modernisation). Combat methods: always cast the monster's elemental weakness; elemental staves eliminate elemental rune costs. Non-combat lunar spells give cheap/AFK bankstand alternates.",
+  "methods": [
+    {
+      "name": "Troll brutes (air spells)",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 30,
+      "xpRate": "~35 combat + 11.5 Constitution xp per kill",
+      "effort": "medium",
+      "how": "Blast the air-weak troll brutes (level 7, 700 LP) in the cave north of Burthorpe with your best air spell; an elemental staff makes casts nearly free.",
+      "equipment": [
+        {"name": "Staff of air", "note": "removes air rune cost"},
+        {"name": "Wizard robes → batwing (30)", "note": "upgrade robes each tier: imphide 10, spider silk 20, batwing 30"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Burthorpe troll cave (western section)", "access": "none", "teleport": "Burthorpe lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 1-30"
+    },
+    {
+      "name": "Crater zombies, then crocodiles",
+      "goals": ["efficient"],
+      "level": 30,
+      "endLevel": 50,
+      "xpRate": "~40 xp/kill (zombies) rising to ~145 combat xp/kill (crocodiles, 2,900 LP)",
+      "effort": "medium",
+      "how": "Burn the fire-weak zombies near the Wilderness Crater lodestone, then from 40 move to air-weak desert crocodiles, which have lots of life points and minimal defence.",
+      "equipment": [
+        {"name": "Elemental staff matching the weakness", "note": "fire (zombies) / air (crocodiles)"},
+        {"name": "Splitbark or mystic armour", "note": "40/50 Defence tiers"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Zombies at the Wilderness Crater", "access": "low Wilderness — bring little", "teleport": "Wilderness Crater lodestone", "coords": null},
+        {"name": "Crocodiles along the River Elid (Kharidian Desert)", "access": "desert survival supplies", "teleport": "Sophanem/Nardah area teleports (e.g. Pharaoh's sceptre or lodestone)", "coords": null}
+      ],
+      "wikiSection": "Levels 30-40"
+    },
+    {
+      "name": "Fetid zombies (AFK)",
+      "goals": ["afk"],
+      "level": 40,
+      "endLevel": 70,
+      "xpRate": "~250 combat + 82.5 Constitution xp per kill; permanently aggressive — the wiki calls them 'ideal for AFK training'",
+      "effort": "low",
+      "how": "The air-weak fetid zombies (level 66, 5,000 LP) at the Wilderness crypt never lose aggression, so they keep piling onto you for long AFK stretches; it is Wilderness, so take only what you can afford to lose.",
+      "equipment": [
+        {"name": "Staff of air / best elemental staff", "note": "they are air-weak"},
+        {"name": "Cheap tanky robes + food", "note": "Wilderness risk — keep the loadout cheap"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Wilderness crypt, north-west of Fort Forinthry", "access": "Wilderness (PvP possible)", "teleport": "Grand Exchange lodestone, then north via Fort Forinthry", "coords": null}
+      ],
+      "wikiSection": "Levels 40-50"
+    },
+    {
+      "name": "Ankous & bloodvelds (safe spots)",
+      "goals": ["efficient"],
+      "level": 50,
+      "endLevel": 70,
+      "xpRate": "~362 combat + 119.6 Constitution xp/kill (ankous); ~237 xp/kill (bloodvelds)",
+      "effort": "medium",
+      "how": "Safe-spot the undead ankous (level 61, 7,250 LP) in the Stronghold of Security with air spells — a salve amulet boosts your damage against them; bloodvelds are a gentler alternative.",
+      "equipment": [
+        {"name": "Salve amulet (or enchanted)", "note": "damage boost vs undead ankous"},
+        {"name": "Mystic robes", "note": "level 50 magic armour"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Stronghold of Security (ankous, level 4)", "access": "none; safe-spots available", "teleport": "Edgeville lodestone, south to Barbarian Village", "coords": null}
+      ],
+      "wikiSection": "Levels 50-70"
+    },
+    {
+      "name": "Ivar, King of Bones",
+      "goals": ["efficient"],
+      "level": 50,
+      "endLevel": 70,
+      "xpRate": "~1,250-2,000 combat xp + 660 Constitution xp per kill, plus ~400 Prayer xp from colossal bones",
+      "effort": "high",
+      "how": "Fight this air-weak entry-level boss (level 206, 40,000 LP) in Hollow Hill; quick War's Retreat access makes kills fast to chain, and it teaches defensive prayers. Bring food at lower Defence.",
+      "equipment": [
+        {"name": "Best air staff + robes", "note": "air spells exploit its weakness"},
+        {"name": "Food / defensive prayers", "note": "it hits notably at low Defence"}
+      ],
+      "unlocks": ["Visions of Havenhythe"],
+      "locations": [
+        {"name": "Hollow Hill, north-east of Havenhythe", "access": "Visions of Havenhythe completed", "teleport": "War's Retreat portal", "coords": null}
+      ],
+      "wikiSection": "Levels 50-70"
+    },
+    {
+      "name": "High Level Alchemy",
+      "goals": ["afk"],
+      "level": 55,
+      "endLevel": null,
+      "xpRate": "65 xp/cast; up to 78,000 xp/h at 1,200 casts",
+      "gpRate": "~376 gp/cast with a fire staff before the alch value — near break-even (or profit) on well-chosen items",
+      "effort": "low",
+      "how": "Alch stacks of items (e.g. magic longbows) anywhere — classic low-attention training you can do while doing anything else; items convert to 60% of their value in coins.",
+      "equipment": [
+        {"name": "Staff of fire", "note": "cuts cost from ~566 to ~376 gp/cast"},
+        {"name": "Nature runes + alchable items", "note": "buy items close to their alch value"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Levels 55-58 (potentially all the way to 99)"
+    },
+    {
+      "name": "Abyss AFK (Corruption Blast)",
+      "goals": ["afk", "efficient"],
+      "level": 70,
+      "endLevel": null,
+      "xpRate": "~500,000-600,000 combat xp/h; Corruption Blast adds up to ~30% xp",
+      "effort": "low",
+      "how": "Camp a south corner of the Abyss where 15+ creatures stay aggressive, AoE-ing with Revolution; run to the opposite corner every ~10 minutes to reset aggression. Sustain with a vampyrism scrimshaw, blood amulet or Soul Split.",
+      "equipment": [
+        {"name": "Tier 70+ magic power armour", "note": "e.g. Subjugation (70 Defence)"},
+        {"name": "Vampyrism scrimshaw / blood amulet of fury", "note": "passive sustain while AFK"},
+        {"name": "Corruption Blast ability", "note": "up to 30% more xp on the pile"}
+      ],
+      "unlocks": ["~70 in combat stats recommended", "92 Prayer for Soul Split (optional)"],
+      "locations": [
+        {"name": "The Abyss (outer ring corners)", "access": "via Mage of Zamorak, low Wilderness north of Edgeville", "teleport": "Edgeville lodestone", "coords": null}
+      ],
+      "wikiSection": "Abyssal training"
+    },
+    {
+      "name": "Superglass Make",
+      "goals": ["profit"],
+      "level": 77,
+      "endLevel": null,
+      "xpRate": "78 xp/cast on a 2-tick cycle; up to ~234,000 Magic xp/h (plus up to ~420,000 Crafting xp/h)",
+      "gpRate": "up to ~7.5M gp/h with soda ash (~3,517 gp profit per cast)",
+      "effort": "high",
+      "how": "Bankstand casting Superglass Make on sand + soda ash/seaweed, converting 14 pairs per cast into ~1.3x molten glass; the 1-tick animation makes it intense but both fast and very profitable.",
+      "equipment": [
+        {"name": "Air staff (10 airs/cast saved)", "note": "cast needs 10 air, 6 fire, 2 astral"},
+        {"name": "Sand + soda ash (or seaweed)", "note": "soda ash currently the best profit"}
+      ],
+      "unlocks": ["Dream Mentor (Lunar spellbook)"],
+      "locations": [],
+      "wikiSection": "Levels 77-80"
+    },
+    {
+      "name": "String Jewellery",
+      "goals": ["afk"],
+      "level": 80,
+      "endLevel": null,
+      "xpRate": "83 xp/cast; ~130,000-160,000 xp/h (plus 4 Crafting xp per amulet)",
+      "gpRate": "~998 gp/cast with a mud battlestaff; small loss on cheap amulets, profit stringing high-end ones",
+      "effort": "low",
+      "how": "One click strings a whole backpack of unstrung amulets — a very low-attention bankstand method; just avoid walking or interacting, which interrupts the casting.",
+      "equipment": [
+        {"name": "Mud battlestaff", "note": "covers earth + water runes"},
+        {"name": "Unstrung amulets + astral runes", "note": "pick amulet type by cost/profit"}
+      ],
+      "unlocks": ["Lunar Diplomacy (Lunar spellbook)"],
+      "locations": [],
+      "wikiSection": "Levels 80-86"
+    }
+  ]
+}

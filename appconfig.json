@@ -1,0 +1,14 @@
+{
+	"appName": "Skill Training Advisor",
+	"description": "Pick a skill and a goal, and get the wiki's best training methods for your level - equipment, unlocks, and map locations included.",
+	"appUrl": "./index.html",
+	"configUrl": "./appconfig.json",
+	"iconUrl": "./icon.png",
+	"defaultWidth": 420,
+	"defaultHeight": 700,
+	"minWidth": 330,
+	"minHeight": 420,
+	"maxWidth": 800,
+	"maxHeight": 1200,
+	"permissions": "pixel,overlay"
+}

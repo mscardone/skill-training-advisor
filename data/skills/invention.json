@@ -1,0 +1,115 @@
+{
+  "id": "invention",
+  "name": "Invention",
+  "cap": 120,
+  "wikiPage": "Invention training",
+  "notes": "Elite skill unlocked at level 80 Smithing, Crafting and Divination (plus the guild tutorial); xp comes mainly from levelling augmented items and then siphoning or disassembling them.",
+  "methods": [
+    {
+      "name": "Tutorial & discoveries",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 4,
+      "xpRate": "Not stated; discoveries total 10.8M+ xp over the skill (one-time, boostable)",
+      "effort": "low",
+      "how": "Complete the Invention Tutorial with Doc at the Invention Guild, optimising each blueprint discovery puzzle; discover new blueprints as they unlock for large one-time xp.",
+      "equipment": [
+        {"name": "Inventor's tools", "note": "given at the guild"},
+        {"name": "Divine charges", "note": "power augmented items"}
+      ],
+      "unlocks": ["80 Smithing, 80 Crafting, 80 Divination", "Invention Tutorial at the Invention Guild (NE of Falador lodestone)"],
+      "locations": [
+        {"name": "Invention Guild", "access": "80 Smithing/Crafting/Divination", "teleport": "Falador lodestone (run north-east)", "coords": null}
+      ],
+      "wikiSection": "Levels 1–4"
+    },
+    {
+      "name": "Augment & disassemble cheap gear",
+      "goals": ["efficient"],
+      "level": 4,
+      "endLevel": 27,
+      "xpRate": "Not stated; fastest bootstrap to 27",
+      "effort": "medium",
+      "how": "Augment two tier 70-75 combat items (e.g. two black salamanders, ~762,900 coins total), level them to item level 5 through combat, then disassemble them for Invention xp; crafting divine charges also gives xp here.",
+      "equipment": [
+        {"name": "Augmentors", "note": "one per item"},
+        {"name": "Black salamanders x2", "note": "cheap tier-70 levelling items"},
+        {"name": "Divine charges", "note": "fuel; crafting them gives xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Levels 4–27"
+    },
+    {
+      "name": "Combat item levelling",
+      "goals": ["efficient"],
+      "level": 27,
+      "endLevel": null,
+      "xpRate": "Highly variable; faster than skilling methods",
+      "effort": "medium",
+      "how": "Fight with a fully augmented setup (main hand, off-hand if applicable, body, legs of your highest-tier gear); AoE damage — halberds like the noxious scythe, mechanised chinchompas, Greater Chain — levels items fastest. Siphon items at level 9 for more xp or level 12 for lower cost.",
+      "equipment": [
+        {"name": "Augmented high-tier weapon & armour", "note": "body and legs too"},
+        {"name": "Equipment siphons", "note": "xp without destroying the item"},
+        {"name": "XP Capacitor 5000", "note": "~2.48M gp; doubles item xp (100k item xp store)"},
+        {"name": "Mechanised chinchompas", "note": "AoE for ranged"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Combat"
+    },
+    {
+      "name": "Shattered Worlds",
+      "goals": ["efficient"],
+      "level": 27,
+      "endLevel": null,
+      "xpRate": "Not stated; combat alternative with strong item xp",
+      "effort": "high",
+      "how": "Fight through Shattered Worlds (worlds 91-95 or 116-120 recommended) with augmented halberd-range gear and an Essence of Finality, clearing warded chests and using the Feeling Pumped mutator; also feeds the Scavenging perk for components.",
+      "equipment": [
+        {"name": "Augmented halberd-type weapon", "note": "AoE hits level items fast"},
+        {"name": "Essence of Finality amulet", "note": "recommended setup"},
+        {"name": "Scavenging perk", "note": "components while training"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Shattered Worlds (Gamers' Grotto)", "access": "Combat minigame; worlds 91-95 or 116-120 recommended", "teleport": "Gamers' Grotto entrance north of Falador", "coords": null}
+      ],
+      "wikiSection": "Shattered Worlds"
+    },
+    {
+      "name": "Skilling item levelling",
+      "goals": ["afk"],
+      "level": 27,
+      "endLevel": null,
+      "xpRate": "Less than ~320,000 xp/h (varies by skill)",
+      "effort": "low",
+      "how": "Train gathering skills with augmented tools and siphon them (at level 9 for xp or 12 for cost): e.g. augmented crystal fishing rod at Fishing Frenzy (26,300+ item xp/h at 99 Fishing), crystal/dragon hatchet at crystal trees or ivy, pickaxe at Seren stones, or crystal hammer at the Artisans' Workshop.",
+      "equipment": [
+        {"name": "Augmented crystal fishing rod / hatchet / pickaxe", "note": "pick your skill"},
+        {"name": "Equipment siphons", "note": "siphon rather than disassemble tools"}
+      ],
+      "unlocks": ["High level (90+) in the chosen gathering skill for best item xp"],
+      "locations": [],
+      "wikiSection": "Skilling"
+    },
+    {
+      "name": "Creating ancient gizmos",
+      "goals": ["efficient"],
+      "level": 86,
+      "endLevel": null,
+      "xpRate": "~21,500,000 xp/h (32,200 xp per gizmo)",
+      "gpRate": "Costs ~22.6 gp/xp (~727,814 gp per gizmo; ~1.37B total for 86-120)",
+      "effort": "high",
+      "how": "Craft ancient weapon gizmos filled with timeworn components and disassemble them; extremely fast (86-120 in ~2.83 hours) but burns roughly 1.37 billion coins.",
+      "equipment": [
+        {"name": "Timeworn components", "note": "fill each ancient weapon gizmo"},
+        {"name": "Extreme invention potion", "note": "recommended for the method"},
+        {"name": "Ancient gizmos blueprint", "note": "must be discovered first"}
+      ],
+      "unlocks": ["Level 86 Invention", "Timeworn component discovery"],
+      "locations": [],
+      "wikiSection": "Creating gizmos (Level 86+)"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "firemaking",
+  "name": "Firemaking",
+  "cap": 110,
+  "wikiPage": "Pay-to-play Firemaking training",
+  "notes": "Mostly a buyable skill: fire lines are fastest, bonfires more AFK; the 110 cap adds eternal magic logs at level 100.",
+  "methods": [
+    {
+      "name": "Fire lines",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "~48k (logs) up to ~662,400 xp/h (eternal magic); ~1,200 logs/h",
+      "gpRate": "costs roughly 16-19 gp/xp at high tiers (guide range)",
+      "effort": "high",
+      "how": "Light lines of fires with the best logs you can afford, progressing oak 15, willow 30, maple 45, yew 60, magic 75, elder 90, eternal magic 100. ~20% faster than bonfires but click-heavy.",
+      "equipment": [
+        {"name": "Fired up set (ring of fire + flame gloves)", "note": "+2 to 5% xp"},
+        {"name": "Augmented tinderbox (Tinker 4)", "note": "20% chance of +25% xp"},
+        {"name": "Reborn phoenix familiar", "note": "7% chance to burn 2 logs at once"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Levels 1-110"
+    },
+    {
+      "name": "Bonfires",
+      "goals": ["afk"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "~49.6k (logs) up to ~546,250 xp/h (eternal magic); ~950 logs/h",
+      "gpRate": "costs ~14.5-15.2 gp/xp (guide range)",
+      "effort": "low",
+      "how": "Add your best logs to a bonfire or portable brazier; semi-AFK with no banking runs, slightly slower than lines.",
+      "equipment": [
+        {"name": "Portable brazier", "note": "+14.4% xp and saves logs"},
+        {"name": "Pitch can", "note": "bonfire tick time 6 -> 5 ticks"},
+        {"name": "Fired up set (ring of fire + flame gloves)", "note": "+2 to 5% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Levels 1-110"
+    },
+    {
+      "name": "Incense sticks",
+      "goals": ["profit"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "~17.9k (wooden) to ~136k xp/h (magic) making bases",
+      "gpRate": "willow stick bases: ~+1.01M gp/h while training (guide)",
+      "effort": "medium",
+      "how": "Combine 2 logs into 1 incense stick base; adding ashes then repeats the same Firemaking xp. Willow sticks (level 30) are the guide's profitable pick.",
+      "equipment": [
+        {"name": "Logs + impious/accursed ashes", "note": "bases then ashes; herbs later add Prayer xp"},
+        {"name": "Fired up set (ring of fire + flame gloves)", "note": "+2 to 5% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Incense sticks"
+    },
+    {
+      "name": "The Book of Char",
+      "goals": ["efficient"],
+      "level": 74,
+      "endLevel": null,
+      "xpRate": "~1.1-1.6M xp/h during its 2-minute daily activation (double xp)",
+      "gpRate": "costs the logs you lay down",
+      "effort": "high",
+      "how": "Unleash the book (once per day, resets 00:00 UTC) and run over pre-laid lines of logs - they ignite instantly for double xp. Pre-place logs with a Beast of Burden; cannot stack with other xp boosters.",
+      "equipment": [
+        {"name": "Book of char", "note": "reward from The Firemaker's Curse"},
+        {"name": "Beast of Burden familiar", "note": "carries logs to lay longer lines"}
+      ],
+      "unlocks": ["The Firemaker's Curse quest (requires 74 Firemaking)"],
+      "locations": [],
+      "wikiSection": "The Book of Char"
+    },
+    {
+      "name": "Curly roots",
+      "goals": ["afk"],
+      "level": 83,
+      "endLevel": null,
+      "xpRate": "~305k xp/h; over 670k xp/h with Superheat Form (guide calls that the best in-game)",
+      "gpRate": "free",
+      "effort": "low",
+      "how": "Chop curly jade roots (83 Woodcutting) in the Jadinko Lair and burn them on the lair's special firepits; semi-AFK and costless.",
+      "equipment": [
+        {"name": "Fired up set (ring of fire + flame gloves)", "note": "+2 to 5% xp"},
+        {"name": "Superheat Form", "note": "99 Prayer curse - roughly doubles rates"}
+      ],
+      "unlocks": ["83 Woodcutting (to chop the roots)"],
+      "locations": [
+        {"name": "Jadinko Lair", "access": "open; south of the Herblore Habitat, Karamja", "teleport": "Herblore Habitat teleports (south Karamja)", "coords": null}
+      ],
+      "wikiSection": "Curly roots"
+    },
+    {
+      "name": "Sharp shell shards",
+      "goals": ["efficient", "afk"],
+      "level": 87,
+      "endLevel": null,
+      "xpRate": "410k base xp/h, upwards of ~525k with boosts; 341.9 xp per shard",
+      "gpRate": "costs ~1.84 gp/xp (~625 gp per tradeable shard)",
+      "effort": "low",
+      "how": "Ignite stacks of sharp shell shards - up to 60 burn in a row for about 3 minutes of AFK per click. Buy them on the GE or earn 12-15 per egg from the post-Extinction egg activity.",
+      "equipment": [
+        {"name": "Sharp shell shards", "note": "tradeable; stock up on the GE"},
+        {"name": "Fired up set (ring of fire + flame gloves)", "note": "+2 to 5% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Sharp shell shards"
+    }
+  ]
+}

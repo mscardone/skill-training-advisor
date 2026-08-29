@@ -1,0 +1,180 @@
+{
+  "id": "dungeoneering",
+  "name": "Dungeoneering",
+  "cap": 120,
+  "wikiPage": "Pay-to-play Dungeoneering training",
+  "notes": "Train by clearing Daemonheim floors (redo all floors each reset); You Are It trinkets can skip early levels (5 x 10,000 xp).",
+  "methods": [
+    {
+      "name": "Solo small/medium floors",
+      "goals": [
+        "efficient"
+      ],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "Not stated; scales with floor depth — prioritise completion speed over xp per floor",
+      "effort": "high",
+      "how": "Rush small floors (mediums are recommended for soloers) at high complexity: skip skilling, kill only what blocks progress, and clear every unlocked floor for the prestige bonus. Armour, food, potions and familiars are rarely needed.",
+      "equipment": [
+        {
+          "name": "Ring of kinship",
+          "note": "teleport to Daemonheim and party system"
+        },
+        {
+          "name": "Gorajan trailblazer outfit",
+          "note": "xp boost inside Daemonheim"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Daemonheim",
+          "access": "No requirements",
+          "teleport": "Ring of kinship",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Small floors"
+    },
+    {
+      "name": "Large floors (5-man)",
+      "goals": [
+        "efficient"
+      ],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "Not stated; designed for the highest xp and token rates (64-room 8x8 floors)",
+      "effort": "high",
+      "how": "Clear large floors with a coordinated 5-player team, keying and clearing rooms in parallel; the guide recommends larges for Furnished floors early on and for Occult/Warped floors at 71-95+.",
+      "equipment": [
+        {
+          "name": "Ring of kinship",
+          "note": "form the 5-player party"
+        },
+        {
+          "name": "Gorajan trailblazer outfit",
+          "note": "xp boost"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Daemonheim",
+          "access": "No requirements; 5-player party",
+          "teleport": "Ring of kinship",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Large floors"
+    },
+    {
+      "name": "Sinkholes",
+      "goals": [
+        "efficient"
+      ],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "XP lamps scale with level; huge lamp is nearly double a small one. Twice daily",
+      "effort": "medium",
+      "how": "Join the five-player Sinkholes raid (emerges at half past each hour, 15-minute window; playable twice per day) and grab resources/lamps for a Dungeoneering xp lamp at the end.",
+      "equipment": [
+        {
+          "name": "Ring of kinship",
+          "note": "reach Daemonheim camp quickly"
+        }
+      ],
+      "unlocks": [
+        "Members-only D&D"
+      ],
+      "locations": [
+        {
+          "name": "Sinkhole sites (18 locations)",
+          "access": "Talk to Talsar at the Daemonheim camp for a teleport",
+          "teleport": "Dungeoneering portal in Prifddinas or Talsar",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Sinkholes"
+    },
+    {
+      "name": "Daily challenges",
+      "goals": [
+        "efficient"
+      ],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "~100,000-200,000 xp per day",
+      "effort": "medium",
+      "how": "Block most other daily challenges so Dungeoneering dailies appear often, then complete the assigned floors for a large xp payout.",
+      "equipment": [
+        {
+          "name": "Ring of kinship",
+          "note": "quick access to floors"
+        }
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Alternative methods of gaining experience"
+    },
+    {
+      "name": "Elite Dungeon trash runs",
+      "goals": [
+        "efficient"
+      ],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "Upwards of ~130,000 xp/h (3-player team, killing only early mobs and mini-bosses)",
+      "effort": "high",
+      "how": "With a team of three, repeatedly kill the early mobs and mini-bosses of an Elite Dungeon for large amounts of Dungeoneering xp (plus combat xp and loot).",
+      "equipment": [
+        {
+          "name": "High-tier combat gear",
+          "note": "80+ combat stats recommended"
+        },
+        {
+          "name": "Food and prayer supplies",
+          "note": "sustained combat"
+        }
+      ],
+      "unlocks": [
+        "80+ combat stats recommended"
+      ],
+      "locations": [
+        {
+          "name": "Elite Dungeons",
+          "access": "Teams of up to 3; 80+ combat stats recommended",
+          "teleport": "Elite dungeon entrance teleports",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Elite Dungeons"
+    },
+    {
+      "name": "Resource dungeons",
+      "goals": [
+        "efficient"
+      ],
+      "level": 10,
+      "endLevel": null,
+      "xpRate": "One-time xp per dungeon for very little effort (no tokens)",
+      "effort": "low",
+      "how": "Enter each resource dungeon around Gielinor once for a lump of Dungeoneering xp; unlike floors this gives no tokens (floors give 1 token per 5 xp).",
+      "equipment": [
+        {
+          "name": "None required",
+          "note": "just meet each dungeon's level"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Resource dungeons across Gielinor",
+          "access": "Dungeoneering level varies per dungeon",
+          "teleport": "Varies (lodestones near each entrance)",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Resource dungeons"
+    }
+  ]
+}

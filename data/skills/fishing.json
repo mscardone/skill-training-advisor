@@ -1,0 +1,156 @@
+{
+  "id": "fishing",
+  "name": "Fishing",
+  "cap": 99,
+  "wikiPage": "Pay-to-play Fishing training",
+  "notes": "Cap is still 99 (no 110 expansion as of Aug 2026). Fury shark outfit, urns (+20–25%) and Crystallise (+20%, 88 Magic) boost most methods.",
+  "methods": [
+    {
+      "name": "Crayfish",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 20,
+      "xpRate": "~11.5k xp/h",
+      "effort": "low",
+      "how": "Catch raw crayfish with a crayfish cage — no bait needed. Roughly 23 minutes from level 1 to 20.",
+      "equipment": [
+        {"name": "Crayfish cage", "note": "only tool needed"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "East of Lumbridge church", "access": "None", "teleport": "Lumbridge lodestone", "coords": null},
+        {"name": "Taverley lake (north shore)", "access": "None — near Nicholas Angle", "teleport": "Taverley lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 1-20"
+    },
+    {
+      "name": "Fly fishing (trout/salmon)",
+      "goals": ["efficient"],
+      "level": 20,
+      "endLevel": 70,
+      "xpRate": "~17–57k xp/h (scales with level)",
+      "effort": "medium",
+      "how": "Fly-fish raw trout (20) and salmon (30) with feathers, dropping the fish. From level 58, barbarian fishing gives equivalent xp plus Strength/Agility xp.",
+      "equipment": [
+        {"name": "Fly fishing rod", "note": "shop-bought"},
+        {"name": "Feathers", "note": "~6 gp each; up to 1,000/day from shops, or feather packs ~7.5 gp"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Gunnarsgrunn (Barbarian Village) river", "access": "None", "teleport": "Edgeville lodestone", "coords": null},
+        {"name": "River Lum, Lumbridge", "access": "None", "teleport": "Lumbridge lodestone", "coords": null},
+        {"name": "Shilo Village", "access": "Shilo Village quest — bank close to the spots", "teleport": "Shilo cart from Brimhaven", "coords": null}
+      ],
+      "wikiSection": "Levels 20-70"
+    },
+    {
+      "name": "Ghostly sole",
+      "goals": ["afk"],
+      "level": 66,
+      "endLevel": null,
+      "xpRate": "~90–100k xp/h at 99",
+      "effort": "low",
+      "how": "Fish ghostly sole at the Reflection Pool. With signs of the porter or the Fury shark outfit's consume option it is fully AFK to the lobby timer; a bank is nearby for the non-AFK variant.",
+      "equipment": [
+        {"name": "Signs of the porter", "note": "or Fury shark outfit's consume option for full AFK"},
+        {"name": "Fury shark outfit", "note": "success and xp bonuses; can consume catches"}
+      ],
+      "unlocks": ["Necromancy! quest"],
+      "locations": [
+        {"name": "Reflection Pool, City of Um", "access": "Necromancy! quest", "teleport": "City of Um lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 66-99+"
+    },
+    {
+      "name": "Barbarian fishing",
+      "goals": ["efficient"],
+      "level": 70,
+      "endLevel": 72,
+      "xpRate": "~63k xp/h",
+      "effort": "medium",
+      "how": "Catch leaping trout, salmon and sturgeon with a heavy fishing rod; each catch also gives 5–7 Strength and Agility xp.",
+      "equipment": [
+        {"name": "Heavy fishing rod", "note": "from Otto Godblessed"},
+        {"name": "Feathers or fishing bait", "note": "cheap bait"}
+      ],
+      "unlocks": ["30 Strength and 30 Agility", "Otto Godblessed's barbarian fishing training"],
+      "locations": [
+        {"name": "Otto's lake, Baxtorian Falls", "access": "Start barbarian training with Otto", "teleport": "Games necklace to Barbarian Outpost", "coords": null}
+      ],
+      "wikiSection": "Levels 70-72"
+    },
+    {
+      "name": "Menaphos fishing",
+      "goals": ["efficient"],
+      "level": 72,
+      "endLevel": 88,
+      "xpRate": "~85k xp/h base; up to ~120k with full Fury shark outfit and tier 8 reputation",
+      "effort": "medium",
+      "how": "Fish desert sole, catfish and beltfish in the Port district while earning Menaphos reputation; the VIP skilling area's spots deplete at half rate.",
+      "equipment": [
+        {"name": "Fury shark outfit", "note": "biggest boost here"},
+        {"name": "Decorated fishing urns", "note": "+20% xp (+25% with urn enhancer)"}
+      ],
+      "unlocks": ["The Jack of Spades (partial) — Menaphos access"],
+      "locations": [
+        {"name": "Menaphos Port district", "access": "The Jack of Spades", "teleport": "Menaphos lodestone", "coords": null},
+        {"name": "Menaphos VIP skilling area", "access": "High Menaphos reputation", "teleport": "Menaphos lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 72-93"
+    },
+    {
+      "name": "Croesus Front (colonised guards)",
+      "goals": ["efficient", "profit"],
+      "level": 88,
+      "endLevel": 94,
+      "xpRate": "~120–200k xp/h at 99 with boosts",
+      "effort": "medium",
+      "how": "Fish fungal and enriched fungal algae from colonised guards at the Croesus Front; Elder Troves arrive every 6–12 minutes plus resonant anima of Bik drops.",
+      "equipment": [
+        {"name": "Full Shark outfit", "note": "to consume fish on the spot"},
+        {"name": "Upgraded Pontifex shadow ring", "note": "optional but beneficial"}
+      ],
+      "unlocks": ["92 Fishing recommended to use all nodes"],
+      "locations": [
+        {"name": "Croesus Front, Senntisten (Elder God Wars Dungeon)", "access": "88 Fishing (92 for all nodes)", "teleport": "War's Retreat Croesus portal / Senntisten dig site", "coords": null}
+      ],
+      "wikiSection": "Levels 88-99+"
+    },
+    {
+      "name": "Fishing Frenzy",
+      "goals": ["efficient"],
+      "level": 94,
+      "endLevel": null,
+      "xpRate": "285k+ xp/h at 99",
+      "effort": "high",
+      "how": "Click the fast-moving frenzy spots at the Deep Sea Fishing hub; every 10 streak adds 1% xp up to +20% at 200. Streak halves after 6 seconds idle and is lost on logout.",
+      "equipment": [
+        {"name": "Fury shark outfit", "note": "xp and success boosts"},
+        {"name": "Decorated fishing urns", "note": "+20% xp"}
+      ],
+      "unlocks": ["Deep Sea Fishing hub — talk to Goomah at the Fishing Guild (68 Fishing to enter)"],
+      "locations": [
+        {"name": "Deep Sea Fishing hub", "access": "94 Fishing for frenzy spots", "teleport": "Skills necklace to Fishing Guild, then Goomah", "coords": null}
+      ],
+      "wikiSection": "Levels 94-99+"
+    },
+    {
+      "name": "Wobbegongs",
+      "goals": ["profit"],
+      "level": 96,
+      "endLevel": null,
+      "xpRate": "~137k xp/h at 99",
+      "effort": "medium",
+      "how": "Fish rare wobbegongs on Uncharted Isles (~100 per spot daily, ~30 min each); cook into wobbegong oil at 96 Cooking for better value. Sojobo/Hubbub contracts add xp (up to 7 daily with upgrades).",
+      "equipment": [
+        {"name": "Arc supplies", "note": "3 per voyage; 5 free daily"},
+        {"name": "Fury shark outfit", "note": "xp boost"}
+      ],
+      "unlocks": ["Impressing the Locals", "Flag Fall miniquest"],
+      "locations": [
+        {"name": "Uncharted Isles, The Arc", "access": "Sail from Waiko", "teleport": "Arc journal teleport to Waiko", "coords": null}
+      ],
+      "wikiSection": "Levels 96-99+"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "id": "hunter",
+  "name": "Hunter",
+  "cap": 110,
+  "wikiPage": "Hunter training",
+  "notes": "Cap raised to 110 by Havenhythe part 1 (March 2026). Flower-baited whirligig hunting at Het's Oasis dominates the mid-game; Big Game Hunter dominates 96+.",
+  "methods": [
+    {
+      "name": "Bird snaring (swifts, twitches, wagtails)",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 30,
+      "xpRate": "~6k xp/h at 1, ~23k at 11, ~40k at 19+",
+      "effort": "medium",
+      "how": "Lay bird snares: crimson swifts (1), cerulean twitches (11), tropical wagtails (19); more traps as your level rises.",
+      "equipment": [
+        {"name": "Bird snares", "note": "carry several; traps scale with level"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Taverley (north of the druids)", "access": "None — crimson swifts", "teleport": "Taverley lodestone", "coords": null},
+        {"name": "Rellekka Hunter area", "access": "None — cerulean twitches", "teleport": "Fairy ring DKS", "coords": null},
+        {"name": "Feldip Hunter area", "access": "None — tropical wagtails, north of the Monastery of Ascension", "teleport": "Fairy ring AKS / Oo'glog lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 1-11: Catching crimson swift"
+    },
+    {
+      "name": "Gliding whirligigs",
+      "goals": ["efficient", "profit"],
+      "level": 30,
+      "endLevel": 50,
+      "xpRate": "~50–75k xp/h",
+      "effort": "medium",
+      "how": "Bait flower baskets with roses by the Het's Oasis crocodile pools to lure gliding whirligig scarabs, then catch them. Shells (~24k gp each) more than cover flower costs.",
+      "equipment": [
+        {"name": "Roses", "note": "basket bait — gathered around Het's Oasis"},
+        {"name": "Hunter's outfit", "note": "up to 6% bonus xp"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Het's Oasis pools", "access": "None", "teleport": "Het's Oasis lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 30-50: Catching gliding whirligigs"
+    },
+    {
+      "name": "Swift whirligigs",
+      "goals": ["efficient", "profit"],
+      "level": 50,
+      "endLevel": 63,
+      "xpRate": "~60–70k xp/h; 200k+ after 3,000 catches",
+      "effort": "medium",
+      "how": "Bait flower baskets with irises at Het's Oasis; catch mastery ramps rates steeply. Shells sell ~13.4k gp each. Red salamanders (59, ~72k) are a similar-rate alternative.",
+      "equipment": [
+        {"name": "Irises", "note": "basket bait"},
+        {"name": "Volcanic trapper outfit", "note": "+7% success, 10% double loot, 6 traps"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Het's Oasis", "access": "None", "teleport": "Het's Oasis lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 50-70: Catching swift whirligigs"
+    },
+    {
+      "name": "Carnivorous chinchompas",
+      "goals": ["efficient"],
+      "level": 63,
+      "endLevel": 70,
+      "xpRate": "~82k xp/h (black salamanders at 67: ~110–186k)",
+      "effort": "medium",
+      "how": "Box-trap carnivorous chinchompas in the Feldip Hunter area; switch to black salamanders at 67 if you prefer faster xp.",
+      "equipment": [
+        {"name": "Box traps", "note": "5–6 with outfit"},
+        {"name": "Spirit graahk (57 Summoning)", "note": "+5 invisible Hunter levels"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Feldip Hunter area", "access": "None", "teleport": "Fairy ring AKS / Oo'glog lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 63-70: Carnivorous chinchompas"
+    },
+    {
+      "name": "Hasty whirligigs",
+      "goals": ["efficient"],
+      "level": 70,
+      "endLevel": 90,
+      "xpRate": "~125–200k xp/h with unlocks",
+      "effort": "medium",
+      "how": "Bait flower baskets with hydrangeas at Het's Oasis; intensity and catch mastery push rates toward 200k. Charming moths (88) are an alternative at 180–240k.",
+      "equipment": [
+        {"name": "Hydrangeas", "note": "basket bait"},
+        {"name": "Hunter urns", "note": "+20% xp (+25% with enhancer)"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Het's Oasis", "access": "None", "teleport": "Het's Oasis lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 70-90: Catching hasty whirligigs"
+    },
+    {
+      "name": "Charm sprites",
+      "goals": ["afk"],
+      "level": 72,
+      "endLevel": null,
+      "xpRate": "~60–100k xp/h",
+      "effort": "medium",
+      "how": "Track and net charm sprites with the yaktwee stick for charm slices (Summoning charms) — the wiki's lower-intensity alternative for this bracket. 1,000 catches unlocks the enhanced yaktwee stick (+2% Hunter xp).",
+      "equipment": [
+        {"name": "Yaktwee stick", "note": "2,000 gp"},
+        {"name": "Sprite lure", "note": "2,000 gp"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Charm sprite hunter area, south-west of the Tree Gnome Stronghold", "access": "None (72 cannot be boosted)", "teleport": "Spirit tree to Tree Gnome Stronghold", "coords": null}
+      ],
+      "wikiSection": "Charm sprites"
+    },
+    {
+      "name": "Anachronia Big Game Hunter",
+      "goals": ["profit"],
+      "level": 75,
+      "endLevel": null,
+      "xpRate": "~90–400k xp/h (6–21k Hunter xp per kill)",
+      "gpRate": "~14.5–24.7M gp/h by dinosaur tier",
+      "effort": "high",
+      "how": "Bait a pad, build scorpion traps and poisoned spears mid-encounter, then skin the dinosaur for hides, bones and scales. Each dinosaur can be hunted 5–6 times before a 1-hour cooldown.",
+      "equipment": [
+        {"name": "Raw bait fish/meat", "note": "specific bait per dinosaur"},
+        {"name": "Jungle logs and vines", "note": "gathered on-site for spears/traps"}
+      ],
+      "unlocks": ["55 Slayer minimum (dinosaurs 75–96 Hunter / 55–76 Slayer; boostable)"],
+      "locations": [
+        {"name": "Anachronia bait pads", "access": "None beyond levels", "teleport": "Anachronia lodestone", "coords": null}
+      ],
+      "wikiSection": "Big Game Hunter"
+    },
+    {
+      "name": "Speedy whirligigs",
+      "goals": ["efficient"],
+      "level": 90,
+      "endLevel": 96,
+      "xpRate": "~224–272k xp/h (up to ~670k at maximum intensity)",
+      "effort": "medium",
+      "how": "Bait flower boxes with hollyhocks at Het's Oasis and keep intensity high; crystal skillchompas (97, 250–300k) are an alternative.",
+      "equipment": [
+        {"name": "Hollyhocks", "note": "flower-box bait"},
+        {"name": "Volcanic trapper outfit", "note": "+7% success, 6 traps"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Het's Oasis", "access": "None", "teleport": "Het's Oasis lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 90-110+: Catching speedy whirligigs"
+    },
+    {
+      "name": "Havenhythe Big Game Hunter",
+      "goals": ["efficient", "profit"],
+      "level": 96,
+      "endLevel": null,
+      "xpRate": "~420k–2,464,500 xp/h (21–75k xp per encounter; creatures 96→110)",
+      "gpRate": "~26.5–30.3M gp/h (giant chinchompas / kebbits)",
+      "effort": "high",
+      "how": "Trap-and-bait giant chinchompas and kebbits in Hollow Hill's pens — four tiers of creatures from 96 to 110 Hunter (levels boostable to start an encounter). Same loop as Anachronia BGH.",
+      "equipment": [
+        {"name": "Bait and trap materials", "note": "gathered for each encounter"},
+        {"name": "Hunter cape (99)", "note": "instant trap deployment"}
+      ],
+      "unlocks": ["77 Slayer", "Visions of Havenhythe (region access)"],
+      "locations": [
+        {"name": "Hollow Hill, Havenhythe (near Ivar, King of Bones)", "access": "Visions of Havenhythe; 77 Slayer", "teleport": "Wendlewick lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 96-110+: Havenhythe Big Game Hunter"
+    }
+  ]
+}

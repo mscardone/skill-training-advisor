@@ -1,0 +1,156 @@
+{
+  "id": "divination",
+  "name": "Divination",
+  "cap": 99,
+  "wikiPage": "Divination training",
+  "notes": "Harvest wisps and convert memories at the rift; craft each tier's boon (+10% conversion xp). From 70, the wiki recommends all further training in the Hall of Memories.",
+  "methods": [
+    {
+      "name": "Pale to bright wisps",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 30,
+      "xpRate": "~5k xp/h at 1, ~10k at 10, ~14k at 20 (with bought energy; slightly less without)",
+      "effort": "low",
+      "how": "Harvest pale (1), flickering (10) and bright (20) wisps, converting memories at the rift; buying extra energy to convert with is faster but costs gp.",
+      "equipment": [
+        {"name": "Boon of each energy tier", "note": "+10% conversion xp, craft as you unlock"},
+        {"name": "Diviner's outfit (from 35)", "note": "up to 6% bonus xp"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "South-east of Draynor Village", "access": "None — pale wisps", "teleport": "Draynor Village lodestone", "coords": null},
+        {"name": "East of the Falador lodestone", "access": "None — flickering wisps", "teleport": "Falador lodestone", "coords": null},
+        {"name": "East of Varrock (south-west of the Dig Site)", "access": "None — bright wisps", "teleport": "Varrock lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 1–10"
+    },
+    {
+      "name": "Cleansing corrupt shards (Gate of Elidinis)",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "Scales with level — ~285k xp/h at 99",
+      "effort": "medium",
+      "how": "Cleanse corrupt shards at the Gate of Elidinis encounter atop the Sanctum of Rebirth, using the Ichthlarin's Aid prayer method or sustaining with food.",
+      "equipment": [
+        {"name": "Food or Ichthlarin's Aid", "note": "the two survival methods"}
+      ],
+      "unlocks": ["Ode of the Devourer quest"],
+      "locations": [
+        {"name": "Sanctum of Rebirth (the Underworld)", "access": "Ode of the Devourer", "teleport": "Gondola near the Suspicious Stranger (Um) / War's Retreat boss portal", "coords": null}
+      ],
+      "wikiSection": "Cleansing corrupt shards"
+    },
+    {
+      "name": "Glowing and sparkling wisps",
+      "goals": ["efficient"],
+      "level": 30,
+      "endLevel": 50,
+      "xpRate": "~19k xp/h at 30, ~28k at 40 (with bought energy)",
+      "effort": "low",
+      "how": "Harvest glowing wisps (30) south of Seers' Village, then sparkling wisps (40) near the Fremennik Slayer Dungeon.",
+      "equipment": [
+        {"name": "Diviner's outfit", "note": "up to 6% bonus xp"},
+        {"name": "Boon of glowing/sparkling energy", "note": "+10% conversion xp"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "South of Seers' Village (east of the Sorcerer's Tower)", "access": "None — glowing wisps", "teleport": "Seers' Village lodestone", "coords": null},
+        {"name": "South-west of the Fremennik Slayer Dungeon", "access": "None — sparkling wisps", "teleport": "Fairy ring AJR", "coords": null}
+      ],
+      "wikiSection": "Levels 30–40"
+    },
+    {
+      "name": "Guthixian Cache",
+      "goals": ["efficient"],
+      "level": 35,
+      "endLevel": null,
+      "xpRate": "47 xp per point at 35 up to 367 at 99; max 100 points per cache",
+      "effort": "low",
+      "how": "Enter a cache rift (one opens after 800 memories are deposited at that energy rift) and convert memories inside for points; rewards include 10% boosts — double divine-location loot, porter charge saves, or mass memory conversion.",
+      "equipment": [
+        {"name": "Nothing required", "note": "just enter the open rift"},
+        {"name": "Memory strands", "note": "quick teleport to the Memorial's rift"}
+      ],
+      "unlocks": ["35 Divination (boostable)"],
+      "locations": [
+        {"name": "Any energy rift with an open cache", "access": "None beyond level", "teleport": "Sixth-Age circuit / memory strands / Falador lodestone", "coords": null}
+      ],
+      "wikiSection": "Guthixian Cache"
+    },
+    {
+      "name": "Gleaming wisps",
+      "goals": ["efficient"],
+      "level": 50,
+      "endLevel": 60,
+      "xpRate": "~33k xp/h with bought energy (~27k without)",
+      "effort": "low",
+      "how": "Harvest gleaming wisps in the middle of the Karamja jungle, north-east of the nature altar and Shilo Village.",
+      "equipment": [
+        {"name": "Diviner's outfit", "note": "up to 6% bonus xp"},
+        {"name": "Boon of gleaming energy", "note": "+10% conversion xp"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Karamja jungle (north-east of the nature altar)", "access": "None", "teleport": "Shilo cart from Brimhaven / Karamja lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 50–60"
+    },
+    {
+      "name": "Vibrant wisps",
+      "goals": ["efficient"],
+      "level": 60,
+      "endLevel": 65,
+      "xpRate": "~35k xp/h",
+      "effort": "low",
+      "how": "Harvest vibrant wisps north-west of South Feldip Hills.",
+      "equipment": [
+        {"name": "Diviner's outfit", "note": "up to 6% bonus xp"},
+        {"name": "Boon of vibrant energy", "note": "+10% conversion xp"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "North-west of South Feldip Hills", "access": "None", "teleport": "Oo'glog lodestone / spirit tree", "coords": null}
+      ],
+      "wikiSection": "Levels 60–65"
+    },
+    {
+      "name": "Empowered Senntisten crystals",
+      "goals": ["efficient"],
+      "level": 65,
+      "endLevel": 75,
+      "xpRate": "~65k xp/h",
+      "effort": "medium",
+      "how": "Transmute empowered Senntisten crystals in the Empty Throne Room.",
+      "equipment": [
+        {"name": "Diviner's outfit", "note": "up to 6% bonus xp"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "The Empty Throne Room", "access": "Portal south-east of the Varrock Dig Site", "teleport": "Dig Site pendant / Senntisten teleport", "coords": null}
+      ],
+      "wikiSection": "Levels 65–75"
+    },
+    {
+      "name": "Hall of Memories",
+      "goals": ["efficient", "afk"],
+      "level": 70,
+      "endLevel": null,
+      "xpRate": "AFK: ~93k xp/h at 70 rising to ~205k at 95+; 2-tick: ~140k at 70 up to ~310k at 95+",
+      "effort": "low",
+      "how": "Harvest divine memories beneath the Memorial to Guthix (lustrous 70, brilliant 80, radiant 85, luminous 90, incandescent 95) and deposit jars at the unstable rift; grab shared core memories when they spawn. 2-ticking raises rates roughly 50%.",
+      "equipment": [
+        {"name": "Memory dowser (80)", "note": "harvest from 7 tiles and auto-deposit"},
+        {"name": "Elder divination outfit", "note": "80 Div + 20 Invention; best xp boost"},
+        {"name": "Divination urns", "note": "+20% xp"},
+        {"name": "Nightmare muspah (81 Summoning)", "note": "stores 32 memories, more enriched"}
+      ],
+      "unlocks": ["70 Divination to enter"],
+      "locations": [
+        {"name": "Hall of Memories (pool at the Memorial to Guthix)", "access": "70 Divination", "teleport": "Sixth-Age circuit / memory strands / charged engram", "coords": null}
+      ],
+      "wikiSection": "Levels 70–99+"
+    }
+  ]
+}

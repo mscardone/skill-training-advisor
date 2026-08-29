@@ -1,0 +1,192 @@
+{
+  "id": "mining",
+  "name": "Mining",
+  "cap": 110,
+  "wikiPage": "Pay-to-play Mining training",
+  "notes": "Post-rework Mining: click rockertunities and keep stamina up for top rates; AFK play works at lower rates. Cap raised to 110 (primal ore) on 12 August 2024.",
+  "methods": [
+    {
+      "name": "Early ores (copper to luminite)",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 50,
+      "xpRate": "~5–45k xp/h (scales by tier)",
+      "effort": "medium",
+      "how": "Mine copper/tin, then iron at 10, coal at 20, mithril at 30, adamantite and luminite at 40, moving mine as you level. Ores stack in an ore box.",
+      "equipment": [
+        {"name": "Best pickaxe for your level", "note": "upgrade every tier; wield it to save a slot"},
+        {"name": "Ore box", "note": "stores ores; upgrade with Smithing"},
+        {"name": "Varrock armour 1+", "note": "chance of extra ore, from Varrock achievements"},
+        {"name": "Mining urns", "note": "+20% xp banked as urn teleports"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Burthorpe mine", "access": "None (copper/tin)", "teleport": "Burthorpe lodestone", "coords": null},
+        {"name": "Lumbridge south-west mine", "access": "None (iron, coal)", "teleport": "Lumbridge lodestone", "coords": null},
+        {"name": "Varrock south-east mine", "access": "None (mithril)", "teleport": "Varrock lodestone", "coords": null},
+        {"name": "Rimmington mine", "access": "None (adamantite/luminite)", "teleport": "Port Sarim lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 1-10: Copper/Tin"
+    },
+    {
+      "name": "Runite",
+      "goals": ["efficient"],
+      "level": 50,
+      "endLevel": 60,
+      "xpRate": "~60k xp/h",
+      "effort": "medium",
+      "how": "Mine runite rocks; use an ore box and bank rarely. Runite stays worthwhile as ore for smithing or sale.",
+      "equipment": [
+        {"name": "Rune pickaxe or better", "note": "crystal pickaxe later if unlocked"},
+        {"name": "Ore box", "note": "fewer bank trips"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Fight Arena south-east mine", "access": "None", "teleport": "Yanille lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 50-60: Runite"
+    },
+    {
+      "name": "Orichalcite and drakolith",
+      "goals": ["efficient"],
+      "level": 60,
+      "endLevel": 70,
+      "xpRate": "~60–85k xp/h (wiki gives no single figure; between runite and phasmatite tiers)",
+      "effort": "medium",
+      "how": "Mine orichalcite and drakolith (both needed later for necronium smithing). The Mining Guild has both within reach of a bank deposit.",
+      "equipment": [
+        {"name": "Orikalkum pickaxe or better", "note": "smithable at 60"},
+        {"name": "Ore box", "note": "fewer bank trips"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Mining Guild", "access": "60 Mining (5 orichalcite rocks)", "teleport": "Falador lodestone", "coords": null},
+        {"name": "Mining Guild resource dungeon", "access": "60 Mining + 45 Dungeoneering (4 drakolith rocks)", "teleport": "Falador lodestone", "coords": null},
+        {"name": "Wilderness south-west mine (level 9)", "access": "None — 8 orichalcite rocks; dangerous", "teleport": "Edgeville lodestone", "coords": null},
+        {"name": "Anachronia canyon mine", "access": "Setting The Foundation achievement (5 orichalcite, 6 drakolith)", "teleport": "Anachronia lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 60-70: Orichalcite/Drakolith"
+    },
+    {
+      "name": "Phasmatite and necrite",
+      "goals": ["efficient"],
+      "level": 70,
+      "endLevel": 80,
+      "xpRate": "~85k xp/h",
+      "effort": "medium",
+      "how": "Mine phasmatite or necrite. The Dwarven Mine resource dungeon is compact; Haunted Mine level 6 has the most phasmatite rocks.",
+      "equipment": [
+        {"name": "Necronium pickaxe or better", "note": "smithable at 70"},
+        {"name": "Ore box", "note": "fewer bank trips"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Dwarven Mine resource dungeon", "access": "15 Dungeoneering (necrite); phasmatite rocks need Hard Daemonheim achievements", "teleport": "Falador lodestone", "coords": null},
+        {"name": "Port Phasmatys south mine", "access": "Morytania access (Priest in Peril) — 3 phasmatite rocks", "teleport": "Ectophial or Canifis lodestone", "coords": null},
+        {"name": "Haunted Mine level 6", "access": "Haunted Mine quest + glowing fungus — 13 phasmatite rocks", "teleport": "Canifis lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 70-80: Phasmatite/Necrite"
+    },
+    {
+      "name": "Banite",
+      "goals": ["efficient"],
+      "level": 80,
+      "endLevel": 89,
+      "xpRate": "~110k xp/h",
+      "effort": "medium",
+      "how": "Mine banite rocks. Tarshak's sanctum has the most rocks (13); at the Jatizso elite mine Hallvar exchanges ores for noted ones.",
+      "equipment": [
+        {"name": "Banite or crystal pickaxe", "note": "crystal (70) from Prifddinas is the better buy"},
+        {"name": "Ore box (upgraded)", "note": "holds banite with Smithing upgrades"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Arctic habitat mine", "access": "None — 7 rocks, north-east of the Rellekka Hunter area", "teleport": "Fairy ring DKS", "coords": null},
+        {"name": "Tarshak's sanctum (Abomination cave)", "access": "Hero's Welcome quest — 13 rocks", "teleport": "Dungeoneering cape to Brimhaven Dungeon resource dungeon", "coords": null},
+        {"name": "Jatizso dungeon elite mine", "access": "Elite Fremennik achievements — 4 rocks; Hallvar notes ores", "teleport": "Boat from Rellekka (Fremennik Province lodestone)", "coords": null},
+        {"name": "Wilderness Pirates' Hideout mine", "access": "None — 6 rocks, level 54 Wilderness; dangerous", "teleport": "Teleport to Mandrith (e.g. Slayer cape)", "coords": null}
+      ],
+      "wikiSection": "Levels 80-89: Banite"
+    },
+    {
+      "name": "Seren stones (corrupted ore)",
+      "goals": ["efficient", "afk"],
+      "level": 89,
+      "endLevel": null,
+      "xpRate": "~180k xp/h — the wiki calls it the best AFK mining method",
+      "effort": "low",
+      "how": "AFK-mine the five Seren stones in Trahaearn; corrupted ore is stackable so you never bank. Smelt it later for Smithing xp (240k+/h). +20% ore during Trahaearn Voice of Seren.",
+      "equipment": [
+        {"name": "Crystal pickaxe or better", "note": "pickaxe of earth and song is best"},
+        {"name": "Starfury armour", "note": "+1% crit chance per piece, up to 5%"},
+        {"name": "Magic golem outfit", "note": "outfit bonuses for mining"}
+      ],
+      "unlocks": ["Plague's End (Prifddinas access)"],
+      "locations": [
+        {"name": "Trahaearn district, Prifddinas", "access": "Plague's End — 5 stones", "teleport": "Prifddinas lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 89-97+: Corrupted ore"
+    },
+    {
+      "name": "Light and dark animica",
+      "goals": ["efficient", "profit", "afk"],
+      "level": 90,
+      "endLevel": 97,
+      "xpRate": "~160–200k xp/h (200k AFK-mining one type at high levels)",
+      "gpRate": "~1.15–1.8M gp/h",
+      "effort": "low",
+      "how": "AFK a single animica type (~350 ores/h with porters), or actively alternate light+dark rocks for combined elder rune ores at slightly less xp.",
+      "equipment": [
+        {"name": "Pickaxe of earth and song", "note": "best-in-slot; crystal pickaxe is the cheap alternative"},
+        {"name": "Magic golem outfit", "note": "mining outfit bonuses"},
+        {"name": "Grace of the elves + signs of the porter", "note": "banks ores while AFK"},
+        {"name": "Lava titan (83 Summoning)", "note": "+10 invisible Mining levels"}
+      ],
+      "unlocks": ["Everything Is Oresome achievement recommended for the active light+dark method"],
+      "locations": [
+        {"name": "Tumeken's remnant", "access": "None — 8 light animica rocks, north of the Smoke Dungeon", "teleport": "Pollnivneach teleports", "coords": null},
+        {"name": "Lletya mine", "access": "Regicide — 4 light animica rocks", "teleport": "Teleport crystal (Lletya)", "coords": null},
+        {"name": "Empty Throne Room mine", "access": "None — 4 dark animica rocks; enter via portal south-east of the Varrock Dig Site", "teleport": "Dig Site pendant / Senntisten teleport", "coords": null},
+        {"name": "Anachronia swamp mine", "access": "Setting The Foundation achievement — 4 dark animica rocks", "teleport": "Anachronia lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 90-97: Light/Dark animica"
+    },
+    {
+      "name": "Alaea crablets",
+      "goals": ["efficient"],
+      "level": 97,
+      "endLevel": 100,
+      "xpRate": "~240k xp/h at 99 base; up to ~500k optimized",
+      "effort": "medium",
+      "how": "Sail to Uncharted Isles and mine alaea crablets (groups of 5 by dead-fish markers); each yields alaea sea salt and depletes after 40 salts. Salt sells for chimes at Waiko.",
+      "equipment": [
+        {"name": "Pickaxe of earth and song", "note": "or crystal pickaxe"},
+        {"name": "Arc supplies", "note": "3 per voyage; 5 free daily"}
+      ],
+      "unlocks": ["Impressing the Locals (Arc access)"],
+      "locations": [
+        {"name": "Uncharted Isles, The Arc", "access": "Sail from Waiko port", "teleport": "Arc journal teleport to Waiko", "coords": null}
+      ],
+      "wikiSection": "Levels 97-99+: Alaea crablets"
+    },
+    {
+      "name": "Primal rocks",
+      "goals": ["efficient", "profit"],
+      "level": 100,
+      "endLevel": null,
+      "xpRate": "~250k+ xp/h",
+      "effort": "medium",
+      "how": "Mine primal ores in the Daemonheim peninsula surface mines; all ten primal ores unlock together at level 100. Ores sell for ~11.3–13.6k gp each; one shared primal stone spirit type boosts them.",
+      "equipment": [
+        {"name": "Pickaxe of earth and song", "note": "best-in-slot at this tier"},
+        {"name": "Primal stone spirits", "note": "extra ore per swing"},
+        {"name": "Grace of the elves + porters", "note": "bank ores while mining"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Daemonheim peninsula mines", "access": "None beyond 100 Mining — e.g. Novite Mine (5 rocks), Kratonium & Novite Mine (3 rocks)", "teleport": "Daemonheim lodestone / Ring of kinship", "coords": null}
+      ],
+      "wikiSection": "Level 100+: Primal rocks"
+    }
+  ]
+}

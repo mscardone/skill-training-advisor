@@ -1,0 +1,107 @@
+{
+  "id": "summoning",
+  "name": "Summoning",
+  "cap": 99,
+  "wikiPage": "Summoning training",
+  "notes": "Gated by charms (collected from combat) more than gp; xp comes from making pouches at obelisks near banks — Taverley, Menaphos Merchant district and Amlodd (Prifddinas) are the closest to banks.",
+  "methods": [
+    {
+      "name": "Wolf Whistle + gold-charm pouches",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 28,
+      "xpRate": "9.3 xp/pouch (Dreadfowl), 21.6 xp/pouch (Granite crab)",
+      "gpRate": "money sink: empty pouches 1 gp, spirit shards 25 gp each; ~70% recouped by shard exchange",
+      "effort": "medium",
+      "how": "Complete Wolf Whistle (276 xp + 275 gold charms), then bank-preset cycle at an obelisk: Dreadfowl pouches 4–16 (~266), Granite crab 16–28 (~134 then ~241, or Desert wyrm with green charms, ~167).",
+      "equipment": [
+        {"name": "Empty pouches + spirit shards", "note": "shards 25 gp each from Pikkupstix"},
+        {"name": "Gold charms", "note": "plus each pouch's tertiary ingredient"},
+        {"name": "Shaman's outfit", "note": "+1 to 6% xp; modified headdress adds 5% charm-save chance"}
+      ],
+      "unlocks": ["Wolf Whistle quest recommended for the starting charms"],
+      "locations": [
+        {"name": "Taverley obelisk", "access": "None; Pikkupstix and bank nearby", "teleport": "Taverley lodestone", "coords": null}
+      ],
+      "wikiSection": "Which pouches to make (levelling techniques)"
+    },
+    {
+      "name": "Amlodd obelisk during Voice of Seren",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "+20% base xp while the Voice of Seren is on the Amlodd district",
+      "gpRate": "hard Tirannwn achievements: Lord Amlodd pays 77% of pouch cost in shards (vs 70%), cutting losses",
+      "effort": "medium",
+      "how": "Save banked charms and make pouches at the Amlodd district obelisk while the Voice of Seren affects it; teleport in with a crystal teleport seed (attuned seed has infinite charges).",
+      "equipment": [
+        {"name": "Crystal teleport seed", "note": "attuned version has infinite charges"},
+        {"name": "Spirit gems", "note": "10–60% chance to save charms"}
+      ],
+      "unlocks": ["Plague's End (Prifddinas)", "Hard Tirannwn achievements for the 77% shard exchange"],
+      "locations": [
+        {"name": "Amlodd district obelisk, Prifddinas", "access": "Plague's End; best during Amlodd Voice of Seren", "teleport": "Crystal teleport seed / Prifddinas lodestone", "coords": null}
+      ],
+      "wikiSection": "Methods using special teleports"
+    },
+    {
+      "name": "Green/crimson mid-level pouches",
+      "goals": ["efficient"],
+      "level": 28,
+      "endLevel": 57,
+      "xpRate": "49.8–215.2 xp/pouch (Compost mound 28, Beaver 33, Bloated leech 49, Spirit terrorbird 52)",
+      "gpRate": "shards 25 gp each; exchange finished pouches back for 70–77% of cost",
+      "effort": "medium",
+      "how": "Keep cycling bank presets at an obelisk: Compost mound (green, ~150), Beaver ~398 or Vampyre bat (crimson) ~169, Bloated leech (crimson) for big xp, Spirit terrorbird (gold) to burn gold charms.",
+      "equipment": [
+        {"name": "Green + crimson charms", "note": "crimson pouches (Bloated leech 215.2 xp) give the most xp"},
+        {"name": "Summoning focus", "note": "+20% xp, consumed per pouch"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Taverley obelisk", "access": "None; bank nearby", "teleport": "Taverley lodestone", "coords": null}
+      ],
+      "wikiSection": "Which pouches to make (levelling techniques)"
+    },
+    {
+      "name": "Spirit kyatt method (Piscatoris obelisk)",
+      "goals": ["efficient"],
+      "level": 57,
+      "endLevel": 89,
+      "xpRate": "over 2,700 pouches/h; pouch xp e.g. Ibis 98.8, Smoke devil 268, Granite lobster 325.6, Obsidian golem 642.4, Lava titan 730.4",
+      "gpRate": "large gp sink; recoup ~70–77% via shard exchange",
+      "effort": "high",
+      "how": "Summon a spirit kyatt and use its teleport next to the Piscatoris obelisk, make a preset load of pouches, teleport to a bank and repeat. Work through Ibis (56), Smoke devil (61), Barker toad (66), Fruit bat (69)/Bunyip (68), Obsidian golem (73), Granite lobster (74), Lava titan (83).",
+      "equipment": [
+        {"name": "Spirit kyatt pouches", "note": "57 Summoning; provides the Piscatoris teleport"},
+        {"name": "Bank presets", "note": "load charms/shards/pouches in one click"},
+        {"name": "Spirit gems", "note": "10–60% charm-save chance"}
+      ],
+      "unlocks": ["57 Summoning for the spirit kyatt"],
+      "locations": [
+        {"name": "Piscatoris obelisk", "access": "None with kyatt teleport", "teleport": "Spirit kyatt teleport", "coords": null}
+      ],
+      "wikiSection": "Methods using special teleports"
+    },
+    {
+      "name": "Geyser titans at Taverley (portables/notepaper)",
+      "goals": ["efficient"],
+      "level": 89,
+      "endLevel": null,
+      "xpRate": "up to 15,000 pouches/h with magic notepaper or a portable deposit box — base ~11.7m xp/h (secondary ~4.62m, tertiary ~3.72m methods)",
+      "gpRate": "extremely expensive at full speed; blue charms burn fast",
+      "effort": "high",
+      "how": "At the Taverley obelisk, use magic notepaper or a portable deposit box so you never leave the obelisk, spam-making Geyser titan pouches (blue charms). Unicorn stallion (88, green), Spirit dagannoth (crimson, 364.8 xp) and Pack yak (96, crimson) cover the other charm types to 99.",
+      "equipment": [
+        {"name": "Magic notepaper / portable deposit box", "note": "removes banking entirely — this is the 11.7m/h setup"},
+        {"name": "Blue charms + geyser titan tertiaries", "note": "highest xp per pouch bracket"},
+        {"name": "Shaman's outfit + summoning focus", "note": "stackable xp boosts"}
+      ],
+      "unlocks": ["89 Summoning (Geyser titan)"],
+      "locations": [
+        {"name": "Taverley obelisk", "access": "None; bank/portable spot adjacent", "teleport": "Taverley lodestone", "coords": null}
+      ],
+      "wikiSection": "Training to 200m XP"
+    }
+  ]
+}

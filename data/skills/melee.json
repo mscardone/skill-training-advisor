@@ -1,0 +1,158 @@
+{
+  "id": "melee",
+  "name": "Melee combat",
+  "cap": 120,
+  "wikiPage": "Pay-to-play melee training",
+  "notes": "Trains Attack, Strength, Defence and Constitution together. Attack & Strength cap raised to 120 (Combat Style Modernisation, 2 Mar 2026); Defence & Constitution remain 99.",
+  "methods": [
+    {
+      "name": "Early quests & Burthorpe trolls",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 30,
+      "xpRate": "quest lump sums (quests alone can reach ~39 Attack / ~41 Strength); ~12.5 combat + 4.1 Constitution xp/kill on trolls/chickens",
+      "effort": "medium",
+      "how": "Do early combat quests (Waterfall Quest, Tree Gnome Village, Fight Arena, Holy Grail, Witch's House), and between them kill troll chuckers in the Burthorpe troll cave or chickens north of Lumbridge with Revolution enabled.",
+      "equipment": [
+        {"name": "Best metal weapon you can wield", "note": "upgrade every tier; halberds preferred for 5x5 AoE"},
+        {"name": "Matching metal armour", "note": "anything at your Defence level"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Burthorpe troll cave", "access": "none", "teleport": "Burthorpe lodestone", "coords": null},
+        {"name": "Chicken coop north of Lumbridge", "access": "none", "teleport": "Lumbridge lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 1-40"
+    },
+    {
+      "name": "Hill giants (halberd AoE)",
+      "goals": ["efficient"],
+      "level": 30,
+      "endLevel": 40,
+      "xpRate": "~225 combat + 74.2 Constitution xp per kill",
+      "effort": "medium",
+      "how": "With 30 Attack and a mithril halberd, AoE the clustered hill giants in the southern Edgeville Dungeon; area abilities like Hurricane multiply damage by targets hit.",
+      "equipment": [
+        {"name": "Mithril halberd", "note": "30 Attack; 5x5 AoE reach hits whole packs"},
+        {"name": "Best power armour available", "note": "power armour beats tank armour for xp"}
+      ],
+      "unlocks": ["30 Attack"],
+      "locations": [
+        {"name": "Edgeville Dungeon (southern hill giants)", "access": "none (brass key or dungeon entrance)", "teleport": "Edgeville lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 1-40"
+    },
+    {
+      "name": "Flesh crawlers & ghouls",
+      "goals": ["efficient", "afk"],
+      "level": 40,
+      "endLevel": 70,
+      "xpRate": "~180 combat + 60 Constitution xp/kill (flesh crawlers, viable to level 70); ~325 xp/kill ghouls",
+      "effort": "low",
+      "how": "Tag packs of aggressive flesh crawlers on floor 2 of the Stronghold of Security and let Revolution AoE clear them semi-AFK; ghouls north of Canifis and moss giants are stronger single-target alternatives (~320-325 xp/kill).",
+      "equipment": [
+        {"name": "Rune/adamant halberd", "note": "AoE over the pack"},
+        {"name": "Food or Regenerate", "note": "crawlers chip small damage constantly"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Stronghold of Security, level 2 (Catacomb of Famine)", "access": "none", "teleport": "Edgeville lodestone, south to Barbarian Village", "coords": null},
+        {"name": "Ghouls north of Canifis", "access": "Priest in Peril", "teleport": "Canifis lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 40-50"
+    },
+    {
+      "name": "Shattered Worlds",
+      "goals": ["efficient"],
+      "level": 40,
+      "endLevel": null,
+      "xpRate": "scales with world number — no fixed rate; monsters (and xp) grow every world, strongest from 70+ combat stats",
+      "effort": "high",
+      "how": "Fight waves of scaling monsters across worlds in this safe-death minigame; xp climbs the deeper you push, and shattered anima buys useful perks. Minimum combat level 40 recommended.",
+      "equipment": [
+        {"name": "Best power armour + halberd/AoE weapon", "note": "waves cluster tightly"},
+        {"name": "Food/prayer supplies", "note": "safe death, but supplies keep runs long"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Shattered Worlds, Void Knights' Outpost (north-east corner)", "access": "members minigame; safe death", "teleport": "Minigames teleport or Squire boat at Port Sarim", "coords": null}
+      ],
+      "wikiSection": "Shattered worlds"
+    },
+    {
+      "name": "Slayer training",
+      "goals": ["efficient"],
+      "level": 70,
+      "endLevel": null,
+      "xpRate": "varies by task; combat + Slayer xp together",
+      "effort": "medium",
+      "how": "Train melee through Slayer assignments wearing a slayer helmet for a 7.5-9.5% damage and 12.5-14.5% accuracy bonus on task; customise block/prefer lists for melee-friendly tasks in less crowded areas.",
+      "equipment": [
+        {"name": "Slayer helmet", "note": "damage & accuracy bonus on task"},
+        {"name": "Best tier weapon/power armour you can afford", "note": "always upgrade tiers"}
+      ],
+      "unlocks": ["Slayer master assignments (higher masters need higher combat/Slayer)"],
+      "locations": [],
+      "wikiSection": "Slayer training"
+    },
+    {
+      "name": "Abyss AFK",
+      "goals": ["afk"],
+      "level": 70,
+      "endLevel": null,
+      "xpRate": "~500,000-600,000 combat xp/h",
+      "effort": "low",
+      "how": "Stand in the south-west or south-east corner of the Abyss where 15+ creatures are aggressive and let AoE Revolution clear them; creatures calm after ~10 minutes, so run to the opposite corner and back to reset aggression. Plentiful charms; ashes for extra profit.",
+      "equipment": [
+        {"name": "Tier 70 power armour (e.g. GWD armour)", "note": "70 Defence; survivability + damage"},
+        {"name": "Vampyrism scrimshaw or blood amulet of fury", "note": "sustain instead of food; Soul Split (92 Prayer) is best"},
+        {"name": "Halberd-type weapon", "note": "5x5 AoE over the pile"}
+      ],
+      "unlocks": ["~70 in all combat stats recommended", "92 Prayer for Soul Split (optional)"],
+      "locations": [
+        {"name": "The Abyss (outer ring corners)", "access": "via Mage of Zamorak, low Wilderness north of Edgeville", "teleport": "Edgeville lodestone", "coords": null}
+      ],
+      "wikiSection": "Abyssal training"
+    },
+    {
+      "name": "Vyrelords (Darkmeyer)",
+      "goals": ["afk", "profit"],
+      "level": 80,
+      "endLevel": null,
+      "xpRate": "~500,000-600,000 combat xp/h",
+      "gpRate": "~6M gp/h at optimal spots (vyre corpses & drops)",
+      "effort": "low",
+      "how": "Kill vyrelords/vyreladies (level 98, 11,370 LP) in Darkmeyer — blisterwood weapons hit very high on them — semi-AFK near spawn clusters with Soul Split; cremate vyre corpses for big extra xp and columbarium loot.",
+      "equipment": [
+        {"name": "Blisterwood polearm / Sunspear", "note": "only Ivandis/blisterwood-type weapons can hurt vyres"},
+        {"name": "Best power armour", "note": "reduce damage taken while AFK"}
+      ],
+      "unlocks": ["The Branches of Darkmeyer"],
+      "locations": [
+        {"name": "Darkmeyer", "access": "The Branches of Darkmeyer completed", "teleport": "Drakan's medallion", "coords": null}
+      ],
+      "wikiSection": "Vyrewatch training"
+    },
+    {
+      "name": "Abyssal Slayer creatures",
+      "goals": ["afk", "profit"],
+      "level": 90,
+      "endLevel": null,
+      "xpRate": "~425 (demon) / 750 (savage) / 1,950 (beast) combat xp per kill — beasts are aggressive for long AFK sessions",
+      "gpRate": "drop-based: abyssal wand/orb (~167k/585k), whips, jaws of the abyss, frequent elite clues (beasts)",
+      "effort": "low",
+      "how": "Slash-weak abyssal demons (85 Slayer, Kuradal's/Slayer Tower), then savages (95 Slayer) and beasts (105 Slayer, 39,000 LP) in the Senntisten Asylum; beasts are aggressive there, making them a top AFK melee camp — savages need aggression potions.",
+      "equipment": [
+        {"name": "Tier 90+ slash weapon (e.g. noxious scythe)", "note": "all are slash-weak"},
+        {"name": "Masterwork/Torva power armour", "note": "80-90 Defence tiers"},
+        {"name": "Aggression potions", "note": "for non-aggressive savages; 82 Herblore or GE"}
+      ],
+      "unlocks": ["85 Slayer (demons), 95 (savages), 105 (beasts), 115 (lords)"],
+      "locations": [
+        {"name": "Senntisten Asylum", "access": "none stated", "teleport": "Mask of the Abyss, or Senntisten Dig Site teleport then the elevator north", "coords": null},
+        {"name": "Kuradal's Dungeon / Slayer Tower (demons)", "access": "Kuradal's requires being assigned or Ferocious ring", "teleport": "Slayer cape / Canifis lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 90-99"
+    }
+  ]
+}

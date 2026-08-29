@@ -1,0 +1,125 @@
+{
+  "id": "runecrafting",
+  "name": "Runecrafting",
+  "cap": 110,
+  "wikiPage": "Pay-to-play Runecrafting training",
+  "notes": "Cap raised to 110; fastest route is necrotic runes, then the soul altar at 90, then a runic attuner from 105.",
+  "methods": [
+    {
+      "name": "Runespan",
+      "goals": ["afk"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "~16,500 xp/h at level 1 up to ~93,000 xp/h at 99",
+      "effort": "low",
+      "how": "Siphon runes from nodes and creatures on the Runespan's floating islands; no supplies are consumed and there is no danger, at the price of much slower xp.",
+      "equipment": [
+        {"name": "Wicked hood", "note": "unlimited teleports to the Wizards' Tower"},
+        {"name": "Ethereal outfit pieces", "note": "free platform crossings and rune-doubling chances"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Runespan (Wizards' Tower)", "access": "Free to enter", "teleport": "Wicked hood", "coords": null}
+      ],
+      "wikiSection": "Runespan"
+    },
+    {
+      "name": "Necrotic runes",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 90,
+      "xpRate": "~59–87k xp/h at 1–20, scaling to ~349–512k xp/h at 105+",
+      "effort": "medium",
+      "how": "Craft necrotic runes from impure essence at the Necromantic Rune Temple: spirit (1), bone (20), flesh (40) and miasma (60) runes. Far faster than altars at low levels.",
+      "equipment": [
+        {"name": "Impure essence", "note": "the only input"},
+        {"name": "Passing bracelet", "note": "teleport near the temple"}
+      ],
+      "unlocks": ["Access to the City of Um (Necromancy journey)"],
+      "locations": [
+        {"name": "Necromantic Rune Temple, City of Um", "access": "Via the dark portal to Um", "teleport": "Passing bracelet", "coords": null}
+      ],
+      "wikiSection": "Crafting necrotic runes"
+    },
+    {
+      "name": "Abyss runecrafting",
+      "goals": ["efficient", "profit"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "~12–25k xp/h early; ~409–655k xp/h at 105+ (583–871k with abyssal titan + infinity ethereal outfit)",
+      "gpRate": "runes sold on the GE offset or exceed essence costs at higher tiers",
+      "effort": "high",
+      "how": "Have the Mage of Zamorak teleport you into the Abyss (via the Wilderness), then enter a rift to reach rune altars directly and craft with filled pouches and a familiar; higher-level runes need their unlock quests.",
+      "equipment": [
+        {"name": "Massive pouch", "note": "holds 18 essence"},
+        {"name": "Abyssal titan", "note": "carries 20 essence per trip"},
+        {"name": "Infinity ethereal outfit", "note": "7% rune doubling, protects pouches from degrading"},
+        {"name": "Wilderness sword", "note": "quick Edgeville teleport between trips"}
+      ],
+      "unlocks": ["Enter the Abyss (miniquest)", "Lost City (cosmic, 27)", "Mourning's End Part II (death, 65)", "Legacy of Seergaze (blood, 77)"],
+      "locations": [
+        {"name": "Abyss", "access": "Enter the Abyss miniquest; entered in the Wilderness", "teleport": "Mage of Zamorak north of Edgeville", "coords": null}
+      ],
+      "wikiSection": "Runecrafting through the Abyss"
+    },
+    {
+      "name": "Soul altar",
+      "goals": ["efficient"],
+      "level": 90,
+      "endLevel": 105,
+      "xpRate": "~364–407k xp/h at 90–95, up to ~418–465k xp/h at 105+",
+      "effort": "medium",
+      "how": "Craft soul runes from pure essence at the soul altar in Menaphos' Imperial district, running trips through the Abyss with pouches and a familiar.",
+      "equipment": [
+        {"name": "Massive pouch", "note": "18 essence"},
+        {"name": "Abyssal titan", "note": "extra essence per trip"},
+        {"name": "Infinity ethereal outfit", "note": "rune doubling and pouch protection"}
+      ],
+      "unlocks": ["'Phite Club"],
+      "locations": [
+        {"name": "Soul altar, Menaphos (Imperial district)", "access": "'Phite Club completed", "teleport": "Via the Abyss (or wicked hood altar teleports)", "coords": null}
+      ],
+      "wikiSection": "Runecrafting at the soul altar"
+    },
+    {
+      "name": "Time runes through the Abyss",
+      "goals": ["profit"],
+      "level": 100,
+      "endLevel": null,
+      "xpRate": "~714,240 xp/h (~90 trips/h, money-making guide figures)",
+      "gpRate": "~30.5M gp/h after tax",
+      "effort": "high",
+      "how": "Craft time runes from pure essence via Abyss trips to the time altar, using dive/surge between banking at Edgeville; sell the runes.",
+      "equipment": [
+        {"name": "Expansive pouch", "note": "105 Runecrafting; biggest pouch"},
+        {"name": "Infinity ethereal outfit", "note": "doubling + pouch protection"},
+        {"name": "Abyssal titan", "note": "93 Summoning; carries essence"},
+        {"name": "Ring of imbuing", "note": "listed in the money-making setup"}
+      ],
+      "unlocks": ["Making History/Meeting History (time runes at 100, per guide)", "Hero's Welcome (5% extra runes)"],
+      "locations": [
+        {"name": "Time altar via the Abyss", "access": "100 Runecrafting", "teleport": "Mage of Zamorak north of Edgeville", "coords": null}
+      ],
+      "wikiSection": "Runecrafting through the Abyss"
+    },
+    {
+      "name": "Runic attuner altars",
+      "goals": ["efficient"],
+      "level": 105,
+      "endLevel": null,
+      "xpRate": "~900k–1.1M xp/h; ~1.5–1.6M xp/h with abyssal titan + infinity ethereal outfit",
+      "effort": "high",
+      "how": "Wield a runic attuner while crafting: it attunes to a random altar where you gain +50% Runecrafting xp (plus energy), so you chase the attuned altar through the Abyss for the fastest rates in the skill.",
+      "equipment": [
+        {"name": "Runic attuner", "note": "made with 80 Runecrafting + 80 Invention"},
+        {"name": "Massive/expansive pouches", "note": "maximise essence per trip"},
+        {"name": "Infinity ethereal outfit", "note": "doubling + pouch protection"}
+      ],
+      "unlocks": ["80 Invention (to create the runic attuner)"],
+      "locations": [
+        {"name": "Rune altars via the Abyss", "access": "Enter the Abyss miniquest", "teleport": "Mage of Zamorak north of Edgeville", "coords": null}
+      ],
+      "wikiSection": "Runecrafting using a Runic attuner"
+    }
+  ]
+}

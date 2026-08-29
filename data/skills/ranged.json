@@ -1,0 +1,293 @@
+{
+  "id": "ranged",
+  "name": "Ranged",
+  "cap": 120,
+  "wikiPage": "Pay-to-play Ranged training",
+  "notes": "Cap 120 since 2 Mar 2026 (Combat Style Modernisation). The wiki flags this guide's xp rates as pre-2023-rework figures.",
+  "methods": [
+    {
+      "name": "Low-level monsters (bows up the tiers)",
+      "goals": [
+        "efficient"
+      ],
+      "level": 1,
+      "endLevel": 40,
+      "xpRate": "low per-kill xp (~12.5 xp/kill chickens/trolls up to ~225 xp/kill safespotted hill giants)",
+      "effort": "medium",
+      "how": "Kill chickens or the Burthorpe cave trolls with Kayle's chargebow, upgrading shortbow/crossbow every tier (oak 10, willow 20, maple 30 with matching arrows/bolts); from ~26+ safespot hill giants in Edgeville Dungeon.",
+      "equipment": [
+        {
+          "name": "Kayle's chargebow → oak/willow/maple shortbow",
+          "note": "upgrade with matching arrows each 10 levels"
+        },
+        {
+          "name": "Leather/studded ranged armour",
+          "note": "whatever matches your Defence"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Burthorpe troll cave / Lumbridge chickens",
+          "access": "none",
+          "teleport": "Burthorpe or Lumbridge lodestone",
+          "coords": null
+        },
+        {
+          "name": "Edgeville Dungeon hill giants",
+          "access": "none",
+          "teleport": "Edgeville lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 1-20"
+    },
+    {
+      "name": "Rock crabs & cannoned tasks",
+      "goals": [
+        "efficient"
+      ],
+      "level": 40,
+      "endLevel": 50,
+      "xpRate": "~420 combat + 138.6 Constitution xp per kill at rock crabs",
+      "effort": "medium",
+      "how": "Kill high-LP, low-damage rock crabs on the Fremennik coast with the best crossbow/shortbow you can use (yew/adamant tier at 40, magic/rune at 50); a dwarf multicannon on Slayer tasks speeds this bracket up considerably.",
+      "equipment": [
+        {
+          "name": "Adamant/rune crossbow + best bolts",
+          "note": "yew or magic shortbow works too"
+        },
+        {
+          "name": "Dwarf multicannon",
+          "note": "optional; big speed-up where allowed"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Rock crabs, northern Fremennik coast",
+          "access": "none",
+          "teleport": "Fremennik Province lodestone (Rellekka)",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 40-50"
+    },
+    {
+      "name": "Shattered Worlds",
+      "goals": [
+        "efficient"
+      ],
+      "level": 40,
+      "endLevel": null,
+      "xpRate": "scales with world number — no fixed rate; best sustained from 70+ stats pushing deep worlds",
+      "effort": "high",
+      "how": "Safe-death wave minigame with monsters (and xp) scaling every world; strong active alternative for the whole 40-120 stretch, with shattered anima buying xp-boosting perks.",
+      "equipment": [
+        {
+          "name": "Best AoE ranged setup you own",
+          "note": "waves cluster tightly"
+        },
+        {
+          "name": "Food/prayer supplies",
+          "note": "safe death, but supplies keep runs long"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Shattered Worlds, Void Knights' Outpost (north-east corner)",
+          "access": "members minigame; combat 40+ recommended; safe death",
+          "teleport": "Minigames teleport or Squire boat at Port Sarim",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Shattered Worlds"
+    },
+    {
+      "name": "Waterfiends",
+      "goals": [
+        "efficient"
+      ],
+      "level": 50,
+      "endLevel": 70,
+      "xpRate": "~150,000-400,000 xp/h (dated wiki figure); ~400 combat + 132 Constitution xp per kill",
+      "gpRate": "excellent crimson charm rate; modest drops",
+      "effort": "medium",
+      "how": "Waterfiends (level 107, 8,000 LP) are weakest to crossbow bolts — shoot them in the Ancient Cavern or Chaos Tunnels; they are not aggressive, so this is click-intensive but great charm income.",
+      "equipment": [
+        {
+          "name": "Best crossbow + bolts",
+          "note": "they are bolt-weak; dragon/rune tier fine"
+        },
+        {
+          "name": "Charming imp",
+          "note": "auto-collects the many charms"
+        }
+      ],
+      "unlocks": [
+        "Barbarian Firemaking (Otto Godblessed) for Ancient Cavern entry"
+      ],
+      "locations": [
+        {
+          "name": "Ancient Cavern",
+          "access": "via the whirlpool after starting Barbarian Training",
+          "teleport": "Games necklace (Barbarian Outpost)",
+          "coords": null
+        },
+        {
+          "name": "Chaos Tunnels",
+          "access": "Wilderness surface entrances",
+          "teleport": "Edgeville lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Waterfiends"
+    },
+    {
+      "name": "Black demons & black salamanders",
+      "goals": [
+        "efficient"
+      ],
+      "level": 70,
+      "endLevel": 90,
+      "xpRate": "described by the wiki as some of the quickest Ranged xp; cannon fire rate here is almost double that of other spots",
+      "gpRate": "cheap — harralander tar ammo; not run for profit",
+      "effort": "medium",
+      "how": "Fight the packed black demons in Taverley Dungeon with a black salamander (level 70 Ranged, fuelled by harralander tar) plus a dwarf multicannon; the tight room makes the cannon exceptionally fast.",
+      "equipment": [
+        {
+          "name": "Black salamander",
+          "note": "level 70 Ranged 2h; catch with 67 Hunter"
+        },
+        {
+          "name": "Harralander tar (ammo)",
+          "note": "cheap; not retrievable"
+        },
+        {
+          "name": "Dwarf multicannon + cannonballs",
+          "note": "the big xp multiplier here"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Taverley Dungeon (black demons)",
+          "access": "none (deep section)",
+          "teleport": "Taverley lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Black demons and black salamanders"
+    },
+    {
+      "name": "Abyss AFK",
+      "goals": [
+        "afk"
+      ],
+      "level": 70,
+      "endLevel": null,
+      "xpRate": "~500,000-600,000 combat xp/h; Corruption Shot adds up to ~30% xp",
+      "effort": "low",
+      "how": "Camp a south corner of the Abyss where 15+ creatures pile on aggressively; AoE them down with Revolution and reset aggression every ~10 minutes by running to the opposite corner. Sustain with a vampyrism scrimshaw or Soul Split.",
+      "equipment": [
+        {
+          "name": "Tier 70+ ranged power armour",
+          "note": "e.g. Armadyl (70 Defence)"
+        },
+        {
+          "name": "Vampyrism scrimshaw / blood amulet of fury",
+          "note": "passive healing while AFK"
+        },
+        {
+          "name": "Greater/Corruption Shot ability",
+          "note": "up to 30% more xp on the pack"
+        }
+      ],
+      "unlocks": [
+        "~70 in combat stats recommended",
+        "92 Prayer for Soul Split (optional)"
+      ],
+      "locations": [
+        {
+          "name": "The Abyss (outer ring corners)",
+          "access": "via Mage of Zamorak, low Wilderness north of Edgeville",
+          "teleport": "Edgeville lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Abyssal training"
+    },
+    {
+      "name": "AFK waterfiends (Ghorrock)",
+      "goals": [
+        "afk"
+      ],
+      "level": 80,
+      "endLevel": null,
+      "xpRate": "~350,000 xp/h fully AFK, ~450,000 xp/h when concentrating (dated wiki figures)",
+      "effort": "low",
+      "how": "The 22 aggressive waterfiends (level 102, 8,000 LP, bolt-weak) on the lower floor of Ghorrock fortress pile onto you for true AFK ranged; bring passive healing and let Revolution AoE work.",
+      "equipment": [
+        {
+          "name": "Royal crossbow or best 2h crossbow",
+          "note": "bolt weakness; t80 works well"
+        },
+        {
+          "name": "Vampyrism scrimshaw / Soul Split",
+          "note": "outheal the swarm"
+        }
+      ],
+      "unlocks": [
+        "The Temple at Senntisten"
+      ],
+      "locations": [
+        {
+          "name": "Ghorrock fortress dungeon (lower floor)",
+          "access": "post-quest, The Temple at Senntisten",
+          "teleport": "Ghorrock Teleport (Ancient Magicks)",
+          "coords": null
+        }
+      ],
+      "wikiSection": "AFK waterfiends"
+    },
+    {
+      "name": "Top-tier weapons & AoE (70-120 bracket)",
+      "goals": [
+        "efficient"
+      ],
+      "level": 90,
+      "endLevel": null,
+      "xpRate": "scales with weapon tier — guide gives no single figure; t90+ (Noxious longbow / Ascension crossbow) on high-LP clustered monsters is the fast lane to 120",
+      "effort": "high",
+      "how": "Run Slayer tasks and dense monster clusters with tier 90+ weapons; mechanised chinchompas hit up to 9 targets in a 3x3 (ideal at all times per the wiki) and are popular for Elite Dungeon farming.",
+      "equipment": [
+        {
+          "name": "Noxious longbow / Ascension crossbow",
+          "note": "level 90; Zaryte bow (80) as budget step"
+        },
+        {
+          "name": "Mechanised chinchompas",
+          "note": "75 Ranged, ~6.6k gp each; 3x3 AoE up to 9 targets"
+        },
+        {
+          "name": "Best ranged power armour",
+          "note": "power armour over tank for xp"
+        }
+      ],
+      "unlocks": [
+        "90 Ranged for t90 weapons",
+        "Impressing the Locals for Temple of Aminishi (Elite Dungeon 1)"
+      ],
+      "locations": [
+        {
+          "name": "Elite Dungeons (e.g. Temple of Aminishi)",
+          "access": "Impressing the Locals; boat from Port Sarim",
+          "teleport": "Port Sarim lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 70-120"
+    }
+  ]
+}

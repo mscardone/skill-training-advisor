@@ -1,0 +1,329 @@
+{
+  "id": "construction",
+  "name": "Construction",
+  "cap": 120,
+  "wikiPage": "Construction training",
+  "notes": "Money sink trained at POH furniture workbenches (up to ~600–1,200 builds/h with speed bonuses); contracts are the budget route; POH was reworked 13 July 2026.",
+  "methods": [
+    {
+      "name": "Wooden furniture",
+      "goals": [
+        "efficient"
+      ],
+      "level": 1,
+      "endLevel": 33,
+      "xpRate": "up to ~600–1,200 builds/h depending on speed bonus",
+      "gpRate": "costs ~7.21–7.33 gp/xp",
+      "effort": "medium",
+      "how": "Build crude wooden chairs, wooden bookcases and wooden long tables at a POH furniture workbench using regular planks and steel nails.",
+      "equipment": [
+        {
+          "name": "Planks + steel nails",
+          "note": "2–8 planks per item"
+        },
+        {
+          "name": "Portable workbench",
+          "note": "+10% xp, 7.5% chance to save planks"
+        },
+        {
+          "name": "Constructor's outfit",
+          "note": "up to +6% xp"
+        }
+      ],
+      "unlocks": [
+        "There's No Place Like Home... (unlocks POH workbenches)"
+      ],
+      "locations": [
+        {
+          "name": "Player-owned house",
+          "access": "Own a house",
+          "teleport": "House Teleport",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 1—33: Wooden furniture"
+    },
+    {
+      "name": "Fort Forinthry buildings",
+      "goals": [
+        "afk"
+      ],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "not stated — 'extremely AFK (albeit expensive)' per the guide",
+      "gpRate": "expensive; speed and cost vary with materials",
+      "effort": "low",
+      "how": "Build, upgrade and fortify your own fort using refined construction materials; long build timers make it the most AFK Construction training.",
+      "equipment": [
+        {
+          "name": "Refined planks/frames",
+          "note": "made at the fort sawmill or bought"
+        },
+        {
+          "name": "Constructor's outfit",
+          "note": "xp boost applies"
+        }
+      ],
+      "unlocks": [
+        "New Foundations (quest, grants 40,000+ xp)"
+      ],
+      "locations": [
+        {
+          "name": "Fort Forinthry",
+          "access": "New Foundations",
+          "teleport": "Fort Forinthry lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Training at Fort Forinthry"
+    },
+    {
+      "name": "Processing fort materials",
+      "goals": [
+        "profit"
+      ],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "lower xp/h than building — traded for profit",
+      "gpRate": "often profitable: sell refined materials to other players",
+      "effort": "low",
+      "how": "Convert logs into planks and refined construction materials at Fort Forinthry's sawmill and sell them to other players — the guide's only noted exception to Construction losing money.",
+      "equipment": [
+        {
+          "name": "Logs",
+          "note": "processed at the fort sawmill (slower but cheaper)"
+        }
+      ],
+      "unlocks": [
+        "New Foundations"
+      ],
+      "locations": [
+        {
+          "name": "Fort Forinthry sawmill",
+          "access": "New Foundations",
+          "teleport": "Fort Forinthry lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Processing materials"
+    },
+    {
+      "name": "Oak larders",
+      "goals": [
+        "efficient"
+      ],
+      "level": 33,
+      "endLevel": 56,
+      "xpRate": "up to ~600–1,200 builds/h depending on speed bonus",
+      "gpRate": "costs ~16.57 gp/xp",
+      "effort": "medium",
+      "how": "Build oak larders at a furniture workbench, 8 oak planks each.",
+      "equipment": [
+        {
+          "name": "Oak planks",
+          "note": "8 per larder"
+        },
+        {
+          "name": "Portable workbench",
+          "note": "+10% xp, saves planks"
+        },
+        {
+          "name": "Plank box",
+          "note": "stores 100 planks, used automatically"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Player-owned house",
+          "access": "Own a house",
+          "teleport": "House Teleport",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 33—56: Oak larders"
+    },
+    {
+      "name": "Construction Contracts",
+      "goals": [
+        "profit"
+      ],
+      "level": 40,
+      "endLevel": null,
+      "xpRate": "~146k xp/h with basic planks up to ~1,560,600 xp/h with eternal planks + master constructor's outfit (~15k xp base per contract; mahogany averages ~24k)",
+      "gpRate": "costs only ~0.71 gp/xp (teak planks + mithril nails) — cheapest method",
+      "effort": "medium",
+      "how": "Take a contract from any estate agent, travel to the client's house and build/repair the furniture hotspots with your own planks and nails; earn contract credits toward the plank box and master constructor's outfit.",
+      "equipment": [
+        {
+          "name": "Teak planks + mithril nails",
+          "note": "the ~0.71 gp/xp budget loadout"
+        },
+        {
+          "name": "Master constructor's outfit",
+          "note": "big speed/xp boost, bought with credits"
+        },
+        {
+          "name": "Eternal planks",
+          "note": "usable at 100+ for top rates"
+        }
+      ],
+      "unlocks": [
+        "Eternal planks usable from level 100"
+      ],
+      "locations": [
+        {
+          "name": "Any estate agent (Varrock, Falador, Seers' Village, Ardougne, Prifddinas)",
+          "access": "40 Construction",
+          "teleport": "Varrock/Falador lodestones",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Training using Construction Contracts"
+    },
+    {
+      "name": "Teak long tables",
+      "goals": [
+        "efficient"
+      ],
+      "level": 56,
+      "endLevel": 72,
+      "xpRate": "up to ~600–1,200 builds/h depending on speed bonus",
+      "gpRate": "costs ~3.34 gp/xp — cheapest workbench furniture",
+      "effort": "medium",
+      "how": "Build teak long tables (8 teak planks each) at a furniture workbench; a build-speed increase unlocks at level 60.",
+      "equipment": [
+        {
+          "name": "Teak planks",
+          "note": "8 per table"
+        },
+        {
+          "name": "Portable workbench",
+          "note": "+10% xp, saves planks"
+        },
+        {
+          "name": "Crystal saw",
+          "note": "+3 invisible levels on saw-built items"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Player-owned house",
+          "access": "Own a house",
+          "teleport": "House Teleport",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 56—72: Teak long table"
+    },
+    {
+      "name": "Mahogany long tables",
+      "goals": [
+        "efficient"
+      ],
+      "level": 72,
+      "endLevel": 80,
+      "xpRate": "up to ~600–1,200 builds/h depending on speed bonus",
+      "gpRate": "costs ~9.24 gp/xp",
+      "effort": "medium",
+      "how": "Build mahogany long tables (8 mahogany planks each) at a furniture workbench.",
+      "equipment": [
+        {
+          "name": "Mahogany planks",
+          "note": "8 per table"
+        },
+        {
+          "name": "Portable workbench",
+          "note": "+10% xp, saves planks"
+        },
+        {
+          "name": "Constructor's outfit",
+          "note": "up to +6% xp"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Player-owned house",
+          "access": "Own a house",
+          "teleport": "House Teleport",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 72—80: Mahogany long table"
+    },
+    {
+      "name": "Basic potion cauldrons",
+      "goals": [
+        "efficient"
+      ],
+      "level": 80,
+      "endLevel": 106,
+      "xpRate": "fastest workbench xp for the bracket (builds/h as above)",
+      "gpRate": "costs ~26.68 gp/xp — fast but expensive",
+      "effort": "medium",
+      "how": "Build basic potion cauldrons at a workbench using 5 bane bars, 25 blood runes and an eye of newt per cauldron.",
+      "equipment": [
+        {
+          "name": "Bane bars",
+          "note": "5 per cauldron — the main cost"
+        },
+        {
+          "name": "Blood runes",
+          "note": "25 per cauldron"
+        },
+        {
+          "name": "Portable workbench",
+          "note": "+10% xp, saves materials"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Player-owned house",
+          "access": "Own a house",
+          "teleport": "House Teleport",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 80—106: Basic potion cauldron"
+    },
+    {
+      "name": "Eternal furniture",
+      "goals": [
+        "efficient"
+      ],
+      "level": 106,
+      "endLevel": null,
+      "xpRate": "top workbench rates with eternal planks (builds/h as above)",
+      "gpRate": "costs ~15.5 gp/xp",
+      "effort": "medium",
+      "how": "Build eternal round tables (6 eternal planks) from 106, switching to eternal long tables (8 planks) from 110 through 120.",
+      "equipment": [
+        {
+          "name": "Eternal planks",
+          "note": "6–8 per item"
+        },
+        {
+          "name": "Portable workbench",
+          "note": "+10% xp, saves planks"
+        },
+        {
+          "name": "Master constructor's outfit",
+          "note": "log-to-plank conversion, +3 boost, teleports"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Player-owned house",
+          "access": "Own a house",
+          "teleport": "House Teleport",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Levels 106—120: Eternal furniture"
+    }
+  ]
+}

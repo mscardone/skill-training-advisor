@@ -1,0 +1,150 @@
+{
+  "id": "slayer",
+  "name": "Slayer",
+  "cap": 120,
+  "wikiPage": "Slayer training",
+  "notes": "Xp comes from killing assigned monsters with your combat skills; progress by unlocking higher masters, doing Smoking Kills early for full points, and spending points on blocks first, then slayer helmet, then prefer/extend.",
+  "methods": [
+    {
+      "name": "Early masters: Turael/Spria, Jacquelyn, Vannaka",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 35,
+      "xpRate": "no xp/h stated by the wiki — task xp scales with master tier and your combat stats",
+      "effort": "medium",
+      "how": "Take tasks from the highest master your stats allow: Turael/Spria (no reqs, 0 points, tasks don't count towards the task counter), Jacquelyn (1 pt), Vannaka (30 combat, 2 pts), then The Raptor (35 combat + Unwelcome Guests, points scale with level) or Mazchna (50 combat, 4 pts). Complete 9 tasks at a low master and take every 10th/50th at a higher one for the 5x/15x milestone points.",
+      "equipment": [
+        {"name": "Best two-handed weapon available", "note": "the wiki prefers 2h for AoE abilities on task"},
+        {"name": "Dwarf multicannon / titan familiar", "note": "speeds up kills on crowded tasks"}
+      ],
+      "unlocks": ["Smoking Kills quest ASAP — required for full Slayer points"],
+      "locations": [
+        {"name": "Turael/Spria, Burthorpe", "access": "None", "teleport": "Burthorpe lodestone", "coords": null},
+        {"name": "Jacquelyn, Lumbridge", "access": "None", "teleport": "Lumbridge lodestone", "coords": null},
+        {"name": "Vannaka, Edgeville", "access": "30 combat", "teleport": "Edgeville lodestone", "coords": null}
+      ],
+      "wikiSection": "General information"
+    },
+    {
+      "name": "Chaeldar (Zanaris)",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 35,
+      "xpRate": "no xp/h stated by the wiki — 10 points per task",
+      "effort": "medium",
+      "how": "From 75 combat, take tasks from Chaeldar in Zanaris for better tasks and 10 points each; cancel commonly-assigned slow tasks while keeping a stable point balance.",
+      "equipment": [
+        {"name": "Dramen or lunar staff", "note": "to enter Zanaris via the Lumbridge Swamp shed"}
+      ],
+      "unlocks": ["Lost City quest", "75 combat"],
+      "locations": [
+        {"name": "Zanaris", "access": "Lost City completed", "teleport": "Lumbridge Swamp shed (dramen/lunar staff)", "coords": null}
+      ],
+      "wikiSection": "General information"
+    },
+    {
+      "name": "Sumona (Pollnivneach)",
+      "goals": ["efficient"],
+      "level": 35,
+      "endLevel": 50,
+      "xpRate": "no xp/h stated by the wiki — 12 points per task",
+      "effort": "medium",
+      "how": "At 35 Slayer and 90 combat (Smoking Kills required), take Sumona's tasks; block or skip the slow ones before spending points on anything else.",
+      "equipment": [
+        {"name": "Slayer helmet components", "note": "start assembling — full slayer helmet variants are best-in-slot on task"}
+      ],
+      "unlocks": ["Smoking Kills quest", "90 combat", "35 Slayer"],
+      "locations": [
+        {"name": "Pollnivneach", "access": "Kharidian desert", "teleport": "Ring of slaying (point unlock)", "coords": null}
+      ],
+      "wikiSection": "General information"
+    },
+    {
+      "name": "Duradel/Lapalok (Shilo Village)",
+      "goals": ["efficient"],
+      "level": 50,
+      "endLevel": 75,
+      "xpRate": "no xp/h stated by the wiki — 15 points per task",
+      "effort": "medium",
+      "how": "At 50 Slayer and 100 combat, take tasks from Duradel/Lapalok in Shilo Village; keep cycling milestone tasks (10th = 5x, 50th = 15x points) with a cheaper master.",
+      "equipment": [
+        {"name": "Full slayer helmet", "note": "73 Slayer to assemble the core components"}
+      ],
+      "unlocks": ["Shilo Village quest", "100 combat", "50 Slayer"],
+      "locations": [
+        {"name": "Shilo Village", "access": "Shilo Village quest", "teleport": "Ring of slaying (point unlock)", "coords": null}
+      ],
+      "wikiSection": "General information"
+    },
+    {
+      "name": "Kuradal (Ancient Cavern)",
+      "goals": ["efficient"],
+      "level": 75,
+      "endLevel": 85,
+      "xpRate": "no xp/h stated by the wiki — 18 points per task",
+      "effort": "medium",
+      "how": "At 75 Slayer and 110 combat, use Kuradal for access to her dungeon (task-only, dense spawns) and ferocious rings that teleport there.",
+      "equipment": [
+        {"name": "Ferocious ring", "note": "from Kuradal; teleports to her dungeon and boosts damage there"}
+      ],
+      "unlocks": ["Firemaking part of Barbarian Training", "110 combat", "75 Slayer"],
+      "locations": [
+        {"name": "Ancient Cavern", "access": "Barbarian Training (firemaking)", "teleport": "Ferocious ring", "coords": null}
+      ],
+      "wikiSection": "General information"
+    },
+    {
+      "name": "Morvran (Prifddinas)",
+      "goals": ["efficient"],
+      "level": 85,
+      "endLevel": 90,
+      "xpRate": "no xp/h stated by the wiki — 20 points per task",
+      "effort": "medium",
+      "how": "At 85 Slayer and 120 combat with Plague's End done, take Morvran's tasks in the Iorwerth district; his pool includes the toughest, highest-xp assignments.",
+      "equipment": [
+        {"name": "Full slayer helmet (upgraded)", "note": "keep upgrading with points"},
+        {"name": "Spectral lens", "note": "Necromancy helmet equivalent — 87 Slayer + level 80 ensoul ritual"}
+      ],
+      "unlocks": ["Plague's End", "120 combat", "85 Slayer"],
+      "locations": [
+        {"name": "Prifddinas, Iorwerth district", "access": "Plague's End", "teleport": "Prifddinas lodestone", "coords": null}
+      ],
+      "wikiSection": "General information"
+    },
+    {
+      "name": "Laniakea (Anachronia)",
+      "goals": ["efficient"],
+      "level": 90,
+      "endLevel": null,
+      "xpRate": "no xp/h stated by the wiki — 22 points per task, highest-tier task pool",
+      "effort": "medium",
+      "how": "From 90 Slayer and 120 combat, take Laniakea's tasks on Anachronia to the 120 cap; at 99 Slayer, The Jack of Spades quest opens the Slayer Codex and the Sunken Pyramid personal slayer dungeon.",
+      "equipment": [
+        {"name": "Best style-specific gear per task", "note": "the wiki: use the best equipment available for the fastest rates"}
+      ],
+      "unlocks": ["120 combat", "90 Slayer"],
+      "locations": [
+        {"name": "Anachronia", "access": "120 combat, 90 Slayer to use Laniakea", "teleport": "Anachronia lodestone", "coords": null}
+      ],
+      "wikiSection": "General information"
+    },
+    {
+      "name": "Wilderness Slayer — Mandrith",
+      "goals": ["profit"],
+      "level": 95,
+      "endLevel": null,
+      "xpRate": "no xp/h stated by the wiki — 22 points per task",
+      "gpRate": "Wilderness slayer chest per completed task, plus 1 Reaper point if you don't die, kill outside the Wilderness or skip",
+      "effort": "high",
+      "how": "At 95 Slayer and 120 combat, take Mandrith's Deep Wilderness assignments; every completed task awards a Wilderness slayer chest.",
+      "equipment": [
+        {"name": "Cheap but effective gear", "note": "Wilderness content — risk what you can lose"}
+      ],
+      "unlocks": ["120 combat", "95 Slayer"],
+      "locations": [
+        {"name": "Deep Wilderness", "access": "Wilderness — PvP-adjacent content", "teleport": "Wilderness obelisks", "coords": null}
+      ],
+      "wikiSection": "General information"
+    }
+  ]
+}

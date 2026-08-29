@@ -1,0 +1,158 @@
+{
+  "id": "smithing",
+  "name": "Smithing",
+  "cap": 110,
+  "wikiPage": "Pay-to-play Smithing training",
+  "notes": "Forge items at anvils (heat system, AFK-able with an autoheater); burial armour at the Artisans' Workshop is the fast path, smelting bars the profit path. Wiki guide tables focus on 1-99; primal burial (100+) continues to 110.",
+  "methods": [
+    {
+      "name": "The Knight's Sword",
+      "goals": [
+        "efficient"
+      ],
+      "level": 1,
+      "endLevel": 29,
+      "xpRate": "levels 1-29 in ~0.5 h",
+      "gpRate": "free",
+      "effort": "medium",
+      "how": "Complete The Knight's Sword quest; its xp reward skips levels 1-29 entirely.",
+      "equipment": [],
+      "unlocks": [
+        "The Knight's Sword quest"
+      ],
+      "locations": [],
+      "wikiSection": "Quests for Smithing experience"
+    },
+    {
+      "name": "Smelting bars",
+      "goals": [
+        "profit",
+        "afk"
+      ],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "very slow - guide: ~385 h for 1-99",
+      "gpRate": "profitable: guide lists +522M gp (1-90) plus +326M (90-99)",
+      "effort": "low",
+      "how": "Smelt your best bars at a furnace with make-x and sell them; stackable ores mean one click roughly every 145 seconds, so it is extremely AFK.",
+      "equipment": [
+        {
+          "name": "Superheat Form",
+          "note": "smelt faster (99 Prayer curse)"
+        },
+        {
+          "name": "Blacksmith's outfit",
+          "note": "+1 to 6% xp"
+        },
+        {
+          "name": "Smithing urns",
+          "note": "+20% xp banked in urns"
+        }
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Smelting bars"
+    },
+    {
+      "name": "Forging from bars",
+      "goals": [
+        "efficient",
+        "afk"
+      ],
+      "level": 29,
+      "endLevel": 40,
+      "xpRate": "~15-48k+ xp/h (steel to rune; higher tiers scale up)",
+      "gpRate": "roughly break-even: guide lists +1.26M gp total 1-90, -5.2M 90-99",
+      "effort": "low",
+      "how": "Smith platebodies of your best bar tier at an anvil and upgrade them (+1 to +5); an autoheater makes it near-fully AFK. Remains the cheap option all the way to 99 if you skip burial costs (tiers: steel 20, mithril 30, adamant 40, rune 50, orikalkum 60, necronium 70, bane 80, elder rune 90).",
+      "equipment": [
+        {
+          "name": "Smithing autoheater",
+          "note": "auto re-heats items - enables AFK forging"
+        },
+        {
+          "name": "Blacksmith's outfit",
+          "note": "+1 to 6% xp"
+        },
+        {
+          "name": "Perfect juju smithing potion",
+          "note": "+5% chance of double progress"
+        }
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Forging from bars"
+    },
+    {
+      "name": "Forging burial armour",
+      "goals": [
+        "efficient"
+      ],
+      "level": 40,
+      "endLevel": null,
+      "xpRate": "fastest smithing xp - guide: 40-99 in ~21 h; elder rune burial set ~201,600 xp, primal set 282,240 xp",
+      "gpRate": "very expensive: ~-451M gp for 40-99 (~35 gp/xp)",
+      "effort": "medium",
+      "how": "Forge burial sets from bars at the burial forges/anvils in the Artisans' Workshop (or Thalmund's Forge); finished pieces are buried for a lump of xp plus respect. Tiers: adamant 40, rune 50, orikalkum 60, necronium 70, bane 80, elder rune 90, primal 100 (takes you to 110).",
+      "equipment": [
+        {
+          "name": "Smithing autoheater",
+          "note": "keeps items hot - semi-AFK"
+        },
+        {
+          "name": "Blacksmith's outfit",
+          "note": "+1 to 6% xp"
+        },
+        {
+          "name": "Powerburst of masterstroke",
+          "note": "multiplies smithing progress by 10"
+        }
+      ],
+      "unlocks": [],
+      "locations": [
+        {
+          "name": "Artisans' Workshop",
+          "access": "open to all; burial area needs 40 Smithing",
+          "teleport": "Falador lodestone (workshop is in SE Falador)",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Forging burial armour"
+    },
+    {
+      "name": "Corrupted ore",
+      "goals": [
+        "afk"
+      ],
+      "level": 89,
+      "endLevel": null,
+      "xpRate": "~240k xp/h (288k with Voice of Seren); 160 xp/ore",
+      "gpRate": "free (ore is untradeable, mined yourself)",
+      "effort": "low",
+      "how": "Smelt stackable corrupted ore at any furnace with make-x for long AFK stretches; guide rates it 'slow but afkable' (~35 h for 89-99). Mine the ore at the Seren stones first.",
+      "equipment": [
+        {
+          "name": "Blacksmith's outfit",
+          "note": "+1 to 6% xp"
+        },
+        {
+          "name": "Superheat Form",
+          "note": "99 Prayer curse - smelts faster"
+        }
+      ],
+      "unlocks": [
+        "89 Mining (mine the untradeable ore at Seren stones)",
+        "Plague's End (Prifddinas access)"
+      ],
+      "locations": [
+        {
+          "name": "Seren stones, Trahaearn district, Prifddinas",
+          "access": "Plague's End",
+          "teleport": "Prifddinas lodestone",
+          "coords": null
+        }
+      ],
+      "wikiSection": "Corrupted ore"
+    }
+  ]
+}

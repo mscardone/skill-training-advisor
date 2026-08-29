@@ -1,0 +1,151 @@
+{
+  "id": "fletching",
+  "name": "Fletching",
+  "cap": 110,
+  "wikiPage": "Pay-to-play Fletching training",
+  "notes": "Bankstand skill: bows are slow but cheap, ammo/darts fast but expensive; the 110 cap adds eternal magic bows and primal crossbows at a fletching workbench.",
+  "methods": [
+    {
+      "name": "Headless shafts to willow bows",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 52,
+      "xpRate": "low early (15 xp headless shafts; bows 5-41.5 xp per action)",
+      "gpRate": "cheap - the wiki calls the bow path 'slow but (often) cheap'",
+      "effort": "medium",
+      "how": "Make headless arrow shafts, then fletch (and string) shortbows/longbows up the tiers: oak 20, willow shortbow 35, willow longbow 45.",
+      "equipment": [
+        {"name": "Portable fletcher", "note": "+10% xp, 10% chance to save materials"},
+        {"name": "Fletcher's outfit", "note": "+1 to 6% xp"},
+        {"name": "Crystal knife", "note": "5% chance of double output"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Levels 1-50: Headless shafts to willow bows"
+    },
+    {
+      "name": "Broad arrows",
+      "goals": ["efficient"],
+      "level": 52,
+      "endLevel": 81,
+      "xpRate": "~675k xp/h (rune arrows 52: ~562.5k; dragon arrows 60: ~675k)",
+      "gpRate": "~-108 gp per broad arrow (~-4.86M gp/h); rune ~-12 gp, dragon ~-73 gp per arrow",
+      "effort": "high",
+      "how": "Attach broad arrowheads to headless shafts in sets of 15; fast, active bankstanding. Rune or dragon arrows are alternatives at similar rates.",
+      "equipment": [
+        {"name": "Portable fletcher", "note": "+10% xp, 10% material save"},
+        {"name": "Fletcher's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Level 52+ Arrows and bolts"
+    },
+    {
+      "name": "Fletching and stringing longbows",
+      "goals": ["profit"],
+      "level": 55,
+      "endLevel": 90,
+      "xpRate": "moderate - 58.2 (maple) to 91.5 (magic) xp per longbow strung",
+      "gpRate": "profitable: guide lists e.g. ~+261M gp total stringing magic longbows",
+      "effort": "low",
+      "how": "String maple (55), yew (70) then magic (85) longbows bought unstrung, and sell the strung bows; slower xp than darts but pays for itself.",
+      "equipment": [
+        {"name": "Bowstrings + unstrung longbows", "note": "buy both on the GE"},
+        {"name": "Portable fletcher", "note": "+10% xp, 10% material save"},
+        {"name": "Fletcher's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Levels 55-99 Fletching and stringing longbows"
+    },
+    {
+      "name": "Rune darts",
+      "goals": ["efficient"],
+      "level": 81,
+      "endLevel": 95,
+      "xpRate": "~1,034,000 xp/h",
+      "gpRate": "~-203 gp per dart",
+      "effort": "high",
+      "how": "Feather rune dart tips in sets of 10 - one game tick per set, so extremely fast and click-intensive.",
+      "equipment": [
+        {"name": "Rune dart tips + feathers", "note": "buy in bulk"},
+        {"name": "Portable fletcher", "note": "+10% xp, 10% material save"},
+        {"name": "Fletcher's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Level 81+ Rune and Dragon Darts (fastest)"
+    },
+    {
+      "name": "Zygomite carestyling",
+      "goals": ["afk", "profit"],
+      "level": 82,
+      "endLevel": null,
+      "xpRate": "~200-225k xp/h on the Fletching ('cut') option",
+      "gpRate": "profitable: 12-15 tempered fungal shafts (~146 gp each) per zygomite",
+      "effort": "medium",
+      "how": "Style scruffy zygomites' cuticles at Ben's salon, choosing 'cut' for Fletching xp; laid-back with some queue downtime, and shafts can become fungal bowstrings or dinarrows.",
+      "equipment": [
+        {"name": "Crystal knife", "note": "5% chance to double shafts and xp"},
+        {"name": "Fletcher's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": ["Extinction quest"],
+      "locations": [
+        {"name": "Ben's salon, south of the Anachronia Dinosaur Farm", "access": "Extinction completed", "teleport": "Anachronia Dinosaur Farm teleport", "coords": null}
+      ],
+      "wikiSection": "Level 82+ Zygomite Carestyling"
+    },
+    {
+      "name": "Elder shafts",
+      "goals": ["profit"],
+      "level": 90,
+      "endLevel": 100,
+      "xpRate": "~40k xp/h",
+      "gpRate": "~+5.78M gp/h (guide: 144.5 gp profit per xp)",
+      "effort": "low",
+      "how": "Cut elder logs into elder arrow shafts and sell them; poor xp but the strongest steady fletching profit.",
+      "equipment": [
+        {"name": "Elder logs", "note": "buy on the GE"},
+        {"name": "Portable fletcher", "note": "+10% xp, 10% material save"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Experience per hour"
+    },
+    {
+      "name": "Dragon darts",
+      "goals": ["efficient"],
+      "level": 95,
+      "endLevel": null,
+      "xpRate": "~1,500,000 xp/h (25 xp per dart, sets of 10 per tick)",
+      "gpRate": "~-2,340 gp per dart (guide: ~-399M gp across the tips for the full grind)",
+      "effort": "high",
+      "how": "Feather dragon dart tips in sets of 10; the fastest fletching xp in the game and priced accordingly.",
+      "equipment": [
+        {"name": "Dragon dart tips + feathers", "note": "very expensive - buy in bulk"},
+        {"name": "Portable fletcher", "note": "+10% xp, 10% material save"},
+        {"name": "Fletcher's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Level 81+ Rune and Dragon Darts (fastest)"
+    },
+    {
+      "name": "Eternal magic bows and primal crossbows",
+      "goals": ["profit"],
+      "level": 100,
+      "endLevel": null,
+      "xpRate": "~208,713 xp/h (eternal magic shortbow Mk. 5, 52,700 xp each) to ~216,000 xp/h (primal crossbow Mk. 5, 65,100 xp each)",
+      "gpRate": "profitable: guide lists ~+23.8M gp (bows) to ~+137.4M gp (crossbows) over the grind",
+      "effort": "medium",
+      "how": "Build Mk. 5 eternal magic shortbows (100) and primal crossbows (103) from eternal magic logs at a fletching workbench; the intended 100-110 path and it pays.",
+      "equipment": [
+        {"name": "Eternal magic logs", "note": "main material"},
+        {"name": "Fletcher's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": ["Access to a fletching workbench"],
+      "locations": [],
+      "wikiSection": "Levels 100-110: Eternal magic bows and primal crossbows"
+    }
+  ]
+}

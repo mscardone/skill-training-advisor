@@ -1,0 +1,169 @@
+{
+  "id": "cooking",
+  "name": "Cooking",
+  "cap": 99,
+  "wikiPage": "Pay-to-play Cooking training",
+  "notes": "Cap is still 99 (120 is virtual). Cook bought fish on a hosted portable range (+21% xp) next to a bank; cooking gauntlets cut burn rates at high levels.",
+  "methods": [
+    {
+      "name": "Shrimp to trout",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 28,
+      "xpRate": "~25-30k xp/h at trout (1-15 is near-instant)",
+      "gpRate": "small: guide lists -8,125 to +21,625 gp for 1-15 and ~-32,375 gp for trout",
+      "effort": "low",
+      "how": "Cook ~125 shrimp/anchovies/chicken to 15, then ~125 trout to 28, ideally on a hosted portable range near a bank.",
+      "equipment": [
+        {"name": "Portable range", "note": "+21% xp, 5% chance to double food"},
+        {"name": "Sous chef's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Recommended method (1-99+)"
+    },
+    {
+      "name": "Sweetcorn",
+      "goals": ["efficient"],
+      "level": 28,
+      "endLevel": 52,
+      "xpRate": "~150-181k xp/h",
+      "gpRate": "costs ~10.49 gp/xp (~-2.7M gp for ~1,000 sweetcorn)",
+      "effort": "low",
+      "how": "Cook raw sweetcorn from the GE on a hosted portable range; one click per load.",
+      "equipment": [
+        {"name": "Portable range", "note": "+21% xp, 5% double food"},
+        {"name": "Sous chef's outfit", "note": "+1 to 6% xp"},
+        {"name": "Dwarven army axe", "note": "+3 xp per cook"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Grand Exchange portable spot", "access": "none; hosted portables/bonfires on busy worlds", "teleport": "Grand Exchange lodestone", "coords": null},
+        {"name": "Fort Forinthry kitchen", "access": "build the kitchen; tier 3 gives +5% xp and 3% burn reduction", "teleport": "Fort Forinthry teleport (War's Retreat/lodestone nearby)", "coords": null}
+      ],
+      "wikiSection": "Recommended method (1-99+)"
+    },
+    {
+      "name": "Wine",
+      "goals": ["efficient"],
+      "level": 35,
+      "endLevel": null,
+      "xpRate": "up to ~700k xp/h",
+      "gpRate": "costs ~87,878 gp per inventory (14 wines)",
+      "effort": "high",
+      "how": "Combine 14 grapes with 14 jugs of water; unfermented wine turns to jugs of wine after 12 seconds (200 xp each, even while banked). Very click-intensive but the fastest cooking xp.",
+      "equipment": [
+        {"name": "Grapes + jugs of water", "note": "buy in bulk on the GE"},
+        {"name": "Sous chef's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Wine"
+    },
+    {
+      "name": "Chocolate cakes",
+      "goals": ["profit"],
+      "level": 50,
+      "endLevel": null,
+      "xpRate": "low - 30 xp per chocolate bar added to a cake",
+      "gpRate": "~+900 gp per cake",
+      "effort": "low",
+      "how": "Buy cakes and chocolate bars, combine them into chocolate cakes and resell; slow xp but steady profit.",
+      "equipment": [
+        {"name": "Cakes + chocolate bars", "note": "combine; no range needed"},
+        {"name": "Sous chef's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Chocolate cakes"
+    },
+    {
+      "name": "Desert sole",
+      "goals": ["efficient"],
+      "level": 52,
+      "endLevel": 80,
+      "xpRate": "~200-241k xp/h",
+      "gpRate": "costs ~5.01 gp/xp (~-9.3M gp for 52-80)",
+      "effort": "low",
+      "how": "Cook desert sole (fished in Menaphos, buyable on the GE) on a hosted portable range.",
+      "equipment": [
+        {"name": "Portable range", "note": "+21% xp, 5% double food"},
+        {"name": "Sous chef's outfit", "note": "+1 to 6% xp"},
+        {"name": "Cooking gauntlets", "note": "fewer burns (Family Crest)"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Recommended method (1-99+)"
+    },
+    {
+      "name": "Beltfish",
+      "goals": ["efficient"],
+      "level": 80,
+      "endLevel": 90,
+      "xpRate": "~231-280k xp/h",
+      "gpRate": "costs ~3.91 gp/xp (~-13.1M gp for 80-90)",
+      "effort": "low",
+      "how": "Cook beltfish on a portable range; the guide warns of a high burn rate, so wear cooking gauntlets.",
+      "equipment": [
+        {"name": "Cooking gauntlets", "note": "reduces the high burn rate"},
+        {"name": "Portable range", "note": "+21% xp, 5% double food"},
+        {"name": "Sous chef's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Recommended method (1-99+)"
+    },
+    {
+      "name": "Sharks and rocktails",
+      "goals": ["efficient"],
+      "level": 90,
+      "endLevel": 95,
+      "xpRate": "~294-355k xp/h (sharks) to ~315-381k (rocktails)",
+      "gpRate": "-0.51 gp/xp (sharks) to -2.21 gp/xp (rocktails)",
+      "effort": "low",
+      "how": "Cook sharks 90-93 (~1% burn at 93), then rocktails 93-95 (rocktails always burn a little without gauntlets).",
+      "equipment": [
+        {"name": "Cooking gauntlets", "note": "cuts burn rate"},
+        {"name": "Portable range", "note": "+21% xp, 5% double food"},
+        {"name": "Sous chef's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Recommended method (1-99+)"
+    },
+    {
+      "name": "Blue blubber jellyfish",
+      "goals": ["efficient"],
+      "level": 95,
+      "endLevel": null,
+      "xpRate": "~329-398k xp/h",
+      "gpRate": "costs ~8.85 gp/xp (~-37.7M gp for 95-99)",
+      "effort": "low",
+      "how": "Cook blue blubber jellyfish (very low burn chance) on a portable range to 99.",
+      "equipment": [
+        {"name": "Portable range", "note": "+21% xp, 5% double food"},
+        {"name": "Sous chef's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Recommended method (1-99+)"
+    },
+    {
+      "name": "Sailfish",
+      "goals": ["efficient"],
+      "level": 99,
+      "endLevel": null,
+      "xpRate": "~378-457k xp/h",
+      "gpRate": "costs ~17.95-19.75 gp/xp",
+      "effort": "low",
+      "how": "Best xp for post-99 goals (virtual 120/200M); the guide notes you want the cooking cape or gauntlets to manage burns.",
+      "equipment": [
+        {"name": "Cooking cape", "note": "prevents burning (99 Cooking)"},
+        {"name": "Portable range", "note": "+21% xp, 5% double food"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Recommended method (1-99+)"
+    }
+  ]
+}

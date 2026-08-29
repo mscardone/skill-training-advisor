@@ -1,0 +1,15 @@
+{
+  "name": "skill-training-advisor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Alt1 app: pick a skill and a goal, get the wiki's best RS3 training methods for your level - with equipment, unlocks and map locations.",
+  "scripts": {
+    "test": "node test/run.js",
+    "serve": "node tools/serve.js",
+    "calibrate": "node tools/calibrate.js"
+  },
+  "devDependencies": {
+    "@alt1/base": "^0.0.17",
+    "pngjs": "^7.0.0"
+  }
+}

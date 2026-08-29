@@ -1,0 +1,165 @@
+{
+  "id": "herblore",
+  "name": "Herblore",
+  "cap": 120,
+  "wikiPage": "Herblore training",
+  "notes": "Bankstand skill and a money sink: buy herbs/secondaries, mix at a bank or portable well; decanting to 4-dose cuts gp/xp.",
+  "methods": [
+    {
+      "name": "Attack & strength potions",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 26,
+      "xpRate": "25 xp per attack potion; 40 xp per strength potion",
+      "gpRate": "costs ~4.2 gp/xp (attack), ~22.5 gp/xp (strength)",
+      "effort": "medium",
+      "how": "Buy unfinished potions and secondaries (eye of newt, then limpwurt roots) on the GE and combine them at a bank or portable well.",
+      "equipment": [
+        {"name": "Portable well", "note": "+10% xp and 5% chance of double potions"},
+        {"name": "Botanist's outfit", "note": "up to +6% xp with full set"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Fastest methods (1-99)"
+    },
+    {
+      "name": "Making herb tars",
+      "goals": ["efficient"],
+      "level": 19,
+      "endLevel": null,
+      "xpRate": "72.5 xp per harralander tar (level 44); guide: fastest xp/h at any level from 19",
+      "effort": "medium",
+      "how": "Combine a clean herb with 15 swamp tar using a pestle and mortar; the guide notes making tar is the fastest xp/h at any level starting at 19 (after Lunar Diplomacy). Harralander tar at 44 is the flagship version.",
+      "equipment": [
+        {"name": "Swamp tar", "note": "15 per herb; stock up in advance"},
+        {"name": "Pestle and mortar", "note": "works from tool belt"},
+        {"name": "Portable well", "note": "+10% xp, 5% double"}
+      ],
+      "unlocks": ["Lunar Diplomacy (per the guide's tar note)"],
+      "locations": [],
+      "wikiSection": "Harralander tar"
+    },
+    {
+      "name": "Energy potions",
+      "goals": ["efficient"],
+      "level": 26,
+      "endLevel": 38,
+      "xpRate": "67.5 xp per potion",
+      "gpRate": "costs ~57.57 gp/xp (~56.2 decanted)",
+      "effort": "medium",
+      "how": "Mix harralander potions (unf) with chocolate dust at a bank or portable well.",
+      "equipment": [
+        {"name": "Portable well", "note": "+10% xp, 5% double potions"},
+        {"name": "Scroll of cleansing", "note": "10% chance to save secondaries"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Fastest methods (1-99)"
+    },
+    {
+      "name": "Prayer potions",
+      "goals": ["efficient", "profit"],
+      "level": 38,
+      "endLevel": 55,
+      "xpRate": "87.5 xp per potion",
+      "gpRate": "~+2.19 gp/xp profit (+5.29 if decanted to 4-dose)",
+      "effort": "medium",
+      "how": "Mix ranarr potions (unf) with snape grass; one of the few methods that pays for itself while training.",
+      "equipment": [
+        {"name": "Portable well", "note": "+10% xp, 5% double potions"},
+        {"name": "Botanist's outfit", "note": "up to +6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Fastest methods (1-99)"
+    },
+    {
+      "name": "Super strength potions",
+      "goals": ["efficient", "profit"],
+      "level": 55,
+      "endLevel": 63,
+      "xpRate": "125 xp per potion",
+      "gpRate": "~+26.99 gp/xp as listed (+20.12 decanted) — check live GE prices",
+      "effort": "medium",
+      "how": "Mix kwuarm potions (unf) with limpwurt roots at a bank or portable well.",
+      "equipment": [
+        {"name": "Portable well", "note": "+10% xp, 5% double potions"},
+        {"name": "Scroll of cleansing", "note": "10% chance to save secondaries"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Fastest methods (1-99)"
+    },
+    {
+      "name": "Super restores",
+      "goals": ["efficient"],
+      "level": 63,
+      "endLevel": 96,
+      "xpRate": "196.5 xp per potion",
+      "gpRate": "costs ~87.5–101.2 gp/xp (cheaper if decanted and sold as 4-dose)",
+      "effort": "medium",
+      "how": "Mix snapdragon potions (unf) with red spiders' eggs; the guide's fastest route from 63 (listed through 99 if you skip overload components).",
+      "equipment": [
+        {"name": "Portable well", "note": "+10% xp, 5% double potions"},
+        {"name": "Modified botanist's mask", "note": "+xp and 5% chance of double potions"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Fastest methods (1-99)"
+    },
+    {
+      "name": "Overloads & supreme overloads",
+      "goals": ["efficient"],
+      "level": 96,
+      "endLevel": 106,
+      "xpRate": "1,000 xp per overload (96); 600 xp per supreme overload (98)",
+      "gpRate": "expensive — extremes plus clean torstol per overload",
+      "effort": "medium",
+      "how": "Combine one of each of the six extreme potions (attack/strength/defence/magic/ranging/necromancy) with a clean torstol into an overload; at 98 combine an overload with the six super potions in a crystal flask for supreme overloads.",
+      "equipment": [
+        {"name": "Crystal flask", "note": "needed for supreme overloads"},
+        {"name": "Portable well", "note": "+10% xp, 5% double"},
+        {"name": "Scroll of cleansing", "note": "saves secondaries across the chain"}
+      ],
+      "unlocks": ["Ability to make the six extreme potions (88+ Herblore components)"],
+      "locations": [],
+      "wikiSection": "Fastest methods (99-120)"
+    },
+    {
+      "name": "Elder overloads",
+      "goals": ["efficient"],
+      "level": 106,
+      "endLevel": 115,
+      "xpRate": "850 xp each (3,400 xp batch recipe with Herblore master cape)",
+      "gpRate": "expensive — consumes a supreme overload plus primal extract",
+      "effort": "medium",
+      "how": "Combine a supreme overload potion (6) with clean fellstalk and primal extract for 850 xp each.",
+      "equipment": [
+        {"name": "Primal extract", "note": "core Necromancy-era ingredient"},
+        {"name": "Herblore master cape", "note": "unlocks the 3,400 xp batch recipe"},
+        {"name": "Portable well", "note": "+10% xp, 5% double"}
+      ],
+      "unlocks": ["Supreme overload production (98)"],
+      "locations": [],
+      "wikiSection": "Fastest methods (99-120)"
+    },
+    {
+      "name": "Adrenaline renewal potions",
+      "goals": ["efficient"],
+      "level": 115,
+      "endLevel": null,
+      "xpRate": "1,700 xp per potion",
+      "gpRate": "expensive — primal extract plus super adrenaline per potion",
+      "effort": "medium",
+      "how": "Combine primal extract, a super adrenaline potion (4), two bottled dinosaur roars and clean arbuck for 1,700 xp each.",
+      "equipment": [
+        {"name": "Primal extract", "note": "one per potion"},
+        {"name": "Bottled dinosaur roar", "note": "two per potion"},
+        {"name": "Portable well", "note": "+10% xp, 5% double"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Fastest methods (99-120)"
+    }
+  ]
+}

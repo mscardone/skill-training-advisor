@@ -1,0 +1,173 @@
+{
+  "id": "thieving",
+  "name": "Thieving",
+  "cap": 120,
+  "wikiPage": "Pay-to-play Thieving training",
+  "notes": "Guide trains to level 120: Thieves' Guild early, safecracking from 62, then Vault of Hereditas and Asuran Arsenal heists from 95.",
+  "methods": [
+    {
+      "name": "Pickpocketing pompous merchants",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 5,
+      "xpRate": "~6,000 xp/h",
+      "effort": "medium",
+      "how": "Pickpocket pompous merchants in the Thieves' Guild, gaining a few coins per success.",
+      "equipment": [
+        {"name": "Gloves of silence", "note": "improves pickpocket success"}
+      ],
+      "unlocks": ["Buyers and Cellars (Thieves' Guild access)"],
+      "locations": [
+        {"name": "Thieves' Guild", "access": "Buyers and Cellars completed; under Lumbridge", "teleport": "Lumbridge lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 1-5: Pickpocketing pompous merchants"
+    },
+    {
+      "name": "Bakery stalls",
+      "goals": ["efficient"],
+      "level": 5,
+      "endLevel": 15,
+      "xpRate": "Up to ~36,000 xp/h",
+      "effort": "medium",
+      "how": "Steal bread, cake or chocolate slices from bakery stalls, alternating stalls while stock replenishes.",
+      "equipment": [
+        {"name": "Gloves of silence", "note": "fewer failures"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "East Ardougne market", "access": "No requirements", "teleport": "Ardougne lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 5-15: Stealing from bakery stalls"
+    },
+    {
+      "name": "Thieves' Guild doors",
+      "goals": ["efficient"],
+      "level": 15,
+      "endLevel": 35,
+      "xpRate": "~38,400-50,000 xp/h",
+      "effort": "medium",
+      "how": "Lockpick the practice jail-cell doors in the Thieves' Guild (six successful picks per door); southern doors from 35 give more xp than northern ones.",
+      "equipment": [
+        {"name": "Lockpick", "note": "required for the doors"},
+        {"name": "Stethoscope", "note": "guild lockpicking aid"}
+      ],
+      "unlocks": ["Buyers and Cellars (Thieves' Guild access)"],
+      "locations": [
+        {"name": "Thieves' Guild", "access": "Buyers and Cellars completed", "teleport": "Lumbridge lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 15-35/42: Lockpicking Thieves' Guild doors"
+    },
+    {
+      "name": "Low-level AFK pickpocketing",
+      "goals": ["efficient", "afk"],
+      "level": 35,
+      "endLevel": 62,
+      "xpRate": "~52,000-168,600 xp/h depending on target",
+      "effort": "low",
+      "how": "Pickpocket progressively higher-level NPCs as they unlock, keeping a reasonable success chance; low movement and some loot.",
+      "equipment": [
+        {"name": "Gloves of silence", "note": "fewer failed pickpockets"},
+        {"name": "Oblivious relic power", "note": "more successive pickpockets before suspicion"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Levels 35-62+: Low-level AFK pickpocketing"
+    },
+    {
+      "name": "Safecracking (Misthalin/Asgarnia)",
+      "goals": ["efficient"],
+      "level": 62,
+      "endLevel": 83,
+      "xpRate": "~300,000 xp/h at 62 (Misthalin), up to ~400,000 xp/h in Asgarnia from 76",
+      "effort": "high",
+      "how": "Crack safes on a rotating route (Misthalin from 62; Black Knights' Fortress and Burthorpe Castle from 76), avoiding each safe's 5-minute reset; turn in loot bags to Chief Thief Robin for bonus xp.",
+      "equipment": [
+        {"name": "Stethoscope", "note": "safecracking boost"},
+        {"name": "Lockpicks", "note": "success-rate bonus"}
+      ],
+      "unlocks": ["Thieves' Guild capers completed (safecracking unlock)"],
+      "locations": [
+        {"name": "Misthalin safe route", "access": "62 Thieving", "teleport": "Lumbridge/Varrock lodestones", "coords": null},
+        {"name": "Asgarnia safe route", "access": "76 Thieving", "teleport": "Burthorpe/Falador lodestones", "coords": null}
+      ],
+      "wikiSection": "Levels 62-76: Safecracking in Misthalin"
+    },
+    {
+      "name": "Safecracking (Kandarin & hidden safes)",
+      "goals": ["efficient"],
+      "level": 83,
+      "endLevel": 95,
+      "xpRate": "Up to ~575,000 xp/h (600,000 with flashing safes); hidden safes from 90 up to ~950,000 xp/h",
+      "effort": "high",
+      "how": "Continue the safe rotation across Kandarin, prioritising flashing safes; from 90 add the hidden-safes route for the best pre-heist rates.",
+      "equipment": [
+        {"name": "Stethoscope", "note": "safecracking boost"},
+        {"name": "Lockpicks", "note": "success-rate bonus"}
+      ],
+      "unlocks": ["Thieves' Guild capers completed"],
+      "locations": [
+        {"name": "Kandarin safe route", "access": "83 Thieving", "teleport": "Ardougne/Seers' Village lodestones", "coords": null},
+        {"name": "Hidden safes route", "access": "90 Thieving", "teleport": "Various lodestones (optimal route on wiki)", "coords": null}
+      ],
+      "wikiSection": "Levels 83-99+: Safecracking in Kandarin"
+    },
+    {
+      "name": "Heists: Vault of Hereditas",
+      "goals": ["efficient", "profit"],
+      "level": 95,
+      "endLevel": 108,
+      "xpRate": "~1,350,000 xp/h at 95 (~180k base xp per 8-9 min run); ~1,900,000 xp/h including safes",
+      "gpRate": "~39M gp/h",
+      "effort": "high",
+      "how": "Run heists inside the vault under Kharid-et: steal pylon batteries and seals from chests, safes and legionary corpses while dodging patrolling ghostly legionaries, then bank loot before leaving; logging out inside resets progress and deletes loot.",
+      "equipment": [
+        {"name": "Stethoscope and lockpicks", "note": "safe/chest bonuses"},
+        {"name": "Crystal Mask / Light Form", "note": "big efficiency boost"},
+        {"name": "Sticky Fingers relic", "note": "recommended relic power"}
+      ],
+      "unlocks": ["95 Thieving (not boostable); 102 recommended for safes", "Breaking the Seal mystery (Kharid-et)", "72 Agility for crevices"],
+      "locations": [
+        {"name": "Vault of Hereditas, Kharid-et Dig Site", "access": "South-east of the main fortress; Breaking the Seal completed", "teleport": "Archaeology teleport or Al Kharid lodestone (run east)", "coords": null}
+      ],
+      "wikiSection": "Levels 95+: Vault of Hereditas"
+    },
+    {
+      "name": "Elven clan workers",
+      "goals": ["afk"],
+      "level": 96,
+      "endLevel": null,
+      "xpRate": "Lower than safecracking/heists; low-intensity with some loot",
+      "effort": "low",
+      "how": "Pickpocket elven clan workers in Prifddinas as a low-movement alternative; move to higher-level targets as unlocked. Traders (90+) and archaeology professors (108+) are similar alternatives.",
+      "equipment": [
+        {"name": "Gloves of silence", "note": "fewer failures"},
+        {"name": "Oblivious relic power", "note": "longer low-attention chains"}
+      ],
+      "unlocks": ["Plague's End (Prifddinas access)"],
+      "locations": [
+        {"name": "Prifddinas clan districts", "access": "Plague's End completed", "teleport": "Prifddinas lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 96–99+: Pickpocketing Elven clan workers"
+    },
+    {
+      "name": "Heists: Asuran Arsenal",
+      "goals": ["efficient", "profit"],
+      "level": 108,
+      "endLevel": null,
+      "xpRate": "~1.6-2.26M xp/h (~230k xp/run at 108, ~340k with safes at 110+)",
+      "gpRate": "~66M gp/h with optimal strategy",
+      "effort": "high",
+      "how": "Timing-focused heist across multiple floors of the Anachronia arsenal: steal from chests and safes while dodging machinery, cannons, flamethrowers and The Keeper; deaths are unsafe and reset progress and loot.",
+      "equipment": [
+        {"name": "Stethoscope and lockpicks", "note": "safe/chest bonuses"},
+        {"name": "High-healing food", "note": "traps and guards hurt"},
+        {"name": "Tier 4 luck", "note": "better rare drops"}
+      ],
+      "unlocks": ["108 Thieving (not boostable); 114 recommended for safes", "Agility 75/85/97 for rubble/crevices/railings shortcuts"],
+      "locations": [
+        {"name": "Asuran Arsenal, south-east Anachronia", "access": "Far south-east shore, past the Swamp Fortress", "teleport": "Orthen teleportation device (Xolo City) or Slayer cape to Laniakea", "coords": null}
+      ],
+      "wikiSection": "Levels 108+: Asuran Arsenal"
+    }
+  ]
+}

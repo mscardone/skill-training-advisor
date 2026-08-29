@@ -1,0 +1,129 @@
+{
+  "id": "necromancy",
+  "name": "Necromancy",
+  "cap": 120,
+  "wikiPage": "Necromancy training",
+  "notes": "Trains through a mix of combat and rituals at the City of Um — rituals earn souls that unlock talents, and Kili's task each 10th level upgrades your weapons.",
+  "methods": [
+    {
+      "name": "Necromancy! quest",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 5,
+      "xpRate": "quest xp (takes you to level 5)",
+      "effort": "low",
+      "how": "Start next to the Draynor lodestone and complete the Necromancy! quest to unlock the skill, the City of Um and your tier 10 death guard and skull lantern.",
+      "equipment": [],
+      "unlocks": [],
+      "locations": [
+        {"name": "Draynor Village / City of Um", "access": "None — quest start is next to Draynor lodestone", "teleport": "Draynor lodestone (Um portal beside it)", "coords": null}
+      ],
+      "wikiSection": "Starting off"
+    },
+    {
+      "name": "Lesser communion rituals",
+      "goals": ["efficient"],
+      "level": 5,
+      "endLevel": 26,
+      "xpRate": "200 base xp per ritual",
+      "gpRate": "cheap — fragile mementos are made from ritual materials",
+      "effort": "medium",
+      "how": "Perform Lesser communion rituals using fragile mementos at the Um ritual site. Bank 400 souls — they are required for tier 3 talents later.",
+      "equipment": [
+        {"name": "Fragile memento", "note": "soul-bearing ritual input"},
+        {"name": "Ritual candles and inks", "note": "drawn glyphs consume ghostly ink"}
+      ],
+      "unlocks": ["Necromancy! quest completed"],
+      "locations": [
+        {"name": "Um ritual site", "access": "Complete Necromancy!", "teleport": "Draynor lodestone (Um portal beside it)", "coords": null}
+      ],
+      "wikiSection": "Starting off"
+    },
+    {
+      "name": "Kili Row & Rune Mythos quests",
+      "goals": ["efficient"],
+      "level": 26,
+      "endLevel": 27,
+      "xpRate": "quest xp (only Rune Mythos yields xp)",
+      "effort": "low",
+      "how": "Complete Kili Row and Rune Mythos — both mandatory to keep progressing equipment tiers and incantations.",
+      "equipment": [],
+      "unlocks": ["Necromancy! quest completed"],
+      "locations": [],
+      "wikiSection": "Starting off"
+    },
+    {
+      "name": "Combat vs undead + Kili's tasks",
+      "goals": ["efficient"],
+      "level": 27,
+      "endLevel": 90,
+      "xpRate": "scales with weapon tier — not stated as xp/h on the wiki",
+      "effort": "medium",
+      "how": "Fight monsters while completing Kili's task at every 10th level to upgrade the death guard and skull lantern (e.g. trolls at Burthorpe for tier 30; low-level undead such as Lumbridge Catacombs for tier 40; demons for tier 50; souls from level 70+ monsters or greater communions for tier 60; Giant mole hideous moleskins, Kalphite Queen royal chitin, God Wars bosses and TzTok-Jad for the top tiers).",
+      "equipment": [
+        {"name": "Highest-tier death guard + skull lantern", "note": "always upgrade via Kili's task each 10th level"},
+        {"name": "Deathdealer robes", "note": "power route (Death Mark); Deathwarden is the tank route at 70+"}
+      ],
+      "unlocks": ["Kili Row and Rune Mythos completed", "Rituals for souls/talent points alongside combat"],
+      "locations": [
+        {"name": "Burthorpe trolls", "access": "None", "teleport": "Burthorpe lodestone", "coords": null},
+        {"name": "Lumbridge Catacombs", "access": "None (low-level undead)", "teleport": "Lumbridge lodestone", "coords": null}
+      ],
+      "wikiSection": "Combat training"
+    },
+    {
+      "name": "Greater communion rituals",
+      "goals": ["efficient"],
+      "level": 60,
+      "endLevel": 90,
+      "xpRate": "1,480 base xp per ritual",
+      "gpRate": "costs ghostly inks/candles; bones or mementos supply souls",
+      "effort": "medium",
+      "how": "Run Greater communion rituals at the Um ritual site to bank souls and talent points while levelling; attraction glyphs (+50/100/150% soul attraction) trigger xp-boosting disturbances.",
+      "equipment": [
+        {"name": "Attraction glyphs", "note": "+50/100/150% soul attraction by tier; 301%+ guarantees disturbances"},
+        {"name": "Speed glyphs", "note": "+30/60/90% ritual speed"}
+      ],
+      "unlocks": ["60 Necromancy"],
+      "locations": [
+        {"name": "Um ritual site", "access": "Complete Necromancy!", "teleport": "Draynor lodestone (Um portal beside it)", "coords": null}
+      ],
+      "wikiSection": "Combat training"
+    },
+    {
+      "name": "Powerful communion rituals",
+      "goals": ["efficient"],
+      "level": 90,
+      "endLevel": null,
+      "xpRate": "6,600 base xp per ritual (166 ticks / 99.6s) before multipliers and disturbances — fastest 90–120 method",
+      "gpRate": "money sink: 8 regular + 20 greater + 8 powerful ghostly ink, 10 basic ritual candles per ritual, plus soul items",
+      "effort": "high",
+      "how": "Repeat Powerful communion at the Um ritual site: glyph layout 4x Elemental III, 2x Commune II, 2x Commune III; feed it dinosaur/frost dragon/reinforced dragon bones (30/40/50 souls) or robust/powerful mementos (60/75 souls) and handle every disturbance.",
+      "equipment": [
+        {"name": "Powerful memento or reinforced dragon bones", "note": "highest souls per ritual (75 / 50)"},
+        {"name": "Attraction glyph III", "note": "stack to 301%+ soul attraction for guaranteed disturbances"}
+      ],
+      "unlocks": ["90 Necromancy (cannot be boosted)"],
+      "locations": [
+        {"name": "Um ritual site", "access": "Complete Necromancy!", "teleport": "Draynor lodestone (Um portal beside it)", "coords": null}
+      ],
+      "wikiSection": "High-level rituals (levels 90–120)"
+    },
+    {
+      "name": "AFK combat (90–120)",
+      "goals": ["afk"],
+      "level": 90,
+      "endLevel": null,
+      "xpRate": "slower than rituals — wiki labels it the AFK alternative",
+      "effort": "low",
+      "how": "Keep killing high-level monsters with tier 90 gear and a Revolution++ bar; the wiki presents this as the slower, AFK alternative to rituals from 90 to 120.",
+      "equipment": [
+        {"name": "Tier 90 death guard + skull lantern", "note": "from Kili's tier 90 task (includes TzTok-Jad)"},
+        {"name": "Deathdealer / Deathwarden armour", "note": "power vs tank route from level 70+"}
+      ],
+      "unlocks": ["Tier 90 Kili task completed"],
+      "locations": [],
+      "wikiSection": "Combat training"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Skill Training Advisor</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="./icon.png">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header>
+  <h1>Skill Training Advisor</h1>
+  <button id="scan" title="Read your levels off the skills panel">Read levels</button>
+</header>
+
+<div class="pickrow">
+  <select id="skill" aria-label="Skill"></select>
+  <input id="level" type="text" inputmode="numeric" placeholder="lvl" aria-label="Your level">
+</div>
+
+<nav id="goals" aria-label="Training goal">
+  <button data-goal="efficient" class="on" title="Best XP per hour">Efficient</button>
+  <button data-goal="afk" title="Low effort / semi-AFK">AFK</button>
+  <button data-goal="profit" title="Make money while training">Profit</button>
+</nav>
+
+<div id="levelnote">&nbsp;</div>
+
+<div id="banner" class="banner" style="display:none"></div>
+
+<div id="methods"></div>
+
+<footer>
+  <div class="btns">
+    <button id="openwiki">Full wiki guide</button>
+    <button id="openrunapps" title="Opens the RuneApps world map (it always opens at the world view - it can't be positioned from outside)">RuneApps map</button>
+  </div>
+  <div id="status">starting&hellip;</div>
+  <div id="datanote"></div>
+</footer>
+
+<div id="wikipanel">
+  <div class="bar">
+    <b id="wikititle">Wiki guide</b>
+    <button id="wikiopenext" title="Open this page in your browser">Open in browser</button>
+    <button id="wikiclose">Close</button>
+  </div>
+  <div id="wikicontent"></div>
+</div>
+
+<script src="./vendor/a1lib.js"></script>
+<script src="./vendor/ocr.js"></script>
+<script src="./vendor/font_pixel_digits_8px_shadow.js"></script>
+<script src="./src/anchor.js"></script>
+<script src="./src/advice.js"></script>
+<script src="./src/wiki.js"></script>
+<script src="./src/reader.js"></script>
+<script src="./src/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+{
+  "id": "crafting",
+  "name": "Crafting",
+  "cap": 110,
+  "wikiPage": "Pay-to-play Crafting training",
+  "notes": "Cap raised to 110 by the June 2025 Crafting update, which also rebalanced levels (e.g. green d'hide body down to 40); portable crafters and the artisan's outfit boost most methods.",
+  "methods": [
+    {
+      "name": "Molten glass and orbs",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 40,
+      "xpRate": "~91k xp/h uninterrupted, possibly up to ~120k",
+      "gpRate": "cheap: ~380 gp per molten glass, orbs resell ~69 gp",
+      "effort": "medium",
+      "how": "Blow molten glass at a glassblowing pipe, working up to unpowered orbs (46); cheap early xp with lower-level glass items before that.",
+      "equipment": [
+        {"name": "Glassblowing pipe", "note": "on the tool belt"},
+        {"name": "Artificer's measure", "note": "+5% xp; 5% chance to duplicate glass items"},
+        {"name": "Artisan's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Level 1–46+"
+    },
+    {
+      "name": "Pottery urns and jewellery",
+      "goals": ["profit", "afk"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "slow (e.g. decorated urns 122-128 xp each; jewellery 15-150 xp)",
+      "gpRate": "generally cheap or even profitable (jewellery 'generally profitable' per guide)",
+      "effort": "low",
+      "how": "Form and fire urns from soft clay, or craft gold and gem jewellery at a furnace; moderate-AFK and easy on the wallet, with Signs of the Porter as a useful side product.",
+      "equipment": [
+        {"name": "Portable crafter", "note": "+10% xp, 10% chance to save clay/hide"},
+        {"name": "Artisan's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Pottery and jewellery - slow but cheap"
+    },
+    {
+      "name": "Cutting gems",
+      "goals": ["efficient"],
+      "level": 20,
+      "endLevel": null,
+      "xpRate": "~200k (sapphire 20) to ~550k xp/h (dragonstone 55); onyx (72) ~720k - assumes ~4,000 gems/h",
+      "gpRate": "high upfront cost; roughly -96k to +1.7M gp/h depending on gem prices",
+      "effort": "high",
+      "how": "Cut uncut gems with a chisel: sapphire 20, emerald 27, ruby 34, diamond 43, dragonstone 55. Very fast but capital-intensive.",
+      "equipment": [
+        {"name": "Chisel", "note": "tool belt"},
+        {"name": "Portable crafter", "note": "+10% xp"},
+        {"name": "Artisan's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Fast and expensive - cutting gems"
+    },
+    {
+      "name": "Dragonhide armour",
+      "goals": ["efficient", "profit"],
+      "level": 40,
+      "endLevel": 102,
+      "xpRate": "~300-450k xp/h (up to 1,600 bodies or shields per hour)",
+      "gpRate": "profitable: ~1.6-3.8M gp/h depending on hide",
+      "effort": "medium",
+      "how": "Craft green dragonhide bodies (40, 186 xp, 3 leathers) and shields, moving to blue (50) and red (55) hides as prices dictate - levels were rebalanced by the 110 Crafting update.",
+      "equipment": [
+        {"name": "Portable crafter", "note": "+10% xp, 10% chance to save a hide"},
+        {"name": "Artisan's outfit", "note": "+1 to 6% xp"},
+        {"name": "Scroll of dexterity", "note": "high chance to save a material"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Dragonhide armour - fast and profitable"
+    },
+    {
+      "name": "Battlestaves",
+      "goals": ["efficient"],
+      "level": 54,
+      "endLevel": 102,
+      "xpRate": "~220-302.5k xp/h",
+      "gpRate": "costs are modest but staves must be stockpiled from daily shops",
+      "effort": "medium",
+      "how": "Attach elemental orbs to battlestaves: water 54 (100 xp), earth 58 (112.5), fire 62 (125), air 66 (137.5); one-tick crafting pushes rates to the top of the range.",
+      "equipment": [
+        {"name": "Battlestaves + elemental orbs", "note": "stockpile staves from daily shops"},
+        {"name": "Portable crafter", "note": "+10% xp"},
+        {"name": "Artisan's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Battlestaves - fast, but requires stockpiling"
+    },
+    {
+      "name": "Playing harps",
+      "goals": ["afk"],
+      "level": 75,
+      "endLevel": null,
+      "xpRate": "~56k xp/h at level 99 (~67.2k with Voice of Seren)",
+      "gpRate": "free; banks harmonic dust as a bonus",
+      "effort": "low",
+      "how": "Play the harmonium harps around the Ithell statue; very low attention, just retune occasionally (retuning uses 75 Construction).",
+      "equipment": [
+        {"name": "Artisan's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": ["Plague's End (Prifddinas access)", "75 Construction (retuning)"],
+      "locations": [
+        {"name": "Ithell district, Prifddinas", "access": "Plague's End", "teleport": "Prifddinas lodestone", "coords": null}
+      ],
+      "wikiSection": "Playing harps - level 75+"
+    },
+    {
+      "name": "Exquisite urns",
+      "goals": ["efficient"],
+      "level": 102,
+      "endLevel": null,
+      "xpRate": "~240-290k xp/h",
+      "gpRate": "made from soft porcelain clay + a gem per urn; costs depend on clay/gem prices",
+      "effort": "medium",
+      "how": "Throw exquisite urns from soft porcelain clay on a potter's wheel or portable crafter, fire them, then add the urn's gem (cooking 103, fishing 104, divination 108, farming 110); the guide's recommended 102-110 method.",
+      "equipment": [
+        {"name": "Soft porcelain clay + gems", "note": "red topaz/dragonstone etc. per urn type"},
+        {"name": "Portable crafter", "note": "+10% xp, 10% clay save"},
+        {"name": "Artisan's outfit", "note": "+1 to 6% xp"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Exquisite urns - level 102+"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "archaeology",
+  "name": "Archaeology",
+  "cap": 120,
+  "wikiPage": "Archaeology training",
+  "notes": "Excavate hotspots at dig sites (materials, soil, rare damaged artefacts) and restore artefacts; use signs of the porter, the archaeologist's outfit (+6%) and time-sprite focus.",
+  "methods": [
+    {
+      "name": "Tutorial (Archaeology Campus)",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 5,
+      "xpRate": "Not stated; reaches level 5",
+      "effort": "low",
+      "how": "Complete the Archaeology tutorial with Acting Guildmaster Reiniger at the campus to reach level 5 and learn excavation, screening and restoration.",
+      "equipment": [
+        {"name": "Bronze mattock", "note": "given during the tutorial"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Archaeology Campus (Varrock Dig Site)", "access": "No requirements; tutorial area", "teleport": "Archaeology Guild teleport or Varrock lodestone", "coords": null}
+      ],
+      "wikiSection": "1-5"
+    },
+    {
+      "name": "Kharid-et",
+      "goals": ["efficient"],
+      "level": 5,
+      "endLevel": 24,
+      "xpRate": "Not stated; scales with hotspot tier",
+      "effort": "low",
+      "how": "Excavate venator remains (5), then legionary remains (12) and castra debris (17) at the barracks; save restored artefacts for Soran's and Velucia's collections and start the Breaking the Seal mystery at 12.",
+      "equipment": [
+        {"name": "Best mattock available", "note": "upgrade as levels allow"},
+        {"name": "Signs of the porter", "note": "bank materials automatically"}
+      ],
+      "unlocks": ["Level 5 Archaeology to enter the dig site"],
+      "locations": [
+        {"name": "Kharid-et Dig Site", "access": "Level 5; east of Al Kharid", "teleport": "Al Kharid lodestone (run east) or ring of duelling to Het's Oasis", "coords": null}
+      ],
+      "wikiSection": "5-12"
+    },
+    {
+      "name": "Infernal Source",
+      "goals": ["efficient"],
+      "level": 24,
+      "endLevel": 42,
+      "xpRate": "Not stated; scales with hotspot tier",
+      "effort": "low",
+      "how": "Excavate lodge art storage (24) in the Star Lodge cellar, then cultist footlockers (29) and the sacrificial altar (36) in the Dungeon of Disorder; complete the Eyes in Their Stars mystery (7 Crests of Dagon) to open deeper areas.",
+      "equipment": [
+        {"name": "Best mattock available", "note": "higher tiers dig faster"},
+        {"name": "Signs of the porter", "note": "auto-bank materials"}
+      ],
+      "unlocks": ["Level 20 Archaeology and Movario's invitation", "Eyes in Their Stars mystery for deeper sections"],
+      "locations": [
+        {"name": "Infernal Source Dig Site", "access": "Level 20; west of the Jolly Boar Inn, north-east of Varrock", "teleport": "Fort Forinthry lodestone or Archaeology teleport", "coords": null}
+      ],
+      "wikiSection": "24-25"
+    },
+    {
+      "name": "Everlight",
+      "goals": ["efficient"],
+      "level": 42,
+      "endLevel": 70,
+      "xpRate": "Not stated hourly; xp per material scales ~15.3 (lvl 42) upward per hotspot tier",
+      "effort": "low",
+      "how": "Excavate prodromoi remains (42), monoceros remains (48), amphitheatre debris (51), ceramics studio debris (56), stadio debris (61) and the Dominion Games podium (69). Moonrise (52) and Senntisten (60) dig sites also unlock in this bracket as alternatives.",
+      "equipment": [
+        {"name": "Best mattock available", "note": "upgrade around 40+"},
+        {"name": "Signs of the porter", "note": "auto-bank materials"}
+      ],
+      "unlocks": ["Level 42 Archaeology and the Everlight invitation"],
+      "locations": [
+        {"name": "Everlight Dig Site", "access": "Level 42; east of Meiyerditch, Morytania", "teleport": "Archaeology teleport (250 chronotes) or Ectophial to Port Phasmatys then run south", "coords": null}
+      ],
+      "wikiSection": "42-70"
+    },
+    {
+      "name": "Stormguard Citadel",
+      "goals": ["efficient"],
+      "level": 70,
+      "endLevel": 90,
+      "xpRate": "Not stated; scales with hotspot tier",
+      "effort": "low",
+      "how": "Excavate the Ikovian memorial (70), keshik ger (76), tailory debris (81) and weapons research debris (85); restore an Ikovian gerege to enter the citadel and earn Boots of Flight/wingsuit upgrades to reach further areas. Daemonheim (73) and Warforge (76) dig sites also unlock here.",
+      "equipment": [
+        {"name": "Best mattock available", "note": "dig speed matters most"},
+        {"name": "Auto-screener v1.080", "note": "level 70; screens soil automatically (materials only)"},
+        {"name": "Archaeologist's outfit", "note": "full set +6% xp at 70"}
+      ],
+      "unlocks": ["Level 70 Archaeology", "Restored Ikovian gerege to enter the citadel"],
+      "locations": [
+        {"name": "Stormguard Citadel Dig Site", "access": "Level 70; entrance at the Temple of Ikov, Kandarin", "teleport": "Ardougne or Seers' Village lodestone, or Archaeology teleport", "coords": null}
+      ],
+      "wikiSection": "70-90"
+    },
+    {
+      "name": "Orthen",
+      "goals": ["efficient"],
+      "level": 90,
+      "endLevel": 99,
+      "xpRate": "Not stated; scales with hotspot tier",
+      "effort": "low",
+      "how": "Excavate varanusaur remains (90), then the dragonkin reliquary (96) and dragonkin coffin (99) at the Crypt of Varanus on Anachronia.",
+      "equipment": [
+        {"name": "Best mattock available", "note": "imcando/praetorian tier if possible"},
+        {"name": "Signs of the porter", "note": "auto-bank materials"}
+      ],
+      "unlocks": ["Level 90 Archaeology", "Anachronia base camp tutorial", "Associate qualification"],
+      "locations": [
+        {"name": "Orthen Dig Site (Anachronia)", "access": "Level 90; Associate qualification; base camp tutorial done", "teleport": "Archaeology teleport / dig sites map to base camp; Orthen teleportation devices between sites", "coords": null}
+      ],
+      "wikiSection": "90-99"
+    },
+    {
+      "name": "Highest-level hotspots (99-120)",
+      "goals": ["efficient"],
+      "level": 99,
+      "endLevel": null,
+      "xpRate": "Not stated hourly; top hotspots give the most xp per material (e.g. ~137.1 at lvl 113, ~153.3 at lvl 117)",
+      "effort": "low",
+      "how": "Always dig the highest hotspot you can: Observation outpost (101/102) and Moksha ritual site (106/108) at Orthen, then Xolo City — Xolo mine (113), Xolo remains (119), Saurthen debris (120). Everlight (100/105/109/117), Stormguard (103/111/112/118), Kharid-et Praetorium (107-118) and Daemonheim (103/107/113) offer parallel options.",
+      "equipment": [
+        {"name": "Best mattock available", "note": "top-tier mattocks for dig strength"},
+        {"name": "Signs of the porter", "note": "up to 2,000 charges with Dark Facet of Grace"},
+        {"name": "Archaeologist's outfit", "note": "+6% xp"}
+      ],
+      "unlocks": ["Xolo City requires 108 Archaeology (boostable) and 86 Hunter (boostable)"],
+      "locations": [
+        {"name": "Xolo City, Orthen Dig Site", "access": "108 Archaeology (b) and 86 Hunter (b); beneath south-eastern Anachronia ruins", "teleport": "Orthen teleportation device", "coords": null},
+        {"name": "Howl's workshop, Stormguard Citadel", "access": "112-118 hotspots; wingsuit upgrades to traverse", "teleport": "Archaeology teleport", "coords": null}
+      ],
+      "wikiSection": "99-120+"
+    }
+  ]
+}

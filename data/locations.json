@@ -1,0 +1,1064 @@
+{
+ "abyss": {
+  "x": 3102,
+  "y": 3557,
+  "mapid": 28,
+  "plane": 0
+ },
+ "amlodd district obelisk prifddinas": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "anachronia": {
+  "x": 3895,
+  "y": 4261,
+  "mapid": 28,
+  "plane": 0
+ },
+ "anachronia bait pads": {
+  "x": 3895,
+  "y": 4261,
+  "mapid": 28,
+  "plane": 0
+ },
+ "anachronia canyon mine": {
+  "x": 4113,
+  "y": 4407,
+  "mapid": 28,
+  "plane": 0
+ },
+ "anachronia island wide": {
+  "x": 3895,
+  "y": 4261,
+  "mapid": 28,
+  "plane": 0
+ },
+ "anachronia south east of herby werby": {
+  "x": 3895,
+  "y": 4261,
+  "mapid": 28,
+  "plane": 0
+ },
+ "anachronia swamp mine": {
+  "x": 4079,
+  "y": 4093,
+  "mapid": 28,
+  "plane": 0
+ },
+ "ancient cavern": {
+  "x": 2512,
+  "y": 3512,
+  "mapid": 28,
+  "plane": 0
+ },
+ "ape atoll south": {
+  "x": 2753,
+  "y": 2749,
+  "mapid": 28,
+  "plane": 0
+ },
+ "archaeology campus varrock dig site": {
+  "x": 3352,
+  "y": 3378,
+  "mapid": 28,
+  "plane": 0
+ },
+ "arctic habitat mine": {
+  "x": 2740,
+  "y": 3881,
+  "mapid": 28,
+  "plane": 0
+ },
+ "artisans workshop": {
+  "x": 3049,
+  "y": 3340,
+  "mapid": 28,
+  "plane": 0
+ },
+ "asuran arsenal south east anachronia": {
+  "x": 4166,
+  "y": 4050,
+  "mapid": 28,
+  "plane": 0
+ },
+ "ben s salon south of the anachronia dinosaur farm": {
+  "x": 3699,
+  "y": 4245,
+  "mapid": 28,
+  "plane": 0
+ },
+ "brimhaven": {
+  "x": 2761,
+  "y": 3183,
+  "mapid": 28,
+  "plane": 0
+ },
+ "burthorpe mine": {
+  "x": 2873,
+  "y": 3502,
+  "mapid": 28,
+  "plane": 0
+ },
+ "burthorpe troll cave": {
+  "x": 2878,
+  "y": 3575,
+  "mapid": 28,
+  "plane": 0
+ },
+ "burthorpe troll cave lumbridge chickens": {
+  "x": 2878,
+  "y": 3575,
+  "mapid": 28,
+  "plane": 0
+ },
+ "burthorpe troll cave western section": {
+  "x": 2878,
+  "y": 3575,
+  "mapid": 28,
+  "plane": 0
+ },
+ "burthorpe trolls": {
+  "x": 2860,
+  "y": 3590,
+  "mapid": 28,
+  "plane": 0
+ },
+ "chaos temple altar wilderness": {
+  "x": 3234,
+  "y": 3637,
+  "mapid": 28,
+  "plane": 0
+ },
+ "chaos tunnels": {
+  "x": 3130,
+  "y": 3571,
+  "mapid": 28,
+  "plane": 0
+ },
+ "charm sprite hunter area south west of the tree gnome stronghold": {
+  "x": 2404,
+  "y": 3377,
+  "mapid": 28,
+  "plane": 0
+ },
+ "chicken coop north of lumbridge": {
+  "x": 3200,
+  "y": 3215,
+  "mapid": 28,
+  "plane": 0
+ },
+ "crocodiles along the river elid kharidian desert": {
+  "x": 3490,
+  "y": 3025,
+  "mapid": 28,
+  "plane": 0
+ },
+ "daemonheim": {
+  "x": 3449,
+  "y": 3714,
+  "mapid": 28,
+  "plane": 0
+ },
+ "daemonheim peninsula mines": {
+  "x": 3010,
+  "y": 3498,
+  "mapid": 28,
+  "plane": 0
+ },
+ "dalia s tree nursery": {
+  "x": 4198,
+  "y": 3219,
+  "mapid": 28,
+  "plane": 0
+ },
+ "dalia s tree nursery havenhythe": {
+  "x": 4198,
+  "y": 3219,
+  "mapid": 28,
+  "plane": 0
+ },
+ "darkmeyer": {
+  "x": 3625,
+  "y": 3369,
+  "mapid": 28,
+  "plane": 0
+ },
+ "deep sea fishing hub": {
+  "x": 120,
+  "y": 137,
+  "mapid": 704,
+  "plane": 0
+ },
+ "deep wilderness": {
+  "x": 3045,
+  "y": 3924,
+  "mapid": 28,
+  "plane": 0
+ },
+ "dorgesh kaan": {
+  "x": 3209,
+  "y": 3216,
+  "mapid": 28,
+  "plane": 0
+ },
+ "draynor village city of um": {
+  "x": 3103,
+  "y": 3259,
+  "mapid": 28,
+  "plane": 0
+ },
+ "draynor village willows": {
+  "x": 3093,
+  "y": 3244,
+  "mapid": 28,
+  "plane": 0
+ },
+ "dwarven mine resource dungeon": {
+  "x": 3034,
+  "y": 9772,
+  "mapid": 18,
+  "plane": 0
+ },
+ "east ardougne market": {
+  "x": 2661,
+  "y": 3307,
+  "mapid": 28,
+  "plane": 0
+ },
+ "east of catherby": {
+  "x": 2815,
+  "y": 3439,
+  "mapid": 28,
+  "plane": 0
+ },
+ "east of lumbridge church": {
+  "x": 3200,
+  "y": 3215,
+  "mapid": 28,
+  "plane": 0
+ },
+ "east of the falador lodestone": {
+  "x": 2991,
+  "y": 3410,
+  "mapid": 28,
+  "plane": 0
+ },
+ "east of varrock south west of the dig site": {
+  "x": 3212,
+  "y": 3443,
+  "mapid": 28,
+  "plane": 0
+ },
+ "edgeville dungeon hill giants": {
+  "x": 3097,
+  "y": 3468,
+  "mapid": 28,
+  "plane": 0
+ },
+ "edgeville dungeon southern hill giants": {
+  "x": 3097,
+  "y": 3468,
+  "mapid": 28,
+  "plane": 0
+ },
+ "empty throne room mine": {
+  "x": 3374,
+  "y": 3402,
+  "mapid": 28,
+  "plane": 0
+ },
+ "everlight dig site": {
+  "x": 3760,
+  "y": 3220,
+  "mapid": 28,
+  "plane": 0
+ },
+ "falador north south walls": {
+  "x": 3000,
+  "y": 3353,
+  "mapid": 28,
+  "plane": 0
+ },
+ "falador park": {
+  "x": 3000,
+  "y": 3353,
+  "mapid": 28,
+  "plane": 0
+ },
+ "feldip hunter area": {
+  "x": 2541,
+  "y": 2905,
+  "mapid": 28,
+  "plane": 0
+ },
+ "fight arena south east mine": {
+  "x": 2627,
+  "y": 3146,
+  "mapid": 28,
+  "plane": 0
+ },
+ "fort forinthry": {
+  "x": 3305,
+  "y": 3553,
+  "mapid": 28,
+  "plane": 0
+ },
+ "fort forinthry chapel": {
+  "x": 3305,
+  "y": 3553,
+  "mapid": 28,
+  "plane": 0
+ },
+ "fort forinthry kitchen": {
+  "x": 3305,
+  "y": 3553,
+  "mapid": 28,
+  "plane": 0
+ },
+ "fort forinthry sawmill": {
+  "x": 3305,
+  "y": 3553,
+  "mapid": 28,
+  "plane": 0
+ },
+ "garden of kharid": {
+  "x": 3326,
+  "y": 3295,
+  "mapid": 28,
+  "plane": 0
+ },
+ "ghorrock fortress dungeon lower floor": {
+  "x": 2915,
+  "y": 3935,
+  "mapid": 28,
+  "plane": 0
+ },
+ "ghouls north of canifis": {
+  "x": 3496,
+  "y": 3488,
+  "mapid": 28,
+  "plane": 0
+ },
+ "grand exchange portable spot": {
+  "x": 3165,
+  "y": 3467,
+  "mapid": 28,
+  "plane": 0
+ },
+ "gunnarsgrunn barbarian village river": {
+  "x": 3109,
+  "y": 3433,
+  "mapid": 28,
+  "plane": 0
+ },
+ "hall of memories pool at the memorial to guthix": {
+  "x": 2208,
+  "y": 9120,
+  "mapid": 707,
+  "plane": 0
+ },
+ "hardwood grove tai bwo wannai": {
+  "x": 2823,
+  "y": 3083,
+  "mapid": 28,
+  "plane": 0
+ },
+ "haunted mine level 6": {
+  "x": 2784,
+  "y": 4448,
+  "mapid": 298,
+  "plane": 0
+ },
+ "hefin cathedral prifddinas": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "hefin district prifddinas": {
+  "x": 2186,
+  "y": 3426,
+  "mapid": 28,
+  "plane": 0
+ },
+ "herblore habitat": {
+  "x": 2945,
+  "y": 2942,
+  "mapid": 28,
+  "plane": 0
+ },
+ "het s oasis": {
+  "x": 3361,
+  "y": 3232,
+  "mapid": 28,
+  "plane": 0
+ },
+ "het s oasis pools": {
+  "x": 3361,
+  "y": 3232,
+  "mapid": 28,
+  "plane": 0
+ },
+ "het s oasis south of al kharid": {
+  "x": 3361,
+  "y": 3232,
+  "mapid": 28,
+  "plane": 0
+ },
+ "hollow hill havenhythe near ivar king of bones": {
+  "x": 4335,
+  "y": 3441,
+  "mapid": 28,
+  "plane": 0
+ },
+ "hollow hill north east of havenhythe": {
+  "x": 4335,
+  "y": 3441,
+  "mapid": 28,
+  "plane": 0
+ },
+ "howl s workshop stormguard citadel": {
+  "x": 2678,
+  "y": 3400,
+  "mapid": 28,
+  "plane": 0
+ },
+ "infernal source dig site": {
+  "x": 2651,
+  "y": 3350,
+  "mapid": 28,
+  "plane": 0
+ },
+ "invention guild": {
+  "x": 2997,
+  "y": 3440,
+  "mapid": 28,
+  "plane": 0
+ },
+ "ithell district prifddinas": {
+  "x": 2155,
+  "y": 3339,
+  "mapid": 28,
+  "plane": 0
+ },
+ "jacquelyn lumbridge": {
+  "x": 3200,
+  "y": 3215,
+  "mapid": 28,
+  "plane": 0
+ },
+ "jadinko lair": {
+  "x": 2948,
+  "y": 2955,
+  "mapid": 28,
+  "plane": 0
+ },
+ "jatizso dungeon elite mine": {
+  "x": 2426,
+  "y": 10185,
+  "mapid": 492,
+  "plane": 0
+ },
+ "karamja idols": {
+  "x": 2855,
+  "y": 3078,
+  "mapid": 28,
+  "plane": 0
+ },
+ "karamja jungle north east of the nature altar": {
+  "x": 2870,
+  "y": 2913,
+  "mapid": 28,
+  "plane": 0
+ },
+ "kharazi jungle": {
+  "x": 2870,
+  "y": 2913,
+  "mapid": 28,
+  "plane": 0
+ },
+ "kharid et dig site": {
+  "x": 3367,
+  "y": 3189,
+  "mapid": 28,
+  "plane": 0
+ },
+ "kuradal s dungeon slayer tower demons": {
+  "x": 3428,
+  "y": 3537,
+  "mapid": 28,
+  "plane": 0
+ },
+ "lletya": {
+  "x": 2339,
+  "y": 3173,
+  "mapid": 28,
+  "plane": 0
+ },
+ "lletya mine": {
+  "x": 2278,
+  "y": 3160,
+  "mapid": 28,
+  "plane": 0
+ },
+ "lumbridge castle": {
+  "x": 3200,
+  "y": 3215,
+  "mapid": 28,
+  "plane": 0
+ },
+ "lumbridge catacombs": {
+  "x": 3246,
+  "y": 3198,
+  "mapid": 28,
+  "plane": 0
+ },
+ "lumbridge south west mine": {
+  "x": 3146,
+  "y": 3146,
+  "mapid": 28,
+  "plane": 0
+ },
+ "lumbridge trees": {
+  "x": 3200,
+  "y": 3215,
+  "mapid": 28,
+  "plane": 0
+ },
+ "manor farm north of east ardougne": {
+  "x": 2654,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "marigold farm": {
+  "x": 4256,
+  "y": 3285,
+  "mapid": 28,
+  "plane": 0
+ },
+ "marigold farm south wall havenhythe": {
+  "x": 4250,
+  "y": 3345,
+  "mapid": 28,
+  "plane": 0
+ },
+ "menaphos imperial district": {
+  "x": 3144,
+  "y": 2729,
+  "mapid": 28,
+  "plane": 0
+ },
+ "menaphos port district": {
+  "x": 3185,
+  "y": 2655,
+  "mapid": 28,
+  "plane": 0
+ },
+ "menaphos vip skilling area": {
+  "x": 3187,
+  "y": 2750,
+  "mapid": 28,
+  "plane": 0
+ },
+ "mining guild": {
+  "x": 3020,
+  "y": 3339,
+  "mapid": 28,
+  "plane": 0
+ },
+ "mining guild resource dungeon": {
+  "x": 3022,
+  "y": 9741,
+  "mapid": 18,
+  "plane": 0
+ },
+ "necromantic rune temple city of um": {
+  "x": 1088,
+  "y": 1778,
+  "mapid": 742,
+  "plane": 1
+ },
+ "north of ardougne": {
+  "x": 2561,
+  "y": 3303,
+  "mapid": 28,
+  "plane": 0
+ },
+ "north of catherby": {
+  "x": 2815,
+  "y": 3439,
+  "mapid": 28,
+  "plane": 0
+ },
+ "north of the legends guild": {
+  "x": 2727,
+  "y": 3362,
+  "mapid": 28,
+  "plane": 0
+ },
+ "north west of south feldip hills": {
+  "x": 2444,
+  "y": 2865,
+  "mapid": 28,
+  "plane": 0
+ },
+ "orthen dig site anachronia": {
+  "x": 4130,
+  "y": 4430,
+  "mapid": 28,
+  "plane": 0
+ },
+ "otto s lake baxtorian falls": {
+  "x": 2501,
+  "y": 3487,
+  "mapid": 28,
+  "plane": 0
+ },
+ "piscatoris hunter area": {
+  "x": 2360,
+  "y": 3586,
+  "mapid": 28,
+  "plane": 0
+ },
+ "piscatoris obelisk": {
+  "x": 2360,
+  "y": 3586,
+  "mapid": 28,
+  "plane": 0
+ },
+ "pollnivneach": {
+  "x": 3353,
+  "y": 2973,
+  "mapid": 28,
+  "plane": 0
+ },
+ "port phasmatys south mine": {
+  "x": 3690,
+  "y": 3398,
+  "mapid": 28,
+  "plane": 0
+ },
+ "prifddinas crwys": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "prifddinas crwys district": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "prifddinas crwys elder patch": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "prifddinas crystal tree": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "prifddinas iorwerth district": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "prifddinas meilyr": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "prifddinas trahaearn": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "ranch out of time west of anachronia": {
+  "x": 3646,
+  "y": 4294,
+  "mapid": 28,
+  "plane": 0
+ },
+ "reflection pool city of um": {
+  "x": 1133,
+  "y": 1728,
+  "mapid": 742,
+  "plane": 1
+ },
+ "rellekka hunter area": {
+  "x": 2723,
+  "y": 3815,
+  "mapid": 28,
+  "plane": 0
+ },
+ "rimmington mine": {
+  "x": 2974,
+  "y": 3235,
+  "mapid": 28,
+  "plane": 0
+ },
+ "river lum lumbridge": {
+  "x": 3180,
+  "y": 3354,
+  "mapid": 28,
+  "plane": 0
+ },
+ "rock crabs northern fremennik coast": {
+  "x": 2652,
+  "y": 3680,
+  "mapid": 28,
+  "plane": 0
+ },
+ "rune altars via the abyss": {
+  "x": 3102,
+  "y": 3557,
+  "mapid": 28,
+  "plane": 0
+ },
+ "runespan wizards tower": {
+  "x": 3103,
+  "y": 3157,
+  "mapid": 28,
+  "plane": 3
+ },
+ "sanctum of rebirth the underworld": {
+  "x": 1083,
+  "y": 1820,
+  "mapid": 742,
+  "plane": 0
+ },
+ "seers village": {
+  "x": 2714,
+  "y": 3484,
+  "mapid": 28,
+  "plane": 0
+ },
+ "senntisten asylum": {
+  "x": 1985,
+  "y": 1475,
+  "mapid": 738,
+  "plane": 0
+ },
+ "seren stones trahaearn district prifddinas": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "serenity posts hefin district prifddinas": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "shattered worlds gamers grotto": {
+  "x": 2678,
+  "y": 2679,
+  "mapid": 28,
+  "plane": 0
+ },
+ "shattered worlds void knights outpost north east corner": {
+  "x": 2678,
+  "y": 2679,
+  "mapid": 28,
+  "plane": 0
+ },
+ "shilo village": {
+  "x": 2885,
+  "y": 2954,
+  "mapid": 28,
+  "plane": 0
+ },
+ "skullball arena east of canifis": {
+  "x": 3543,
+  "y": 3492,
+  "mapid": 28,
+  "plane": 0
+ },
+ "soul altar menaphos imperial district": {
+  "x": 3144,
+  "y": 2729,
+  "mapid": 28,
+  "plane": 0
+ },
+ "south east of draynor village": {
+  "x": 3103,
+  "y": 3259,
+  "mapid": 28,
+  "plane": 0
+ },
+ "south east of falador": {
+  "x": 3000,
+  "y": 3353,
+  "mapid": 28,
+  "plane": 0
+ },
+ "south of draynor village": {
+  "x": 3103,
+  "y": 3259,
+  "mapid": 28,
+  "plane": 0
+ },
+ "south of falador": {
+  "x": 3000,
+  "y": 3353,
+  "mapid": 28,
+  "plane": 0
+ },
+ "south of seers village east of the sorcerer s tower": {
+  "x": 2714,
+  "y": 3484,
+  "mapid": 28,
+  "plane": 0
+ },
+ "south of yanille": {
+  "x": 2577,
+  "y": 3091,
+  "mapid": 28,
+  "plane": 0
+ },
+ "south west of the fremennik slayer dungeon": {
+  "x": 2798,
+  "y": 3615,
+  "mapid": 28,
+  "plane": 0
+ },
+ "stormguard citadel dig site": {
+  "x": 2678,
+  "y": 3400,
+  "mapid": 28,
+  "plane": 0
+ },
+ "stronghold of security ankous level 4": {
+  "x": 3082,
+  "y": 3421,
+  "mapid": 28,
+  "plane": 0
+ },
+ "stronghold of security level 2 catacomb of famine": {
+  "x": 3082,
+  "y": 3421,
+  "mapid": 28,
+  "plane": 0
+ },
+ "taverley": {
+  "x": 2904,
+  "y": 3447,
+  "mapid": 28,
+  "plane": 0
+ },
+ "taverley dungeon black demons": {
+  "x": 2885,
+  "y": 3397,
+  "mapid": 28,
+  "plane": 0
+ },
+ "taverley lake north shore": {
+  "x": 2904,
+  "y": 3447,
+  "mapid": 28,
+  "plane": 0
+ },
+ "taverley north of the druids": {
+  "x": 2904,
+  "y": 3447,
+  "mapid": 28,
+  "plane": 0
+ },
+ "taverley obelisk": {
+  "x": 2931,
+  "y": 3448,
+  "mapid": 28,
+  "plane": 0
+ },
+ "the abyss outer ring corners": {
+  "x": 3102,
+  "y": 3557,
+  "mapid": 28,
+  "plane": 0
+ },
+ "the empty throne room": {
+  "x": 3374,
+  "y": 3402,
+  "mapid": 28,
+  "plane": 0
+ },
+ "thieves guild": {
+  "x": 3222,
+  "y": 3268,
+  "mapid": 28,
+  "plane": 0
+ },
+ "time altar via the abyss": {
+  "x": 3102,
+  "y": 3557,
+  "mapid": 28,
+  "plane": 0
+ },
+ "tower of voices crystal tree patch": {
+  "x": 2208,
+  "y": 3361,
+  "mapid": 28,
+  "plane": 0
+ },
+ "trahaearn district prifddinas": {
+  "x": 2231,
+  "y": 3311,
+  "mapid": 28,
+  "plane": 0
+ },
+ "tree gnome stronghold": {
+  "x": 2465,
+  "y": 3491,
+  "mapid": 28,
+  "plane": 0
+ },
+ "troll stronghold roof": {
+  "x": 2918,
+  "y": 3561,
+  "mapid": 28,
+  "plane": 0
+ },
+ "tumeken s remnant": {
+  "x": 3312,
+  "y": 2973,
+  "mapid": 28,
+  "plane": 0
+ },
+ "turael spria burthorpe": {
+  "x": 3091,
+  "y": 3478,
+  "mapid": 28,
+  "plane": 0
+ },
+ "um ritual site": {
+  "x": 1038,
+  "y": 1776,
+  "mapid": 742,
+  "plane": 1
+ },
+ "vannaka edgeville": {
+  "x": 3090,
+  "y": 3490,
+  "mapid": 28,
+  "plane": 0
+ },
+ "varrock palace": {
+  "x": 3213,
+  "y": 3479,
+  "mapid": 28,
+  "plane": 0
+ },
+ "varrock palace walls": {
+  "x": 3212,
+  "y": 3443,
+  "mapid": 28,
+  "plane": 0
+ },
+ "varrock south east mine": {
+  "x": 3287,
+  "y": 3363,
+  "mapid": 28,
+  "plane": 0
+ },
+ "vault of hereditas kharid et dig site": {
+  "x": 3367,
+  "y": 3189,
+  "mapid": 28,
+  "plane": 0
+ },
+ "wendlewick walls havenhythe": {
+  "x": 4250,
+  "y": 3345,
+  "mapid": 28,
+  "plane": 0
+ },
+ "west of het s oasis": {
+  "x": 3361,
+  "y": 3232,
+  "mapid": 28,
+  "plane": 0
+ },
+ "west of port phasmatys": {
+  "x": 3679,
+  "y": 3494,
+  "mapid": 28,
+  "plane": 0
+ },
+ "west of tree gnome village": {
+  "x": 2543,
+  "y": 3167,
+  "mapid": 28,
+  "plane": 0
+ },
+ "wilderness agility course": {
+  "x": 2998,
+  "y": 3949,
+  "mapid": 28,
+  "plane": 0
+ },
+ "wilderness crypt north west of fort forinthry": {
+  "x": 3286,
+  "y": 3610,
+  "mapid": 28,
+  "plane": 0
+ },
+ "wilderness north of crater": {
+  "x": 3195,
+  "y": 3655,
+  "mapid": 28,
+  "plane": 0
+ },
+ "wilderness pirates hideout mine": {
+  "x": 3058,
+  "y": 3946,
+  "mapid": 28,
+  "plane": 0
+ },
+ "wilderness south west mine level 9": {
+  "x": 3018,
+  "y": 3593,
+  "mapid": 28,
+  "plane": 0
+ },
+ "woodcutters grove": {
+  "x": 3360,
+  "y": 3544,
+  "mapid": 28,
+  "plane": 0
+ },
+ "woodcutters grove fort forinthry": {
+  "x": 3360,
+  "y": 3544,
+  "mapid": 28,
+  "plane": 0
+ },
+ "xolo city orthen dig site": {
+  "x": 4130,
+  "y": 4430,
+  "mapid": 28,
+  "plane": 0
+ },
+ "zanaris": {
+  "x": 2433,
+  "y": 4432,
+  "mapid": 1,
+  "plane": 0
+ },
+ "zombies at the wilderness crater": {
+  "x": 3195,
+  "y": 3655,
+  "mapid": 28,
+  "plane": 0
+ }
+}

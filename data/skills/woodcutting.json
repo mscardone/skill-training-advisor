@@ -1,0 +1,187 @@
+{
+  "id": "woodcutting",
+  "name": "Woodcutting",
+  "cap": 110,
+  "wikiPage": "Pay-to-play Woodcutting training",
+  "notes": "Cap 110 (eternal magic trees at 100). Wear the lumberjack/Nature's Sentinel outfit and carry woodcutting urns; the Imcando hatchet raises high-level rates.",
+  "methods": [
+    {
+      "name": "Regular, oak and willow trees",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 30,
+      "xpRate": "~14.5–27k xp/h",
+      "effort": "low",
+      "how": "Cut regular trees, oaks from 10–15, then willows; drop the logs or bank at Draynor.",
+      "equipment": [
+        {"name": "Best hatchet for your level", "note": "upgrade every tier"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Lumbridge trees", "access": "None", "teleport": "Lumbridge lodestone", "coords": null},
+        {"name": "Draynor Village willows", "access": "None — bank beside the trees", "teleport": "Draynor Village lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 1-10: Regular trees"
+    },
+    {
+      "name": "Teak trees",
+      "goals": ["efficient"],
+      "level": 30,
+      "endLevel": 35,
+      "xpRate": "~41–49k xp/h at 35–48 (up to ~92k at 99)",
+      "effort": "medium",
+      "how": "Chop teaks. In the Hardwood grove, Rionasta banks logs for 10 trading sticks each; Ape Atoll has a deposit box just west of its trees.",
+      "equipment": [
+        {"name": "Adamant hatchet or better", "note": "dragon at 60"},
+        {"name": "Trading sticks", "note": "100 to enter the Hardwood grove"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Hardwood grove, Tai Bwo Wannai", "access": "100 trading sticks — 9 trees", "teleport": "Karamja lodestone", "coords": null},
+        {"name": "Ape Atoll (south)", "access": "Monkey Madness — 3 trees", "teleport": "Ape Atoll Teleport", "coords": null},
+        {"name": "Kharazi Jungle", "access": "Legends' Quest — 5 trees", "teleport": "Karamja lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 30-35/40: Teak trees"
+    },
+    {
+      "name": "Creeping ivy",
+      "goals": ["efficient"],
+      "level": 35,
+      "endLevel": 68,
+      "xpRate": "162.5 xp per chop, 33s respawn (wiki lists no hourly figure)",
+      "effort": "low",
+      "how": "Chop creeping ivy on Wendlewick's walls — a lower-level choking ivy that gives no logs, so there is no banking. Added with Havenhythe (March 2026).",
+      "equipment": [
+        {"name": "Best hatchet for your level", "note": "no other gear needed"}
+      ],
+      "unlocks": ["Visions of Havenhythe (start at the Rusty Anchor Tavern, Port Sarim)"],
+      "locations": [
+        {"name": "Wendlewick walls, Havenhythe", "access": "Visions of Havenhythe — several 2–3 vine clusters", "teleport": "Wendlewick lodestone", "coords": null},
+        {"name": "Marigold Farm south wall, Havenhythe", "access": "Visions of Havenhythe — 4 vines", "teleport": "Wendlewick lodestone", "coords": null}
+      ],
+      "wikiSection": "Levels 35-68: Creeping ivy"
+    },
+    {
+      "name": "Acadia trees",
+      "goals": ["afk"],
+      "level": 50,
+      "endLevel": null,
+      "xpRate": "~55k xp/h at 50 to ~92k at 99",
+      "effort": "low",
+      "how": "Chop acadia trees in Menaphos — a steady, low-attention method with a bank close by in the Imperial district.",
+      "equipment": [
+        {"name": "Dragon hatchet or better", "note": "Imcando later"},
+        {"name": "Woodcutting urns", "note": "passive bonus xp"}
+      ],
+      "unlocks": ["The Jack of Spades (Menaphos access)"],
+      "locations": [
+        {"name": "Menaphos Imperial district", "access": "The Jack of Spades", "teleport": "Menaphos lodestone", "coords": null},
+        {"name": "Menaphos VIP skilling area", "access": "Tier 7 Menaphos reputation", "teleport": "Menaphos lodestone", "coords": null},
+        {"name": "West of Het's Oasis", "access": "None", "teleport": "Het's Oasis lodestone", "coords": null}
+      ],
+      "wikiSection": "Acadia trees"
+    },
+    {
+      "name": "Choking ivy",
+      "goals": ["efficient", "afk"],
+      "level": 68,
+      "endLevel": 94,
+      "xpRate": "~86k xp/h at 68 up to ~126k at 99 (Imcando hatchet)",
+      "effort": "low",
+      "how": "Chop wall ivy — 332.5 xp per chop, no logs so no banking. In the Crwys district the Voice of Seren adds 20% (399 xp per chop) and crystal geodes.",
+      "equipment": [
+        {"name": "Dragon/orikalkum hatchet or better", "note": "Imcando hatchet best"},
+        {"name": "Woodcutting urns", "note": "passive bonus xp"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Varrock Palace walls", "access": "None", "teleport": "Varrock lodestone", "coords": null},
+        {"name": "Falador north/south walls", "access": "None", "teleport": "Falador lodestone", "coords": null},
+        {"name": "Prifddinas (Crwys district)", "access": "Plague's End", "teleport": "Prifddinas lodestone", "coords": null},
+        {"name": "Woodcutters' Grove, Fort Forinthry", "access": "Tier 2 Grove", "teleport": "Fort Forinthry lodestone", "coords": null}
+      ],
+      "wikiSection": "Level 68-94: Choking ivy"
+    },
+    {
+      "name": "Overgrown idols",
+      "goals": ["afk"],
+      "level": 81,
+      "endLevel": null,
+      "xpRate": "~90k xp/h (dragon hatchet); ~195k at 92 with optimal setup",
+      "effort": "low",
+      "how": "Chop the vines then the idol; four clean cuts grant a 15-minute buff (double cut rate or bonus xp). The idol resets ~100 seconds after clearing — a leisurely method.",
+      "equipment": [
+        {"name": "Dragon hatchet or better", "note": "crystal/Imcando improves rates"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Anachronia (south-east of Herby Werby)", "access": "Setting The Foundation achievement", "teleport": "Anachronia lodestone", "coords": null},
+        {"name": "Karamja idols", "access": "None", "teleport": "Karamja lodestone", "coords": null}
+      ],
+      "wikiSection": "Overgrown idols"
+    },
+    {
+      "name": "Elder trees",
+      "goals": ["profit"],
+      "level": 90,
+      "endLevel": null,
+      "xpRate": "425 xp per log (5-minute cut window per tree)",
+      "gpRate": "~2.0–2.36M gp/h (elder logs ~6.4k each)",
+      "effort": "medium",
+      "how": "Chop an elder tree for its 5-minute window, then move on — branches regrow in 10 minutes, so rotating three trees has no downtime. Not AFK.",
+      "equipment": [
+        {"name": "Crystal or Imcando hatchet", "note": "faster cuts in the window"},
+        {"name": "Wood spirits", "note": "extra logs, raises gp/h"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "South of Draynor Village", "access": "None", "teleport": "Draynor Village lodestone", "coords": null},
+        {"name": "South-east of Falador", "access": "None", "teleport": "Explorer's ring cabbage patch", "coords": null},
+        {"name": "North of the Legends Guild", "access": "None", "teleport": "Fairy ring BLR", "coords": null},
+        {"name": "South of Yanille", "access": "None", "teleport": "Yanille lodestone", "coords": null}
+      ],
+      "wikiSection": "Elder trees"
+    },
+    {
+      "name": "Crystal trees",
+      "goals": ["efficient"],
+      "level": 94,
+      "endLevel": 100,
+      "xpRate": "~130–133k xp/h (94–99, Imcando hatchet); 200k+ optimized at 99",
+      "effort": "medium",
+      "how": "Cut the active crystal tree — one of eight sites is live at a time, rotating every 2 hours; use a tree's Look-at option to find it. Crystal geodes drop instead of bird's nests.",
+      "equipment": [
+        {"name": "Imcando hatchet", "note": "core of the quoted rates"},
+        {"name": "Superior tree-shaking scrimshaw", "note": "+400% geode chance"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Prifddinas crystal tree", "access": "Plague's End", "teleport": "Prifddinas lodestone", "coords": null},
+        {"name": "Tree Gnome Stronghold", "access": "None", "teleport": "Spirit tree", "coords": null},
+        {"name": "Seers' Village", "access": "None", "teleport": "Seers' Village lodestone", "coords": null},
+        {"name": "Brimhaven", "access": "None", "teleport": "Karamja lodestone", "coords": null}
+      ],
+      "wikiSection": "Level 94-100: Crystal trees"
+    },
+    {
+      "name": "Eternal magic trees",
+      "goals": ["efficient"],
+      "level": 100,
+      "endLevel": null,
+      "xpRate": "635 base xp per cut (647.7 at 103+); Perfect Cuts +5–10% (wiki lists no hourly figure)",
+      "effort": "medium",
+      "how": "Cut eternal magic trees — each falls 5 minutes after cutting starts (Refined perk or cadantine incense sticks add 30s, up to five times). Keep the Lumberjack's Intuition buff up for bonus xp and enchanted bird's nests. Not AFK.",
+      "equipment": [
+        {"name": "Imcando/crystal hatchet (augmented)", "note": "with the Refined perk for the timer"},
+        {"name": "Cadantine incense sticks", "note": "+30s tree timer per trigger"},
+        {"name": "Nature's sentinel outfit", "note": "teleports straight to the trees"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Piscatoris Hunter area", "access": "None — 6 trees", "teleport": "Fairy ring AKQ (run south)", "coords": null},
+        {"name": "Dalia's Tree Nursery, Havenhythe", "access": "Plant Heedi's eternal magic sapling after The Lute of Love — 3 trees", "teleport": "Wendlewick lodestone", "coords": null}
+      ],
+      "wikiSection": "Level 100+: Eternal magic trees"
+    }
+  ]
+}

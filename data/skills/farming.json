@@ -1,0 +1,202 @@
+{
+  "id": "farming",
+  "name": "Farming",
+  "cap": 120,
+  "wikiPage": "Pay-to-play Farming training",
+  "notes": "Trains via recurring runs (trees, fruit trees, herbs) plus passive animal farms; active foraging and seedicide fill continuous hours.",
+  "methods": [
+    {
+      "name": "Manure mound & early allotments",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": 15,
+      "xpRate": "2.5 xp per 2.4s turning the mound (~3,750 xp/h); allotments alongside",
+      "effort": "medium",
+      "how": "Turn the manure mound at Manor Farm for steady early xp (also yields strange/golden rocks), and plant cheap allotments as you go: potatoes (1), onions (5), cabbages (7).",
+      "equipment": [
+        {"name": "Supercompost", "note": "better yields on allotments"},
+        {"name": "Magic secateurs", "note": "boosts crop yield (Fairytale I)"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Manor Farm (north of East Ardougne)", "access": "Free", "teleport": "Manor farm Teleport / Ardougne lodestone", "coords": null}
+      ],
+      "wikiSection": "Manure mound (level 1 - 3,750 XP/hr)"
+    },
+    {
+      "name": "Seedicide",
+      "goals": ["efficient"],
+      "level": 7,
+      "endLevel": null,
+      "xpRate": "~20,000 xp/h at level 7, up to ~250,000 xp/h at 74",
+      "effort": "high",
+      "how": "Carry a seedicide while killing seed-dropping monsters: it auto-destroys chosen seed drops and grants double the xp you would get from planting them, turning combat hours into Farming xp.",
+      "equipment": [
+        {"name": "Seedicide", "note": "10,000 beans (Farmers' Market), 2,200 renown (Cabbage Facepunch) or 360 thaler"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Seedicide (level 7 - 20,000 XP/hr | Level 74 - 250,000 XP/hr)"
+    },
+    {
+      "name": "Herb runs",
+      "goals": ["profit"],
+      "level": 9,
+      "endLevel": null,
+      "xpRate": "xp per run scales with herb tier: guam (9), ranarr (32), toadflax (38), avantoe (50), kwuarm (56), snapdragon (62), torstol (85), fellstalk (91)",
+      "gpRate": "profitable — high-tier herbs typically sell for well over seed cost (see the wiki's herb money-making pages)",
+      "effort": "medium",
+      "how": "Circuit the 9 herb patches every ~80 minutes, planting the best profitable herb you can, with ultracompost and the patch-protection tools.",
+      "equipment": [
+        {"name": "Ultracompost/Fertile Soil", "note": "yield and disease protection"},
+        {"name": "Magic secateurs", "note": "more herbs per patch"},
+        {"name": "Modified botanist's mask", "note": "3 daily teleports to the Catherby patch"}
+      ],
+      "unlocks": ["Prifddinas patch: Plague's End", "Troll Stronghold patch: quest completion required"],
+      "locations": [
+        {"name": "South of Falador", "access": "Free", "teleport": "Explorer's ring 3 cabbage-port", "coords": null},
+        {"name": "West of Port Phasmatys", "access": "Free", "teleport": "Ectophial / fairy ring ALQ", "coords": null},
+        {"name": "North of Catherby", "access": "Free", "teleport": "Modified botanist's mask / Catherby lodestone", "coords": null},
+        {"name": "North of Ardougne", "access": "Free", "teleport": "Manor farm Teleport", "coords": null},
+        {"name": "Marigold Farm", "access": "Free", "teleport": "Wendlewick Teleport / fairy ring BKS", "coords": null},
+        {"name": "Troll Stronghold (roof)", "access": "Quest required", "teleport": "Trollheim Farm Teleport", "coords": null},
+        {"name": "Prifddinas (Crwys)", "access": "Plague's End", "teleport": "Crystal teleport seed", "coords": null},
+        {"name": "Wilderness (north of Crater)", "access": "Free", "teleport": "Wilderness sword / Crater lodestone", "coords": null},
+        {"name": "Garden of Kharid", "access": "Free", "teleport": "Mystical sand seed / Al Kharid lodestone", "coords": null}
+      ],
+      "wikiSection": "Patches"
+    },
+    {
+      "name": "Tree runs",
+      "goals": ["efficient"],
+      "level": 15,
+      "endLevel": null,
+      "xpRate": "per tree (plant+check): oak 481.3 (15), willow 1,481.5 (30), maple 3,448.4 (45), yew 7,150.9 (60), magic 13,913.8 (75), elder 23,473 (90)",
+      "gpRate": "costs — high-tier seeds and payment/protection are the main Farming expense",
+      "effort": "medium",
+      "how": "Plant the best tree seed you can at the 8 tree patches, pay the gardener to protect it, and return after growth to check health, chop and replant. The backbone of efficient Farming to 120.",
+      "equipment": [
+        {"name": "Tree seeds (best affordable)", "note": "yew/magic/elder for serious xp"},
+        {"name": "Gardener payments", "note": "protect each tree from disease"},
+        {"name": "Supreme growth potions", "note": "optionally insta-grow woody patches"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Lumbridge Castle", "access": "Free", "teleport": "Lumbridge lodestone", "coords": null},
+        {"name": "Varrock Palace", "access": "Free", "teleport": "Varrock Teleport", "coords": null},
+        {"name": "Falador Park", "access": "Free", "teleport": "Falador Teleport", "coords": null},
+        {"name": "Taverley", "access": "Free", "teleport": "Taverley lodestone", "coords": null},
+        {"name": "Tree Gnome Stronghold", "access": "Free", "teleport": "Spirit tree", "coords": null},
+        {"name": "Prifddinas (Trahaearn)", "access": "Plague's End", "teleport": "Prifddinas lodestone", "coords": null},
+        {"name": "Woodcutters' Grove", "access": "Free", "teleport": "Fort Forinthry lodestone / fairy ring BJP", "coords": null},
+        {"name": "Dalia's Tree Nursery", "access": "Free", "teleport": "Wendlewick lodestone / fairy ring BKS", "coords": null}
+      ],
+      "wikiSection": "Trees"
+    },
+    {
+      "name": "Player-owned farm (Manor Farm)",
+      "goals": ["afk"],
+      "level": 17,
+      "endLevel": null,
+      "xpRate": "passive — xp on checking each growth stage; animals grow even while logged out",
+      "gpRate": "earns beans (and produce) rather than gp",
+      "effort": "low",
+      "how": "Stock pens with animals and feed them; check them as they advance through growth stages for chunks of xp. Animal tiers: rabbits (17), chickens (28), sheep (35), cows (49), chinchompas (54), spiders (64), yaks (71), zygomites (81), dragons (92).",
+      "equipment": [
+        {"name": "Animal feed (troughs)", "note": "keeps health/happiness up"},
+        {"name": "Farming totems", "note": "pen upgrades bought with beans"}
+      ],
+      "unlocks": ["20 Construction", "Manor Farm tutorial (Granny Potterington)"],
+      "locations": [
+        {"name": "Manor Farm (north of East Ardougne)", "access": "17 Farming + 20 Construction", "teleport": "Manor farm Teleport", "coords": null}
+      ],
+      "wikiSection": "Manor Farm"
+    },
+    {
+      "name": "Fruit tree runs",
+      "goals": ["efficient"],
+      "level": 27,
+      "endLevel": null,
+      "xpRate": "check-health xp scales up the ladder: apple (27), banana (33), orange (39), curry (42), pineapple (51), papaya (57), palm (68), ciku (101), guarana (107), carambola (113)",
+      "gpRate": "costs — seeds plus gardener payments",
+      "effort": "medium",
+      "how": "Plant fruit trees at the 8 fruit tree patches on a ~16 hour cycle (about 13.5h for ciku/guarana/carambola) and check health for large xp; the 101–113 trees carry post-99 progression.",
+      "equipment": [
+        {"name": "Fruit tree seeds", "note": "palm and above for real xp"},
+        {"name": "Gardener payments", "note": "disease protection"},
+        {"name": "Fruity supreme growth potions", "note": "insta-grow fruit tree patches"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Tree Gnome Stronghold", "access": "Free", "teleport": "Spirit tree", "coords": null},
+        {"name": "East of Catherby", "access": "Free", "teleport": "Catherby lodestone", "coords": null},
+        {"name": "West of Tree Gnome Village", "access": "Free", "teleport": "Gnome glider", "coords": null},
+        {"name": "Brimhaven", "access": "Free", "teleport": "Brimhaven Tablet / spirit tree", "coords": null},
+        {"name": "Lletya", "access": "Lletya access (elf quests)", "teleport": "Crystal teleport seed", "coords": null},
+        {"name": "Herblore Habitat", "access": "Free", "teleport": "Juju teleport spiritbag", "coords": null},
+        {"name": "Prifddinas (Meilyr)", "access": "Plague's End", "teleport": "Crystal teleport seed", "coords": null},
+        {"name": "Dalia's Tree Nursery", "access": "Free", "teleport": "Wendlewick lodestone", "coords": null}
+      ],
+      "wikiSection": "Fruit trees"
+    },
+    {
+      "name": "Ranch Out of Time",
+      "goals": ["afk"],
+      "level": 42,
+      "endLevel": null,
+      "xpRate": "passive like Manor Farm; top pens are the biggest passive xp in the skill",
+      "gpRate": "earns beans; dinosaur produce sells",
+      "effort": "low",
+      "how": "Second animal farm on an island off Anachronia's west coast: raise frogs (42), jadinkos (76), varanusaurs (97) and dinosaurs from arcane apoterrasaur (98), brutish (100), salamanders (102), scimitops (104), corbicula rex (112) up to pavosaurus rex (118).",
+      "equipment": [
+        {"name": "Animal feed", "note": "keep troughs stocked"},
+        {"name": "Breeding pairs from Manor Farm", "note": "beans transfer between farms"}
+      ],
+      "unlocks": ["Manor Farm tutorial", "Access to Anachronia"],
+      "locations": [
+        {"name": "Ranch Out of Time (west of Anachronia)", "access": "Manor Farm tutorial done", "teleport": "Mystical tree at Manor Farm; farm teleport after Extinction", "coords": null}
+      ],
+      "wikiSection": "Anachronia Dinosaur Farm"
+    },
+    {
+      "name": "Elder & crystal trees",
+      "goals": ["efficient"],
+      "level": 90,
+      "endLevel": null,
+      "xpRate": "elder: 311.4 plant + 23,162.1 check; crystal (94): 50,000 plant + 2,000 per daily blossom harvest",
+      "gpRate": "elder/crystal seeds are pricey; blossoms give crystal weapon seed shards",
+      "effort": "low",
+      "how": "Keep an elder tree growing (~70 hours; pay Sior 25 morchella mushrooms to protect it) and plant crystal acorns at the Tower of Voices — the crystal tree grows almost instantly for 50k xp, then gives daily 2k-xp blossom harvests.",
+      "equipment": [
+        {"name": "Elder seed", "note": "level 90; huge check-health xp"},
+        {"name": "Crystal acorn", "note": "level 94, cannot be boosted"},
+        {"name": "25 morchella mushrooms", "note": "Sior's protection payment"}
+      ],
+      "unlocks": ["Plague's End (Prifddinas patches)"],
+      "locations": [
+        {"name": "Prifddinas (Crwys) elder patch", "access": "Plague's End", "teleport": "Prifddinas lodestone", "coords": null},
+        {"name": "Tower of Voices crystal tree patch", "access": "Plague's End", "teleport": "Prifddinas lodestone", "coords": null}
+      ],
+      "wikiSection": "Other trees"
+    },
+    {
+      "name": "Supreme growth potions (107+)",
+      "goals": ["efficient"],
+      "level": 107,
+      "endLevel": null,
+      "xpRate": "big instant check-health xp: guarana trees (107), tombshrooms (109), carambola trees (113)",
+      "gpRate": "potions cost 1,000–4,000 beans each (or 7,500–30,000 Crux Eqal favour)",
+      "effort": "medium",
+      "how": "Use supreme growth potions (fruity/sundry/woody variants) to instantly grow high-level crops — guarana and carambola fruit trees and tombshroom mushroom patches — then bank the check-health xp; the guide's headline 107–120 push.",
+      "equipment": [
+        {"name": "Supreme growth potions", "note": "Farmers' Market / Anachronia branch, 1,000–4,000 beans"},
+        {"name": "Guarana/carambola saplings & tombshroom spores", "note": "the high-xp crops"}
+      ],
+      "unlocks": ["Farmers' Market (Manor Farm) bean income"],
+      "locations": [
+        {"name": "Fruit tree & mushroom patches", "access": "Crop-level requirements (107–113)", "teleport": "Patch teleports as above; mushroom: fairy ring CKS (Canifis) or City of Um", "coords": null}
+      ],
+      "wikiSection": "Supreme growth potions"
+    }
+  ]
+}

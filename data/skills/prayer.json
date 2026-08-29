@@ -1,0 +1,102 @@
+{
+  "id": "prayer",
+  "name": "Prayer",
+  "cap": 99,
+  "wikiPage": "Pay-to-play Prayer training",
+  "notes": "Pure money sink — pick bones/ashes by how you value your time: infernal ashes cheapest, then tortured ashes, dragonkin bones, dinosaur bones, frost dragon bones, searing ashes fastest.",
+  "methods": [
+    {
+      "name": "Powder of burials",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "~4,700 bones/h = 1,184,400 xp/h with dragon bones; up to 5,793 bones/h tick-perfect (350% base xp)",
+      "gpRate": "powder ~334k gp per 30 min (2/h) + bones: dragon 971 gp, dinosaur 12,633 gp, frost dragon 17,116 gp each",
+      "effort": "high",
+      "how": "Activate a powder of burials (350% total xp for 30 minutes, stackable to 1 hour) and bury bones at a bank. Fastest Prayer method; does not work with demonic ashes, altar bonuses or Double XP.",
+      "equipment": [
+        {"name": "Powder of burials", "note": "350% bury xp; from grinding 15 speedy whirligig shells (Het's Oasis) or GE ~334k gp"},
+        {"name": "Bones of choice", "note": "dragon bones budget; dinosaur/frost dragon bones if you value time highly"},
+        {"name": "First Age outfit", "note": "+1% xp per piece, up to 6%"}
+      ],
+      "unlocks": [],
+      "locations": [],
+      "wikiSection": "Powder of burials"
+    },
+    {
+      "name": "Chaos altar (Wilderness)",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "~1,900 bones/h with Harrison unnoting (hard Wilderness tasks); 1.5x–3.5x bone xp by achievement tier",
+      "gpRate": "cheapest route: infernal ashes 245 gp each, ~14.6M gp total for 1–99",
+      "effort": "medium",
+      "how": "Offer bones or ashes at the Wilderness chaos altar; the multiplier scales with Wilderness achievements (none 1.5x, easy 2x, medium 2.5x, hard 3x, elite 3.5x). Make sure you have not opted into PvP.",
+      "equipment": [
+        {"name": "Infernal ashes", "note": "lowest-cost offering the wiki recommends here"},
+        {"name": "Noted bones/ashes", "note": "Harrison unnotes them with hard Wilderness tasks done"}
+      ],
+      "unlocks": ["Wilderness achievement tiers raise the multiplier (elite = 3.5x)"],
+      "locations": [
+        {"name": "Chaos Temple altar, Wilderness", "access": "Wilderness — do not opt into PvP", "teleport": "Wilderness obelisk", "coords": null}
+      ],
+      "wikiSection": "Chaos altar"
+    },
+    {
+      "name": "Fort Forinthry chapel",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "1,900–2,000 bones/h; 410,400 xp/h with dragon bones",
+      "gpRate": "bone cost only (e.g. dragon bones 971 gp each, ~50.2M for 1–99 at altar rates)",
+      "effort": "medium",
+      "how": "Offer bones at your Fort Forinthry chapel altar with burners lit. Prayer brawling gloves (+50–75% xp) only work at this altar.",
+      "equipment": [
+        {"name": "Tier 3 chapel altar", "note": "requires 90 Construction to build"},
+        {"name": "Prayer brawling gloves", "note": "+50–75% xp; only work here, not at the chaos altar"}
+      ],
+      "unlocks": ["Fort Forinthry chapel built (90 Construction for tier 3)"],
+      "locations": [
+        {"name": "Fort Forinthry chapel", "access": "New Foundations quest series to build the fort", "teleport": "Fort Forinthry lodestone", "coords": null}
+      ],
+      "wikiSection": "Fort Forinthry"
+    },
+    {
+      "name": "Gilded altar (player-owned house)",
+      "goals": ["efficient"],
+      "level": 1,
+      "endLevel": null,
+      "xpRate": "~1,524 bones/h with a pack yak; 384,048 xp/h with dragon bones (350% with both burners lit)",
+      "gpRate": "dragon bones ~50.2M gp for 1–99; frost dragon ~354.1M; searing ashes ~912.9M (fastest per bone)",
+      "effort": "medium",
+      "how": "Offer bones at a gilded altar in a POH chapel with both burners lit; offering one bone auto-offers all of that type in your inventory. Use your own house or another player's.",
+      "equipment": [
+        {"name": "Gilded altar with burners", "note": "use a friend's/altar world if you lack Construction"},
+        {"name": "Pack yak", "note": "beast of burden to carry extra bones"}
+      ],
+      "unlocks": [],
+      "locations": [
+        {"name": "Player-owned house chapel", "access": "Own or visit a house with a gilded altar", "teleport": "House teleport", "coords": null}
+      ],
+      "wikiSection": "Player-owned house"
+    },
+    {
+      "name": "Cleansing crystals",
+      "goals": ["afk"],
+      "level": 75,
+      "endLevel": null,
+      "xpRate": "~284,200 xp/h (341,040 with Hefin Voice of Seren); 9,800 xp per crystal, 11,760 with VoS",
+      "gpRate": "110,000 gp per crystal from Hefin monks — ~11.22 down to ~9.35 gp/xp",
+      "effort": "low",
+      "how": "Cleanse the Corrupted Seren Stone in the Hefin Cathedral; each crystal drains over 2 minutes, so it is a low-intensity click every couple of minutes (up to 29 crystals/h).",
+      "equipment": [
+        {"name": "Cleansing crystals", "note": "buy from Hefin monks, 110k gp each"}
+      ],
+      "unlocks": ["75 Prayer", "Plague's End (Prifddinas access)"],
+      "locations": [
+        {"name": "Hefin Cathedral, Prifddinas", "access": "Plague's End; best when Voice of Seren is on Hefin (+20%)", "teleport": "Prifddinas lodestone", "coords": null}
+      ],
+      "wikiSection": "Cleansing crystals"
+    }
+  ]
+}
